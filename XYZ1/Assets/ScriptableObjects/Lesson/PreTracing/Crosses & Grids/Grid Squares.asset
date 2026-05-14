@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: Grid Squares
+  m_EditorClassIdentifier: 
+  LessonName: Crosses
+  OnAllLessonFinisedScene: 7
+  LessonItems:
+  - {fileID: 11400000, guid: 740ae9511be2f0c478690e7a6bcb217a, type: 2}
+  - {fileID: 11400000, guid: 606049cf6c9dd674fa9bd1f50707886e, type: 2}
+  - {fileID: 11400000, guid: 0bf69037eb4bd9b42b2638de26e53239, type: 2}
+  - {fileID: 11400000, guid: 4d23c857226ccb6408d6d8445d0a429a, type: 2}
+  - {fileID: 11400000, guid: fc632ff2d2ae8b84b9302403a4fccbed, type: 2}

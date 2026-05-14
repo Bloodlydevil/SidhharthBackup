@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: Sprial
+  m_EditorClassIdentifier: 
+  LessonName: Sprial
+  OnAllLessonFinisedScene: 7
+  LessonItems:
+  - {fileID: 11400000, guid: c2a80d76240eae4468667196e99ca40e, type: 2}
+  - {fileID: 11400000, guid: b81f23c3b1f159a44a60e78fb0ed97d0, type: 2}
+  - {fileID: 11400000, guid: 5c63e83c954ffc140a052d14a0251281, type: 2}
+  - {fileID: 11400000, guid: a3aff0e62b491ef4ab2c317a1845875c, type: 2}

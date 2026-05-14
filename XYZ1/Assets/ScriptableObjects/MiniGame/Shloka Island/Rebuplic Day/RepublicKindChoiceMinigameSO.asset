@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f59bdb890713b994ebf0ec10bda96fd0, type: 3}
+  m_Name: RepublicKindChoiceMinigameSO
+  m_EditorClassIdentifier: Assembly-CSharp::KindChoiceMinigameSO
+  transiton: 0
+  questions:
+  - options:
+    - displaySprite: {fileID: 21300000, guid: af1df40cfedbf3e4788eadc649c5f2fa, type: 3}
+      isCorrect: 1
+      feedbackDialogue: Yes thats correct
+      feedbackAudio: {fileID: 8300000, guid: a62ca4dbc41792441bab9bd442a15ce9, type: 3}
+    - displaySprite: {fileID: 21300000, guid: 737dcfcfcde414c4ba0b337707719eea, type: 3}
+      isCorrect: 0
+      feedbackDialogue: No! Not Quite
+      feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  - options:
+    - displaySprite: {fileID: 21300000, guid: 7222ace5e043c3c4b8dda6e56656277d, type: 3}
+      isCorrect: 1
+      feedbackDialogue: Yes thats correct
+      feedbackAudio: {fileID: 8300000, guid: a62ca4dbc41792441bab9bd442a15ce9, type: 3}
+    - displaySprite: {fileID: 21300000, guid: f3720161a9611174392b50d610cc83d8, type: 3}
+      isCorrect: 0
+      feedbackDialogue: No! Not Quite
+      feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  - options:
+    - displaySprite: {fileID: 21300000, guid: eefea86b6ca5b4346af12114ee58116a, type: 3}
+      isCorrect: 1
+      feedbackDialogue: Yes thats correct
+      feedbackAudio: {fileID: 8300000, guid: a62ca4dbc41792441bab9bd442a15ce9, type: 3}
+    - displaySprite: {fileID: 21300000, guid: 1d54d74a32df0d64b9b7a72f316edcb9, type: 3}
+      isCorrect: 0
+      feedbackDialogue: No! Not Quite
+      feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  background: {fileID: 21300000, guid: b990acd4c200d9d4188fcf81accfd616, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotNormal: {fileID: 21300000, guid: 313a285ed3fc31c448d26c89d0356591, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 7264a5e42700e1e4187271ac98513171, type: 3}
+  correctIcon: {fileID: 21300000, guid: f2b13424b15c3234abc6324775f44bc3, type: 3}
+  wrongIcon: {fileID: 21300000, guid: 6631897b0655ac34986daaba581b5ad7, type: 3}
+  headingText: Which Choice is Kind?
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 888b25f3fef373b4a90eb2695f88bbdf, type: 2}
+  questionAudio: {fileID: 8300000, guid: 3b2b3f7ae2814ca4eb2a4297c8ebe588, type: 3}
+  backGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 1

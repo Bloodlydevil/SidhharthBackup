@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Main/Logo.unity
+    guid: 03e6f58b8f82f2643ad34817f8b3fe03
+  - enabled: 1
+    path: Assets/Scenes/Main/Tracing.unity
+    guid: 580dc37f8a1ef3e468daaf4e0efcc090
+  - enabled: 1
+    path: Assets/Scenes/UserInput.unity
+    guid: 4fb60d6858ec7234b86077b4598b3118
+  - enabled: 1
+    path: Assets/Scenes/Main/LessonSelector.unity
+    guid: 8d36aa49f2732a544875e14cae9e4711
+  - enabled: 1
+    path: Assets/Scenes/Main/LessonQuiz.unity
+    guid: 01e6b1ecffee0f94c9842825e45407dd
+  - enabled: 1
+    path: Assets/Scenes/Main/Transition.unity
+    guid: 594668cf6dbad2b4eba74f4313644726
+  - enabled: 1
+    path: Assets/Scenes/story.unity
+    guid: aceb9a4525f9b034e957517e19d59a6e
+  - enabled: 1
+    path: Assets/Scenes/Main/PreIsland.unity
+    guid: 1f6e38c5e8ef84744a62c26a90592880
+  - enabled: 1
+    path: Assets/Scenes/Main/AudioText.unity
+    guid: f30e9a44cfe37a543a5cd5943f2fcfce
+  - enabled: 1
+    path: Assets/Scenes/Main/AudioText_Retry.unity
+    guid: 9849e6af4275e5a4c977a837ad57b0c7
+  - enabled: 1
+    path: Assets/Scenes/Main/AudioText_Tracing.unity
+    guid: 83c9f3bf95254bd459c4e67260fdf9ee
+  - enabled: 1
+    path: Assets/Scenes/Main/AudioText_Celebration.unity
+    guid: 14e656d74bc6fa64aaadc3492ad5a6e7
+  - enabled: 1
+    path: Assets/Scenes/Main/MiniGame-Match.unity
+    guid: 8ee89558a8b23e34c89a277e1aa269e9
+  - enabled: 1
+    path: Assets/Scenes/Main/MiniGame-Memory.unity
+    guid: 9d55d0237b6b3e041abd8913566fb28a
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Shloka Video Scene/Shloka Video Scene.unity
+    guid: af9a6d14d52992e4da18fe2424aab6ef
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Shloka Pronunciation/Shloka Pronunciation.unity
+    guid: 0572b1f16ece6194dacba7e352451deb
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Listening Minigame/Listening Minigame.unity
+    guid: 1679c4858144ed54ab8052b2faf2cd19
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Correct Order Minigame/Shloka Correct
+      Order.unity
+    guid: e8126e0f7e5ef9e428fbe18186c8dc2e
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Image Selection Minigame/Image MCQ.unity
+    guid: 12df8bbafcc8ad94e9151fcfe7f1bf2c
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Balloon Pop/Shloka Balloon Pop.unity
+    guid: 25d89d84aa084d34bb294b34fd3952c3
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Shloka Story/Shloka Story.unity
+    guid: 58cdc8330ae4bb649b71539614d35ea5
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Festival Match/Shloka Festival Match.unity
+    guid: d6a013d6793d74f418769ed8d2834216
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Grow A Plant/Grow A Plant.unity
+    guid: 8fd0cbde8f477424eaae2eeb535f1bda
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/What Comes Next/What Comes Next.unity
+    guid: 1435f83bd5c7636418385615300dbb7d
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/From Land To Water/From Land to Water.unity
+    guid: 5d8c59480f9c6b04487979e0b80229a9
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Follow Sun Path/Follow Sun Path.unity
+    guid: 42a19b5fb199fc6428590fc361044f08
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/What The Boy Doing/WhatsTheBoyDoing.unity
+    guid: 1c11c2e4839bad84596e7a39c7b03525
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Dress Me Up/Dress Me Up.unity
+    guid: e85485c62f7501b43ab3f158738f8954
+  - enabled: 1
+    path: Assets/Scenes/Main/ShlokaIsland.unity
+    guid: ae15925db6bb4b3419b14dbc64145e9f
+  - enabled: 1
+    path: Assets/Hindu Calender/Scenes/HinduCalender.unity
+    guid: 2a88df14ad7315a44b2a63a31eb36f1b
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Kind Choices/CorrectChoiceMinigame.unity
+    guid: 9f373d8af7d2b1c4697776ff05a41680
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Meaning Match/Meaning Match.unity
+    guid: 17867cb5276d2374aad9dfc24429ff0b
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Platformer/Platformer.unity
+    guid: cb87c3bb1639294419e8162ad6bcba1c
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/FlowerOfPatience/Flower Of Patience.unity
+    guid: 389c586fc0a74944e937979e5566b958
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/BalanceMinigame/BalanceMinigame.unity
+    guid: eac90005787804049a4d7696bf37c285
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Image Selection Minigame New/Image
+      MCQ.unity
+    guid: 3b4242b4a109ffe489637d4d58d2c02a
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Burn Bad Feeling/Burn Bad Feeling.unity
+    guid: 53c0a05edca337b41b89670aa75e0b49
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Right Choice/RightChoice.unity
+    guid: a37f8fefcf2d6e84585e27870c25303d
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Octo Balance Beach/Octo Balance Beach.unity
+    guid: 9f8f97f208440e94cb24e9e29ac55584
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/SelectInOrder/SelectInOrder.unity
+    guid: 46afb46d10f275d408ba33f3dffb3a06
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Restore the Balance/Shloka Restore
+      the Balance.unity
+    guid: 321666ccf8f3f6c43b2fc694e4fd6284
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/ArrangeSteps/ArrangeSteps.unity
+    guid: 58080739b5c1813469ce3952c583fab7
+  - enabled: 1
+    path: Assets/Scenes/MiniGames/Shloka Island/Sequential Image Selection Minigame/Sequential
+      Image Minigame.unity
+    guid: 3594f5b938d5d4e4eabb621d866c974f
+  m_configObjects:
+    com.unity.input.settings: {fileID: 11400000, guid: d5c6b2d12c801ad49b3d271f112bb1ba, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

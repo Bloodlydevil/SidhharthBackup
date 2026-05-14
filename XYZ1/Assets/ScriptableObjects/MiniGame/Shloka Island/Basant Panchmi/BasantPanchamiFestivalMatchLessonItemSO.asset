@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 838987bbb7848cf4eb54366174dbe40d, type: 3}
+  m_Name: BasantPanchamiFestivalMatchLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::FestivalMatchLessonItemSO
+  transiton: 0
+  cards:
+  - cardSprite: {fileID: 21300000, guid: e7d2ca670f58fb64392e07eab3e1d321, type: 3}
+    isCorrect: 1
+  - cardSprite: {fileID: 21300000, guid: 0259be7b72271244c97d31ea2555eff3, type: 3}
+    isCorrect: 0
+  - cardSprite: {fileID: 21300000, guid: b3b4249a05439064bbe62b1ed848f5a9, type: 3}
+    isCorrect: 0
+  - cardSprite: {fileID: 21300000, guid: e51ed1c38d0ac174cbec34006714057c, type: 3}
+    isCorrect: 0
+  - cardSprite: {fileID: 21300000, guid: c6eb70566cbd30b498a961d177f11f01, type: 3}
+    isCorrect: 1
+  - cardSprite: {fileID: 21300000, guid: 8e4e267ed47b3284b887536b26182ff1, type: 3}
+    isCorrect: 1
+  - cardSprite: {fileID: 21300000, guid: 165e68f277bc2194f8ea9fbaeb680b10, type: 3}
+    isCorrect: 1
+  - cardSprite: {fileID: 21300000, guid: c888daa71bee7c34c806043b2d6ec222, type: 3}
+    isCorrect: 1
+  background: {fileID: 21300000, guid: 9631cb4e2c3949e41ae129675627cbe0, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotIdle: {fileID: 21300000, guid: a2a460468526c36439fc3159001ec77f, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 282c68b81a5b9224eb0005280dde336b, type: 3}
+  headingText: Drag the correct cards!
+  questionDialogueText: Match the cards that are Basant Panchami related!
+  correctDialogue: Keep going!
+  wrongDialogue: Try again!
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  questionDialogueAudio: {fileID: 8300000, guid: 225f35b1c30a43049874a2f25301e87d, type: 3}
+  correctDialogueAudio: {fileID: 8300000, guid: a62ca4dbc41792441bab9bd442a15ce9, type: 3}
+  wrongDialogueAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 1

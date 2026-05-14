@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ad2eae4728cb164b899299a696c3e39, type: 3}
+  m_Name: HoliBalloonLessonItem
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaIslandBalloonLessonItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  balloons:
+  - balloonSprite: {fileID: 21300000, guid: f94780ff4e78b204093468f85f8cf255, type: 3}
+    isCorrect: 0
+    feedbackDialogue: No Not Quite!
+    feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 19ec0776d9f11224ca372ab45adc08bf, type: 3}
+    isCorrect: 0
+    feedbackDialogue: No Not Quite!
+    feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 25d8b86955b209d4e9b7e0e1f1800e2b, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! That is a water ballon.
+    feedbackAudio: {fileID: 8300000, guid: c8c98bf0de16727438ade8f029da5c45, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 607061d66029dd64289b8e351e07490a, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! That is Mithai.
+    feedbackAudio: {fileID: 8300000, guid: fcb43f297cf274842946c3a16f7e998b, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: bb9da6d1448fece40aa6048dc41e51d8, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! Those are dry Colors.
+    feedbackAudio: {fileID: 8300000, guid: c0ea8b76d0160454aa6fabeaa40321cd, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 4edea57ce842c0f47817825436d6c711, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! That is a Holika wood.
+    feedbackAudio: {fileID: 8300000, guid: 961f547ab776e7940ad12b4e03a8643b, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  background: {fileID: 21300000, guid: aaf00686244d1f34ea2b25f492f371b2, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotNormal: {fileID: 21300000, guid: 550a8afcda8e77249b1eb6e5cd73c18b, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 54ac8c313bebb7641ba1fd96887bd1fb, type: 3}
+  headingText: Pop the balloons that are matching with Holi
+  dialogueText: Pop the correct Ballons.
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  QuestionAudio: {fileID: 8300000, guid: 09ae26f237871ee478039b171525f629, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 0
+  isPlatformer: 1
+  sceneToLoad: 0

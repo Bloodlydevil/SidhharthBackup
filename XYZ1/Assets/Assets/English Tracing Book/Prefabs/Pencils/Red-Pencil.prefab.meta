@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e13a0aad266976e47af672f3ad6a8a8c
+timeCreated: 1437371861
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Pencils/Red-Pencil.prefab
+  uploadId: 757176

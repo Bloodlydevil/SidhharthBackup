@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f373cc39d8981046b8874d9a8c80778, type: 3}
+  m_Name: MakarSanskrantiPronunciationLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaPronunciationLessonItemSO
+  transiton: 0
+  words:
+  - wordSprite: {fileID: 21300000, guid: 129843c1b075b5b4ab628999b4c73076, type: 3}
+    wordAudio: {fileID: 8300000, guid: c7414f7d330b9534ebf65037d6e9e260, type: 3}
+  - wordSprite: {fileID: 21300000, guid: 5a5087942e5703645835b93b1a8b2d5c, type: 3}
+    wordAudio: {fileID: 8300000, guid: 1edcbbde964f4ba4597b973325637425, type: 3}
+  - wordSprite: {fileID: 21300000, guid: 2d8d0f7d4ee7ef34dabca06e7b99c7f2, type: 3}
+    wordAudio: {fileID: 8300000, guid: 7a94b148b8ff37448a485de0c2525dd7, type: 3}
+  background: {fileID: 21300000, guid: e82f550724396004c8a85db742b941a8, type: 3}
+  shlokaPanelBackground: {fileID: 21300000, guid: 5e96df5495ab67943b34adf1b24a721b, type: 3}
+  mascotQuestion: {fileID: 21300000, guid: 961148a946c7fcf42a4e24100300d0e7, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 056c9fd52f360ce438b1da1f46aabd3c, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: c54b7ffa6a90b5a4984a0c2a022d9663, type: 3}
+  headingText: Makar Sankranti Story
+  mascotDialogue: Learn how to pronounce!
+  mascotCorrectDialogue: Now you know how to pronounce the shloka!
+  dialogueQuestionAudio: {fileID: 8300000, guid: 7325133e00cf86742852ab0c388a7b7d, type: 3}
+  correctAudio: {fileID: 8300000, guid: e7c3bb1ef5564e541a7989578bf7ef23, type: 3}
+  wrongAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}

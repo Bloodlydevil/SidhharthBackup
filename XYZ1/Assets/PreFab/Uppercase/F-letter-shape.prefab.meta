@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2f9d237be5168cc448c6c163cee55d7b
+timeCreated: 1546942958
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Uppercase/F-letter-shape.prefab
+  uploadId: 757176

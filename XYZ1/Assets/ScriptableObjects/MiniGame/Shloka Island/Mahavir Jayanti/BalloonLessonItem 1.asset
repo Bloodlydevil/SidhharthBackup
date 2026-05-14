@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ad2eae4728cb164b899299a696c3e39, type: 3}
+  m_Name: BalloonLessonItem 1
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaIslandBalloonLessonItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  balloons:
+  - balloonSprite: {fileID: 21300000, guid: e1cead128a7e0704f82b9706ae2c4a7c, type: 3}
+    isCorrect: 0
+    feedbackDialogue: No Not Quite!
+    feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 172964ada68e9cd469c9f0ce03a71e7b, type: 3}
+    isCorrect: 0
+    feedbackDialogue: No Not Quite!
+    feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 1e5ea7fc1b5da314a9898ca9e6a0fe1a, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! That is Navratri food
+    feedbackAudio: {fileID: 8300000, guid: 5258bfd1e536e3a45ada26c805a8555c, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 9780597a1e4147241b3cd1f6b92e2da2, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! That is a Crown
+    feedbackAudio: {fileID: 8300000, guid: f95fead2d748e8044af61beebfee4e80, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 3cd3207415b023c448168bab63608f3f, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! Those are  godess Durga's Charan!
+    feedbackAudio: {fileID: 8300000, guid: b8b8f743aa8fbea4587c0af0dbcd2db6, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: f2c245ea2d9ebba498cc10dd42cebbff, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! Those are Dandiya!
+    feedbackAudio: {fileID: 8300000, guid: e905c109abf9b5d48ad8df14ffd4be02, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  background: {fileID: 21300000, guid: a04fb6d7f145b454e937480fe4622e71, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotNormal: {fileID: 21300000, guid: df5978a415168be44995a8694d770e20, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 431102697852c924396b3bd8ba020476, type: 3}
+  headingText: Pop the balloons that are matching with Mahavir Jayanti
+  dialogueText: Pop the correct Ballons.
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  QuestionAudio: {fileID: 8300000, guid: 70b19cb7f214f6045aa92168a8e47631, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 0
+  isPlatformer: 1
+  sceneToLoad: 0

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: Mahabharat Island
+  m_EditorClassIdentifier: Assembly-CSharp::LessonSO
+  LessonName: Mahabharat
+  OnAllLessonFinisedScene: 3
+  LessonItems:
+  - {fileID: 11400000, guid: d9257ae86e6edde4b86b973a2f5fc669, type: 2}
+  - {fileID: 11400000, guid: b449e25a9f5e93e4b9c0fb6a4025911a, type: 2}
+  - {fileID: 11400000, guid: ef30acf403df12e47af766da49271317, type: 2}
+  - {fileID: 11400000, guid: 63e9c70874df43f4ea3123c6792d32e0, type: 2}
+  - {fileID: 11400000, guid: 8c78e83529a5d63438051637ed2763ac, type: 2}
+  - {fileID: 11400000, guid: cbb0397ca9c5db24c943896bfbfcc097, type: 2}
+  - {fileID: 11400000, guid: 3bdde38efcca31a4ab96852f08ede5c3, type: 2}
+  - {fileID: 11400000, guid: 337149aa010f30d469e2740675967274, type: 2}
+  - {fileID: 11400000, guid: a1ffb6833cd4cff4e964365a3ca3b093, type: 2}

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f145692b6bc66704d91e4c67cf65435b
+timeCreated: 1548169604
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Lowercase/y-letter-shape.prefab
+  uploadId: 757176

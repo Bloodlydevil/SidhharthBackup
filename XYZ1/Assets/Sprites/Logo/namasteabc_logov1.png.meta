@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 2917833fe19629245a7d40eb4f45a8a0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7984646314899339797
+    second: namasteabc_logov1_0
+  - first:
+      213: -631206260486237398
+    second: namasteabc_logov1_1
+  - first:
+      213: 6731943908541742933
+    second: namasteabc_logov1_2
+  - first:
+      213: 2040538532863655276
+    second: namasteabc_logov1_3
+  - first:
+      213: 778073721333645892
+    second: namasteabc_logov1_4
+  - first:
+      213: 344562748090750768
+    second: namasteabc_logov1_5
+  - first:
+      213: 5664730565546019410
+    second: namasteabc_logov1_6
+  - first:
+      213: -2073218162087547284
+    second: namasteabc_logov1_7
+  - first:
+      213: 2961876051141022910
+    second: namasteabc_logov1_8
+  - first:
+      213: -7323694965142182215
+    second: namasteabc_logov1_9
+  - first:
+      213: -5019500918220575183
+    second: namasteabc_logov1_10
+  - first:
+      213: 4225968209846460096
+    second: namasteabc_logov1_11
+  - first:
+      213: 3693177672771084366
+    second: namasteabc_logov1_12
+  - first:
+      213: -5117545117846521323
+    second: namasteabc_logov1_13
+  - first:
+      213: 1606014960749070717
+    second: namasteabc_logov1_14
+  - first:
+      213: 1529087695513573619
+    second: namasteabc_logov1_15
+  - first:
+      213: -5370539580328652913
+    second: namasteabc_logov1_16
+  - first:
+      213: -556681599583196140
+    second: namasteabc_logov1_17
+  - first:
+      213: 339045520777006452
+    second: namasteabc_logov1_18
+  - first:
+      213: -4026475367548177040
+    second: namasteabc_logov1_19
+  - first:
+      213: 2512520357521755390
+    second: namasteabc_logov1_20
+  - first:
+      213: -1488004972116681821
+    second: namasteabc_logov1_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 1
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: namasteabc_logov1_0
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 638
+        width: 144
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51af4b8d4892fce60800000000000000
+      internalID: 7984646314899339797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_1
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 823
+        width: 57
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2317b710418d37f0800000000000000
+      internalID: -631206260486237398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_2
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 725
+        width: 136
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f3c74415bac6d50800000000000000
+      internalID: 6731943908541742933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_3
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 712
+        width: 161
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6db5d10cf2715c10800000000000000
+      internalID: 2040538532863655276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_4
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 458
+        width: 380
+        height: 364
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44288295de54cca00800000000000000
+      internalID: 778073721333645892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_5
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 652
+        width: 72
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03718ca6ef128c400800000000000000
+      internalID: 344562748090750768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_6
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 510
+        width: 123
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a0ba3bf6a2d9e40800000000000000
+      internalID: 5664730565546019410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_7
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 495
+        width: 130
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6e22e2e0137a33e0800000000000000
+      internalID: -2073218162087547284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_8
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 512
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb45ff86392ba1920800000000000000
+      internalID: 2961876051141022910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_9
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 339
+        width: 112
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b622675b320d5a90800000000000000
+      internalID: -7323694965142182215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_10
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 481
+        width: 58
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e27b36286275ab0800000000000000
+      internalID: -5019500918220575183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_11
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 337
+        width: 100
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ceddfb52b7a5aa30800000000000000
+      internalID: 4225968209846460096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_12
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 339
+        width: 154
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40aceda68dc04330800000000000000
+      internalID: 3693177672771084366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_13
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 337
+        width: 101
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a39b844d3daf8b0800000000000000
+      internalID: -5117545117846521323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_14
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 338
+        width: 89
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7949670916b94610800000000000000
+      internalID: 1606014960749070717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_15
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 337
+        width: 79
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8d1895829683510800000000000000
+      internalID: 1529087695513573619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_16
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 337
+        width: 94
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8fc55eb4b20875b0800000000000000
+      internalID: -5370539580328652913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_17
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 171
+        width: 128
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41ce8dbd8054648f0800000000000000
+      internalID: -556681599583196140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_18
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 165
+        width: 137
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47dc994da1884b400800000000000000
+      internalID: 339045520777006452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_19
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 165
+        width: 116
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0753e648cf51f18c0800000000000000
+      internalID: -4026475367548177040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_20
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 164
+        width: 134
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc850904f34ed220800000000000000
+      internalID: 2512520357521755390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: namasteabc_logov1_21
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 185
+        width: 77
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ab58f49c5b895be0800000000000000
+      internalID: -1488004972116681821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      namasteabc_logov1_0: 7984646314899339797
+      namasteabc_logov1_1: -631206260486237398
+      namasteabc_logov1_10: -5019500918220575183
+      namasteabc_logov1_11: 4225968209846460096
+      namasteabc_logov1_12: 3693177672771084366
+      namasteabc_logov1_13: -5117545117846521323
+      namasteabc_logov1_14: 1606014960749070717
+      namasteabc_logov1_15: 1529087695513573619
+      namasteabc_logov1_16: -5370539580328652913
+      namasteabc_logov1_17: -556681599583196140
+      namasteabc_logov1_18: 339045520777006452
+      namasteabc_logov1_19: -4026475367548177040
+      namasteabc_logov1_2: 6731943908541742933
+      namasteabc_logov1_20: 2512520357521755390
+      namasteabc_logov1_21: -1488004972116681821
+      namasteabc_logov1_3: 2040538532863655276
+      namasteabc_logov1_4: 778073721333645892
+      namasteabc_logov1_5: 344562748090750768
+      namasteabc_logov1_6: 5664730565546019410
+      namasteabc_logov1_7: -2073218162087547284
+      namasteabc_logov1_8: 2961876051141022910
+      namasteabc_logov1_9: -7323694965142182215
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

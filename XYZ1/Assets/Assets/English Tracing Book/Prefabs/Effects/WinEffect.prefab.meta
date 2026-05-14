@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 57737b35f9d85114ba7ee8e8b45a2a1f
+timeCreated: 1466334944
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Effects/WinEffect.prefab
+  uploadId: 757176

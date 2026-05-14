@@ -1,0 +1,30 @@
+fileFormatVersion: 2
+guid: 5a96f9d8c9b096740b71424e60834773
+AudioImporter:
+  externalObjects: {}
+  serializedVersion: 8
+  defaultSettings:
+    serializedVersion: 2
+    loadType: 0
+    sampleRateSetting: 0
+    sampleRateOverride: 44100
+    compressionFormat: 1
+    quality: 1
+    conversionMode: 0
+    preloadAudioData: 0
+  platformSettingOverrides: {}
+  forceToMono: 0
+  normalize: 1
+  loadInBackground: 0
+  ambisonic: 0
+  3D: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Sounds/completed.wav
+  uploadId: 757176

@@ -1,0 +1,2457 @@
+fileFormatVersion: 2
+guid: 926944e0583be894dad6bf10de4a1de4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -10728909909821141
+    second: Zig-Zag-Line-Dot_0
+  - first:
+      213: -8962266707357484654
+    second: Zig-Zag-Line-Dot_1
+  - first:
+      213: 2186133742311056271
+    second: Zig-Zag-Line-Dot_2
+  - first:
+      213: 4804421880161780554
+    second: Zig-Zag-Line-Dot_3
+  - first:
+      213: -5433668298867960835
+    second: Zig-Zag-Line-Dot_4
+  - first:
+      213: 337602409078291965
+    second: Zig-Zag-Line-Dot_5
+  - first:
+      213: 3827643830609942200
+    second: Zig-Zag-Line-Dot_6
+  - first:
+      213: -5798916697203728394
+    second: Zig-Zag-Line-Dot_7
+  - first:
+      213: 6075756684121307605
+    second: Zig-Zag-Line-Dot_8
+  - first:
+      213: 288690690734817150
+    second: Zig-Zag-Line-Dot_9
+  - first:
+      213: 560447439392266974
+    second: Zig-Zag-Line-Dot_10
+  - first:
+      213: 5689467377983341532
+    second: Zig-Zag-Line-Dot_11
+  - first:
+      213: 6549079536755967917
+    second: Zig-Zag-Line-Dot_12
+  - first:
+      213: -6201906914002650411
+    second: Zig-Zag-Line-Dot_13
+  - first:
+      213: 8593246664755479775
+    second: Zig-Zag-Line-Dot_14
+  - first:
+      213: 7823257091148837278
+    second: Zig-Zag-Line-Dot_15
+  - first:
+      213: -1966758814058144699
+    second: Zig-Zag-Line-Dot_16
+  - first:
+      213: 2867883902116473329
+    second: Zig-Zag-Line-Dot_17
+  - first:
+      213: 1503198208621813866
+    second: Zig-Zag-Line-Dot_18
+  - first:
+      213: 5759274299166292938
+    second: Zig-Zag-Line-Dot_19
+  - first:
+      213: -4003839283818350015
+    second: Zig-Zag-Line-Dot_20
+  - first:
+      213: -797221142003786541
+    second: Zig-Zag-Line-Dot_21
+  - first:
+      213: 6527737712040989490
+    second: Zig-Zag-Line-Dot_22
+  - first:
+      213: 6249897376091080206
+    second: Zig-Zag-Line-Dot_23
+  - first:
+      213: 1224601614940787143
+    second: Zig-Zag-Line-Dot_24
+  - first:
+      213: 6010303550351068765
+    second: Zig-Zag-Line-Dot_25
+  - first:
+      213: 8667718557050730857
+    second: Zig-Zag-Line-Dot_26
+  - first:
+      213: 7364713491736936216
+    second: Zig-Zag-Line-Dot_27
+  - first:
+      213: 3179750329300388989
+    second: Zig-Zag-Line-Dot_28
+  - first:
+      213: 5373013232322810336
+    second: Zig-Zag-Line-Dot_29
+  - first:
+      213: 319259350881132986
+    second: Zig-Zag-Line-Dot_30
+  - first:
+      213: -8264225893248745093
+    second: Zig-Zag-Line-Dot_31
+  - first:
+      213: 6548122073622970777
+    second: Zig-Zag-Line-Dot_32
+  - first:
+      213: 4345305326865073736
+    second: Zig-Zag-Line-Dot_33
+  - first:
+      213: 3264867496484451469
+    second: Zig-Zag-Line-Dot_34
+  - first:
+      213: -7213187399564945237
+    second: Zig-Zag-Line-Dot_35
+  - first:
+      213: -58866517035450858
+    second: Zig-Zag-Line-Dot_36
+  - first:
+      213: -2532964701781735038
+    second: Zig-Zag-Line-Dot_37
+  - first:
+      213: 6712172945011025739
+    second: Zig-Zag-Line-Dot_38
+  - first:
+      213: 8339971495145663527
+    second: Zig-Zag-Line-Dot_39
+  - first:
+      213: -6408133417503929907
+    second: Zig-Zag-Line-Dot_40
+  - first:
+      213: 1883854794822506763
+    second: Zig-Zag-Line-Dot_41
+  - first:
+      213: -7360357103814701685
+    second: Zig-Zag-Line-Dot_42
+  - first:
+      213: -9074244364838457922
+    second: Zig-Zag-Line-Dot_43
+  - first:
+      213: 4874106676123034579
+    second: Zig-Zag-Line-Dot_44
+  - first:
+      213: 6079226523747853714
+    second: Zig-Zag-Line-Dot_45
+  - first:
+      213: -3209500213493128288
+    second: Zig-Zag-Line-Dot_46
+  - first:
+      213: 6077637957607315212
+    second: Zig-Zag-Line-Dot_47
+  - first:
+      213: 4411897327039277282
+    second: Zig-Zag-Line-Dot_48
+  - first:
+      213: 3902380489449909088
+    second: Zig-Zag-Line-Dot_49
+  - first:
+      213: 7271718906750733139
+    second: Zig-Zag-Line-Dot_50
+  - first:
+      213: -4852416151784048492
+    second: Zig-Zag-Line-Dot_51
+  - first:
+      213: -4621649675230458526
+    second: Zig-Zag-Line-Dot_52
+  - first:
+      213: -4174701449946018877
+    second: Zig-Zag-Line-Dot_53
+  - first:
+      213: 177036179989498948
+    second: Zig-Zag-Line-Dot_54
+  - first:
+      213: -5465221681003596002
+    second: Zig-Zag-Line-Dot_55
+  - first:
+      213: 7170798519804059182
+    second: Zig-Zag-Line-Dot_56
+  - first:
+      213: -539271473111171253
+    second: Zig-Zag-Line-Dot_57
+  - first:
+      213: -677991031354449152
+    second: Zig-Zag-Line-Dot_58
+  - first:
+      213: -223812717757162925
+    second: Zig-Zag-Line-Dot_59
+  - first:
+      213: -2968736476522491280
+    second: Zig-Zag-Line-Dot_60
+  - first:
+      213: 4869050671095684361
+    second: Zig-Zag-Line-Dot_61
+  - first:
+      213: -94159246409011508
+    second: Zig-Zag-Line-Dot_62
+  - first:
+      213: 7400750976786475048
+    second: Zig-Zag-Line-Dot_63
+  - first:
+      213: -3480820375008997823
+    second: Zig-Zag-Line-Dot_64
+  - first:
+      213: 7181876507982099832
+    second: Zig-Zag-Line-Dot_65
+  - first:
+      213: 3858565186532116513
+    second: Zig-Zag-Line-Dot_66
+  - first:
+      213: 6723705016490943211
+    second: Zig-Zag-Line-Dot_67
+  - first:
+      213: -383757619123292845
+    second: Zig-Zag-Line-Dot_68
+  - first:
+      213: -2444673075215907377
+    second: Zig-Zag-Line-Dot_69
+  - first:
+      213: -2172243944610964021
+    second: Zig-Zag-Line-Dot_70
+  - first:
+      213: -525189595330891917
+    second: Zig-Zag-Line-Dot_71
+  - first:
+      213: 2537308029343822492
+    second: Zig-Zag-Line-Dot_72
+  - first:
+      213: -2486742168005222446
+    second: Zig-Zag-Line-Dot_73
+  - first:
+      213: -4908717748446654751
+    second: Zig-Zag-Line-Dot_74
+  - first:
+      213: 2639081338652385804
+    second: Zig-Zag-Line-Dot_75
+  - first:
+      213: -5950498197475878021
+    second: Zig-Zag-Line-Dot_76
+  - first:
+      213: -4080768896875636165
+    second: Zig-Zag-Line-Dot_77
+  - first:
+      213: -2346609655057371105
+    second: Zig-Zag-Line-Dot_78
+  - first:
+      213: -7753339776496842784
+    second: Zig-Zag-Line-Dot_79
+  - first:
+      213: -3485851369821556455
+    second: Zig-Zag-Line-Dot_80
+  - first:
+      213: -6138406794355188403
+    second: Zig-Zag-Line-Dot_81
+  - first:
+      213: 3988030489160343589
+    second: Zig-Zag-Line-Dot_82
+  - first:
+      213: -743187018806386225
+    second: Zig-Zag-Line-Dot_83
+  - first:
+      213: 8096502245841171579
+    second: Zig-Zag-Line-Dot_84
+  - first:
+      213: 4451511634199059633
+    second: Zig-Zag-Line-Dot_85
+  - first:
+      213: 2136778763193186179
+    second: Zig-Zag-Line-Dot_86
+  - first:
+      213: 5580719352199878716
+    second: Zig-Zag-Line-Dot_87
+  - first:
+      213: 8114831329929547405
+    second: Zig-Zag-Line-Dot_88
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 1
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_0
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 630
+        width: 31
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b297ffffc12e9dff0800000000000000
+      internalID: -10728909909821141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_1
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 635
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299b5ade9e1af9380800000000000000
+      internalID: -8962266707357484654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_2
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 602
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8322f55e05b65e10800000000000000
+      internalID: 2186133742311056271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_3
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 601
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a43482ebe3cbca240800000000000000
+      internalID: 4804421880161780554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_4
+      rect:
+        serializedVersion: 2
+        x: 1801
+        y: 608
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df39ca2987bb794b0800000000000000
+      internalID: -5433668298867960835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_5
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 606
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd7d643a976fa400800000000000000
+      internalID: 337602409078291965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_6
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 573
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b69832c8c58e1530800000000000000
+      internalID: 3827643830609942200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_7
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 572
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff1715ecfb168fa0800000000000000
+      internalID: -5798916697203728394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_8
+      rect:
+        serializedVersion: 2
+        x: 1773
+        y: 579
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d971c2738c615450800000000000000
+      internalID: 6075756684121307605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_9
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 577
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ff53757a2a10400800000000000000
+      internalID: 288690690734817150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_10
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 544
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edad04c0afb17c700800000000000000
+      internalID: 560447439392266974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_11
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 543
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3ced9af6c05fe40800000000000000
+      internalID: 5689467377983341532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_12
+      rect:
+        serializedVersion: 2
+        x: 1746
+        y: 550
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da78e12e32103ea50800000000000000
+      internalID: 6549079536755967917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_13
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 548
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da35d455866ee9a0800000000000000
+      internalID: -6201906914002650411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_14
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 515
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd48f080058514770800000000000000
+      internalID: 8593246664755479775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_15
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 514
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e917b7000eac19c60800000000000000
+      internalID: 7823257091148837278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_16
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 521
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c1239674ba4b4e0800000000000000
+      internalID: -1966758814058144699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_17
+      rect:
+        serializedVersion: 2
+        x: 1945
+        y: 519
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9a6bad635ccc720800000000000000
+      internalID: 2867883902116473329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_18
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 486
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6028e37ece6cd410800000000000000
+      internalID: 1503198208621813866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_19
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 485
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbf7dd067d0def40800000000000000
+      internalID: 5759274299166292938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_20
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 492
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ab04672618f68c0800000000000000
+      internalID: -4003839283818350015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_21
+      rect:
+        serializedVersion: 2
+        x: 1973
+        y: 490
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dcde6f5893bfe4f0800000000000000
+      internalID: -797221142003786541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_22
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 457
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233df191dde279a50800000000000000
+      internalID: 6527737712040989490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_23
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 456
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e060e88dc881cb650800000000000000
+      internalID: 6249897376091080206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_24
+      rect:
+        serializedVersion: 2
+        x: 1662
+        y: 463
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c15ae93ea8aef010800000000000000
+      internalID: 1224601614940787143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_25
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 461
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5ec1fe2c33e86350800000000000000
+      internalID: 6010303550351068765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_26
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 428
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969f116aa1ce94870800000000000000
+      internalID: 8667718557050730857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_27
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 427
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81fb18b96e7b43660800000000000000
+      internalID: 7364713491736936216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_28
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 434
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c8164d31eb02c20800000000000000
+      internalID: 3179750329300388989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_29
+      rect:
+        serializedVersion: 2
+        x: 2028
+        y: 432
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1131e3117c09a40800000000000000
+      internalID: 5373013232322810336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_30
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 399
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab1ed7820bc3e6400800000000000000
+      internalID: 319259350881132986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_31
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 398
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71c259f5529f4d80800000000000000
+      internalID: -8264225893248745093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_32
+      rect:
+        serializedVersion: 2
+        x: 1607
+        y: 405
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9910130255a9fda50800000000000000
+      internalID: 6548122073622970777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_33
+      rect:
+        serializedVersion: 2
+        x: 2056
+        y: 403
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 846c7602c20ad4c30800000000000000
+      internalID: 4345305326865073736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_34
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 370
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84bca6a0b32f4d20800000000000000
+      internalID: 3264867496484451469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_35
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 369
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba89b96f64c95eb90800000000000000
+      internalID: -7213187399564945237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_36
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 376
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61effe2f63dde2ff0800000000000000
+      internalID: -58866517035450858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_37
+      rect:
+        serializedVersion: 2
+        x: 2084
+        y: 374
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28942b1260a19dcd0800000000000000
+      internalID: -2532964701781735038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_38
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 341
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47ae5a1bbd662d50800000000000000
+      internalID: 6712172945011025739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_39
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 340
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c6a0543e78db370800000000000000
+      internalID: 8339971495145663527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_40
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 347
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc94e58cb9cb117a0800000000000000
+      internalID: -6408133417503929907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_41
+      rect:
+        serializedVersion: 2
+        x: 2111
+        y: 345
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09dfcd64fbc42a10800000000000000
+      internalID: 1883854794822506763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_42
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 312
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d0a1ff532cad990800000000000000
+      internalID: -7360357103814701685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_43
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 311
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebda6bcd3dec11280800000000000000
+      internalID: -9074244364838457922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_44
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 318
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d36ca3a23e44a340800000000000000
+      internalID: 4874106676123034579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_45
+      rect:
+        serializedVersion: 2
+        x: 2139
+        y: 316
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295af117050cd5450800000000000000
+      internalID: 6079226523747853714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_46
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 283
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a3a33c7f809573d0800000000000000
+      internalID: -3209500213493128288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_47
+      rect:
+        serializedVersion: 2
+        x: 941
+        y: 282
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c075d90958b185450800000000000000
+      internalID: 6077637957607315212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_48
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 289
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8eba36e353a3d30800000000000000
+      internalID: 4411897327039277282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_49
+      rect:
+        serializedVersion: 2
+        x: 2167
+        y: 287
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06ba314216a082630800000000000000
+      internalID: 3902380489449909088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_50
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 254
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b8e5781d55ae460800000000000000
+      internalID: 7271718906750733139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_51
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 253
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4983b8a1831c8acb0800000000000000
+      internalID: -4852416151784048492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_52
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 260
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26dc69f5b1a9cdfb0800000000000000
+      internalID: -4621649675230458526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_53
+      rect:
+        serializedVersion: 2
+        x: 2194
+        y: 258
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbc8a8562b7016c0800000000000000
+      internalID: -4174701449946018877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_54
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 225
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c8aacb775f47200800000000000000
+      internalID: 177036179989498948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_55
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 224
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17740d46d1a724b0800000000000000
+      internalID: -5465221681003596002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_56
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 231
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e51d0e24bc38360800000000000000
+      internalID: 7170798519804059182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_57
+      rect:
+        serializedVersion: 2
+        x: 2222
+        y: 229
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ff4bfc37f1488f0800000000000000
+      internalID: -539271473111171253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_58
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 196
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003a737cfba4796f0800000000000000
+      internalID: -677991031354449152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_59
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 195
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a9eddd48bd4ecf0800000000000000
+      internalID: -223812717757162925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_60
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 202
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072d12557edecc6d0800000000000000
+      internalID: -2968736476522491280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_61
+      rect:
+        serializedVersion: 2
+        x: 2250
+        y: 200
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d190cb9c7529340800000000000000
+      internalID: 4869050671095684361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_62
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 167
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccee87d0aaa71bef0800000000000000
+      internalID: -94159246409011508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_63
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 166
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828ab727dcfb4b660800000000000000
+      internalID: 7400750976786475048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_64
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 173
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e85a4af44a1bfc0800000000000000
+      internalID: -3480820375008997823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_65
+      rect:
+        serializedVersion: 2
+        x: 2278
+        y: 171
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875fefef1a62ba360800000000000000
+      internalID: 7181876507982099832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_66
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 138
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1288fe5f7906c8530800000000000000
+      internalID: 3858565186532116513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_67
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 137
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2647ab6166f4d50800000000000000
+      internalID: 6723705016490943211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_68
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 144
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3557e488a7e9caaf0800000000000000
+      internalID: -383757619123292845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_69
+      rect:
+        serializedVersion: 2
+        x: 2305
+        y: 142
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc54bcf5ac6c21ed0800000000000000
+      internalID: -2444673075215907377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_70
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 109
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd58f334a3aad1e0800000000000000
+      internalID: -2172243944610964021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_71
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 107
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f229a78d626b8f0800000000000000
+      internalID: -525189595330891917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_72
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 115
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c92f8ce9534563320800000000000000
+      internalID: 2537308029343822492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_73
+      rect:
+        serializedVersion: 2
+        x: 2333
+        y: 113
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df501c6c215d7dd0800000000000000
+      internalID: -2486742168005222446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_74
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 80
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ee8e2d173bb0ebb0800000000000000
+      internalID: -4908717748446654751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_75
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 79
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02ecbbbe76ef9420800000000000000
+      internalID: 2639081338652385804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_76
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 86
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b19de9a659b6da0800000000000000
+      internalID: -5950498197475878021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_77
+      rect:
+        serializedVersion: 2
+        x: 2361
+        y: 84
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ad3432f423e57c0800000000000000
+      internalID: -4080768896875636165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_78
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 51
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10bdcb93fa2f6fd0800000000000000
+      internalID: -2346609655057371105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_79
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 50
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7cffe5d8a966490800000000000000
+      internalID: -7753339776496842784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_80
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 57
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9113af1e5a4cf9fc0800000000000000
+      internalID: -3485851369821556455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_81
+      rect:
+        serializedVersion: 2
+        x: 2388
+        y: 55
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d5d9f0b8fffcaa0800000000000000
+      internalID: -6138406794355188403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_82
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 21
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52064d3b994585730800000000000000
+      internalID: 3988030489160343589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_83
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 20
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc12d5e085bafa5f0800000000000000
+      internalID: -743187018806386225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_84
+      rect:
+        serializedVersion: 2
+        x: 1247
+        y: 27
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74f38e35ed8c5070800000000000000
+      internalID: 8096502245841171579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_85
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 25
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc14f50f32f6cd30800000000000000
+      internalID: 4451511634199059633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_86
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3877ab7c6fc57ad10800000000000000
+      internalID: 2136778763193186179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_87
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 0
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c389503dea2b27d40800000000000000
+      internalID: 5580719352199878716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Zig-Zag-Line-Dot_88
+      rect:
+        serializedVersion: 2
+        x: 2444
+        y: 4
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e49a0b91cad9070800000000000000
+      internalID: 8114831329929547405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Zig-Zag-Line-Dot_0: -10728909909821141
+      Zig-Zag-Line-Dot_1: -8962266707357484654
+      Zig-Zag-Line-Dot_10: 560447439392266974
+      Zig-Zag-Line-Dot_11: 5689467377983341532
+      Zig-Zag-Line-Dot_12: 6549079536755967917
+      Zig-Zag-Line-Dot_13: -6201906914002650411
+      Zig-Zag-Line-Dot_14: 8593246664755479775
+      Zig-Zag-Line-Dot_15: 7823257091148837278
+      Zig-Zag-Line-Dot_16: -1966758814058144699
+      Zig-Zag-Line-Dot_17: 2867883902116473329
+      Zig-Zag-Line-Dot_18: 1503198208621813866
+      Zig-Zag-Line-Dot_19: 5759274299166292938
+      Zig-Zag-Line-Dot_2: 2186133742311056271
+      Zig-Zag-Line-Dot_20: -4003839283818350015
+      Zig-Zag-Line-Dot_21: -797221142003786541
+      Zig-Zag-Line-Dot_22: 6527737712040989490
+      Zig-Zag-Line-Dot_23: 6249897376091080206
+      Zig-Zag-Line-Dot_24: 1224601614940787143
+      Zig-Zag-Line-Dot_25: 6010303550351068765
+      Zig-Zag-Line-Dot_26: 8667718557050730857
+      Zig-Zag-Line-Dot_27: 7364713491736936216
+      Zig-Zag-Line-Dot_28: 3179750329300388989
+      Zig-Zag-Line-Dot_29: 5373013232322810336
+      Zig-Zag-Line-Dot_3: 4804421880161780554
+      Zig-Zag-Line-Dot_30: 319259350881132986
+      Zig-Zag-Line-Dot_31: -8264225893248745093
+      Zig-Zag-Line-Dot_32: 6548122073622970777
+      Zig-Zag-Line-Dot_33: 4345305326865073736
+      Zig-Zag-Line-Dot_34: 3264867496484451469
+      Zig-Zag-Line-Dot_35: -7213187399564945237
+      Zig-Zag-Line-Dot_36: -58866517035450858
+      Zig-Zag-Line-Dot_37: -2532964701781735038
+      Zig-Zag-Line-Dot_38: 6712172945011025739
+      Zig-Zag-Line-Dot_39: 8339971495145663527
+      Zig-Zag-Line-Dot_4: -5433668298867960835
+      Zig-Zag-Line-Dot_40: -6408133417503929907
+      Zig-Zag-Line-Dot_41: 1883854794822506763
+      Zig-Zag-Line-Dot_42: -7360357103814701685
+      Zig-Zag-Line-Dot_43: -9074244364838457922
+      Zig-Zag-Line-Dot_44: 4874106676123034579
+      Zig-Zag-Line-Dot_45: 6079226523747853714
+      Zig-Zag-Line-Dot_46: -3209500213493128288
+      Zig-Zag-Line-Dot_47: 6077637957607315212
+      Zig-Zag-Line-Dot_48: 4411897327039277282
+      Zig-Zag-Line-Dot_49: 3902380489449909088
+      Zig-Zag-Line-Dot_5: 337602409078291965
+      Zig-Zag-Line-Dot_50: 7271718906750733139
+      Zig-Zag-Line-Dot_51: -4852416151784048492
+      Zig-Zag-Line-Dot_52: -4621649675230458526
+      Zig-Zag-Line-Dot_53: -4174701449946018877
+      Zig-Zag-Line-Dot_54: 177036179989498948
+      Zig-Zag-Line-Dot_55: -5465221681003596002
+      Zig-Zag-Line-Dot_56: 7170798519804059182
+      Zig-Zag-Line-Dot_57: -539271473111171253
+      Zig-Zag-Line-Dot_58: -677991031354449152
+      Zig-Zag-Line-Dot_59: -223812717757162925
+      Zig-Zag-Line-Dot_6: 3827643830609942200
+      Zig-Zag-Line-Dot_60: -2968736476522491280
+      Zig-Zag-Line-Dot_61: 4869050671095684361
+      Zig-Zag-Line-Dot_62: -94159246409011508
+      Zig-Zag-Line-Dot_63: 7400750976786475048
+      Zig-Zag-Line-Dot_64: -3480820375008997823
+      Zig-Zag-Line-Dot_65: 7181876507982099832
+      Zig-Zag-Line-Dot_66: 3858565186532116513
+      Zig-Zag-Line-Dot_67: 6723705016490943211
+      Zig-Zag-Line-Dot_68: -383757619123292845
+      Zig-Zag-Line-Dot_69: -2444673075215907377
+      Zig-Zag-Line-Dot_7: -5798916697203728394
+      Zig-Zag-Line-Dot_70: -2172243944610964021
+      Zig-Zag-Line-Dot_71: -525189595330891917
+      Zig-Zag-Line-Dot_72: 2537308029343822492
+      Zig-Zag-Line-Dot_73: -2486742168005222446
+      Zig-Zag-Line-Dot_74: -4908717748446654751
+      Zig-Zag-Line-Dot_75: 2639081338652385804
+      Zig-Zag-Line-Dot_76: -5950498197475878021
+      Zig-Zag-Line-Dot_77: -4080768896875636165
+      Zig-Zag-Line-Dot_78: -2346609655057371105
+      Zig-Zag-Line-Dot_79: -7753339776496842784
+      Zig-Zag-Line-Dot_8: 6075756684121307605
+      Zig-Zag-Line-Dot_80: -3485851369821556455
+      Zig-Zag-Line-Dot_81: -6138406794355188403
+      Zig-Zag-Line-Dot_82: 3988030489160343589
+      Zig-Zag-Line-Dot_83: -743187018806386225
+      Zig-Zag-Line-Dot_84: 8096502245841171579
+      Zig-Zag-Line-Dot_85: 4451511634199059633
+      Zig-Zag-Line-Dot_86: 2136778763193186179
+      Zig-Zag-Line-Dot_87: 5580719352199878716
+      Zig-Zag-Line-Dot_88: 8114831329929547405
+      Zig-Zag-Line-Dot_9: 288690690734817150
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

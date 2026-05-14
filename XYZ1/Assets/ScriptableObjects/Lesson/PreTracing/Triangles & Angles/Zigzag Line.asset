@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: Zigzag Line
+  m_EditorClassIdentifier: 
+  LessonName: Rectangle
+  OnAllLessonFinisedScene: 7
+  LessonItems:
+  - {fileID: 11400000, guid: 65915eef00941ac45af3eb36b9b17e3e, type: 2}
+  - {fileID: 11400000, guid: b17031c89032dde4782d65d7b038a723, type: 2}
+  - {fileID: 11400000, guid: 9bd4b35d7bc32434791211f762be44e7, type: 2}
+  - {fileID: 11400000, guid: c6af2f23b6334144db6662a48d467042, type: 2}
+  - {fileID: 11400000, guid: 2b1ae057b604a334fae0566c649bfa36, type: 2}

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba311183b136cac4ba704d55eb74153c, type: 3}
+  m_Name: MahashivratriBalanceMinigameLessonitem
+  m_EditorClassIdentifier: Assembly-CSharp::BalanceMinigameLessonitem
+  transiton: 1
+  background: {fileID: -6140512530188042232, guid: 12780c2f1c166eb4a966c40b5f62d4e4, type: 3}
+  imageToBalance: {fileID: 6642058236255513382, guid: 4e4792f3647c69e46bdc2ffe70588e4b, type: 3}
+  buttonImage: {fileID: 5166710636222394586, guid: 38e8d8471fdc3c44994acb1387874491, type: 3}
+  headingText: Balance the Earth
+  headingFont: {fileID: 11400000, guid: 888b25f3fef373b4a90eb2695f88bbdf, type: 2}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  lessonAudio: {fileID: 8300000, guid: d60b473725129cf47bb57ebcc3203024, type: 3}
+  sucessAudio: {fileID: 8300000, guid: a62ca4dbc41792441bab9bd442a15ce9, type: 3}
+  failAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  backwardSkip: 0
+  isPlatformer: 1
+  sceneToLoad: 0

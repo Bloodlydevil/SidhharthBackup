@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e2fa5ea125657c4fbc61c1843d50c14, type: 3}
+  m_Name: Y
+  m_EditorClassIdentifier: 
+  TracingData:
+    letter: 0
+    attempts: 0
+    guided_time_sec: 0
+    unguided_time_sec: 0
+    events: []
+  NameID: Y
+  Question:
+  - Text: Y is for ?
+    Audio: {fileID: 8300000, guid: 6fa4c3dcd2ba26f46877a7b9d0e63aae, type: 3}
+  - Text: Can you find the word that starts with Y ?
+    Audio: {fileID: 8300000, guid: 97c027670a9b9794ea71415e093a6be6, type: 3}
+  - Text: Tap the one that starts with letter Y .
+    Audio: {fileID: 8300000, guid: a56321e3f44f656489cf027cb384fe48, type: 3}
+  Answer: Yamuna
+  Description: "The Yamuna flows free, let\u2019s keep rivers clean!"
+  PronounceSentence: Y for Yamuna
+  showContents: 1
+  prefab: {fileID: 1654421665254196, guid: 39cc1ccf6ac8e1c4698c40b5e059e14a, type: 3}
+  picture: {fileID: 21300000, guid: f33214e0e2600ed46915dcd82fa83b9e, type: 3}
+  clip: {fileID: 8300000, guid: e9d44ae07eddf0c4c84441172b246777, type: 3}
+  starsTimePeriod: 15
+  starsNumber: 0
+  ID: -1
+  isLocked: 1
+  sound: {fileID: 11400000, guid: 433a46c54c91f0f4e9b8d571e8a16d6b, type: 2}

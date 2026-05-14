@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 639914b2c6f0c724fb3577593e243e8d
+timeCreated: 1547990677
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Uppercase/P-letter-shape.prefab
+  uploadId: 757176

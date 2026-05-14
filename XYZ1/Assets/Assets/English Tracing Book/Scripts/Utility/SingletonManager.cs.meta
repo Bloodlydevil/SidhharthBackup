@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: aa39702cd8e5c6b4aa53b0e768b34f87
+timeCreated: 1534328494
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 20
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Scripts/Utility/SingletonManager.cs
+  uploadId: 757176

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 72a79ed5901ed4d459665b44a35f8c35
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Scripts/Utility/Destroy.cs
+  uploadId: 757176

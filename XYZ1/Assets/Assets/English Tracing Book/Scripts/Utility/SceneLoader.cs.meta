@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: bc21ed7226709a0418265b10e40fcb1a
+timeCreated: 1467720507
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Scripts/Utility/SceneLoader.cs
+  uploadId: 757176

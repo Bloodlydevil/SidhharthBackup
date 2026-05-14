@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 55e9b20d4b13b8c4097eb1c83cb9cd5d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -99608561727620787
+    second: Ellipse 59_0
+  - first:
+      213: -3370309098538924539
+    second: Ellipse 59_1
+  - first:
+      213: -6838927115151293801
+    second: Ellipse 59_2
+  - first:
+      213: 8025965645351321859
+    second: Ellipse 59_3
+  - first:
+      213: -7154152742452297878
+    second: Ellipse 59_4
+  - first:
+      213: 7496867139823021004
+    second: Ellipse 59_5
+  - first:
+      213: -6216179400932538065
+    second: Ellipse 59_6
+  - first:
+      213: -4152774282362273644
+    second: Ellipse 59_7
+  - first:
+      213: -7515479299987598890
+    second: Ellipse 59_8
+  - first:
+      213: 6929155602271554199
+    second: Ellipse 59_9
+  - first:
+      213: 938246351901814864
+    second: Ellipse 59_10
+  - first:
+      213: -3207012153400378084
+    second: Ellipse 59_11
+  - first:
+      213: 7502819765471894839
+    second: Ellipse 59_12
+  - first:
+      213: -5557707570370534955
+    second: Ellipse 59_13
+  - first:
+      213: 4589325410811359062
+    second: Ellipse 59_14
+  - first:
+      213: 2339513577691415576
+    second: Ellipse 59_15
+  - first:
+      213: -4296978405754466068
+    second: Ellipse 59_16
+  - first:
+      213: -8916826487460306409
+    second: Ellipse 59_17
+  - first:
+      213: -7782006794528715680
+    second: Ellipse 59_18
+  - first:
+      213: 7575086774617612061
+    second: Ellipse 59_19
+  - first:
+      213: -7848182064910675272
+    second: Ellipse 59_20
+  - first:
+      213: 1608760835336602812
+    second: Ellipse 59_21
+  - first:
+      213: 3010837606077736998
+    second: Ellipse 59_22
+  - first:
+      213: 4652707426388657311
+    second: Ellipse 59_23
+  - first:
+      213: -8580094778891488861
+    second: Ellipse 59_24
+  - first:
+      213: 546004858126148904
+    second: Ellipse 59_25
+  - first:
+      213: 5929141630341002240
+    second: Ellipse 59_26
+  - first:
+      213: -7383106103774042626
+    second: Ellipse 59_27
+  - first:
+      213: 2985664450156401858
+    second: Ellipse 59_28
+  - first:
+      213: 9063594321204037509
+    second: Ellipse 59_29
+  - first:
+      213: 8486458884417908065
+    second: Ellipse 59_30
+  - first:
+      213: -2191706803974561982
+    second: Ellipse 59_31
+  - first:
+      213: -4677106260595632121
+    second: Ellipse 59_32
+  - first:
+      213: -6558251514936713453
+    second: Ellipse 59_33
+  - first:
+      213: 8358938291073839060
+    second: Ellipse 59_34
+  - first:
+      213: -4292976414997198120
+    second: Ellipse 59_35
+  - first:
+      213: -6747535930111310360
+    second: Ellipse 59_36
+  - first:
+      213: -6201173281450188149
+    second: Ellipse 59_37
+  - first:
+      213: -6476410386268308583
+    second: Ellipse 59_38
+  - first:
+      213: 987574259838314148
+    second: Ellipse 59_39
+  - first:
+      213: 8533168304932737033
+    second: Ellipse 59_40
+  - first:
+      213: 9162964939710313416
+    second: Ellipse 59_41
+  - first:
+      213: 8550248720130858277
+    second: Ellipse 59_42
+  - first:
+      213: 6120030015421237256
+    second: Ellipse 59_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 1
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ellipse 59_0
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 665
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4933a57a8e1e9ef0800000000000000
+      internalID: -99608561727620787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_1
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 672
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50602564bb14a31d0800000000000000
+      internalID: -3370309098538924539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_2
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 665
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 792ce90e5004711a0800000000000000
+      internalID: -6838927115151293801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_3
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 625
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30187a62b35f16f60800000000000000
+      internalID: 8025965645351321859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_4
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 648
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f7e3d2cf757bc90800000000000000
+      internalID: -7154152742452297878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_5
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 648
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb237d81f83a0860800000000000000
+      internalID: 7496867139823021004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_6
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 625
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29c05305c1bbb9a0800000000000000
+      internalID: -6216179400932538065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_7
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 596
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4904b63eac16e56c0800000000000000
+      internalID: -4152774282362273644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_8
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 596
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d110773567a3b790800000000000000
+      internalID: -7515479299987598890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_9
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 563
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79acdcade4e492060800000000000000
+      internalID: 6929155602271554199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_10
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 563
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050f9e40612550d00800000000000000
+      internalID: 938246351901814864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_11
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 527
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1db53e10776e73d0800000000000000
+      internalID: -3207012153400378084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_12
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 527
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d5bb633de5f1860800000000000000
+      internalID: 7502819765471894839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_13
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 490
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1a096296e0fd2b0800000000000000
+      internalID: -5557707570370534955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_14
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 490
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65fa516552f80bf30800000000000000
+      internalID: 4589325410811359062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_15
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 451
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8140081243f977020800000000000000
+      internalID: 2339513577691415576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_16
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 451
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce01b7508e01e54c0800000000000000
+      internalID: -4296978405754466068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_17
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 411
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71262239d81114480800000000000000
+      internalID: -8916826487460306409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_18
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 411
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c807c1d02c00490800000000000000
+      internalID: -7782006794528715680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 371
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f97d7794d102960800000000000000
+      internalID: 7575086774617612061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_20
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 371
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b258605ef7a51390800000000000000
+      internalID: -7848182064910675272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 330
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb48cc6c477735610800000000000000
+      internalID: 1608760835336602812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_22
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 330
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628a6a2c9d4a8c920800000000000000
+      internalID: 3010837606077736998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 289
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94c7b1d0ccb19040800000000000000
+      internalID: 4652707426388657311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_24
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 289
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a13df402416de880800000000000000
+      internalID: -8580094778891488861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_25
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 248
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8252f3e868cc39700800000000000000
+      internalID: 546004858126148904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_26
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 248
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004b47b16ea884250800000000000000
+      internalID: 5929141630341002240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_27
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 208
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5a781bd10f98990800000000000000
+      internalID: -7383106103774042626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_28
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 208
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c4951aaff53f6920800000000000000
+      internalID: 2985664450156401858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_29
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 169
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5874d9f930b58cd70800000000000000
+      internalID: 9063594321204037509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_30
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 169
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16defa66465f5c570800000000000000
+      internalID: 8486458884417908065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_31
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 131
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f1a41264e7591e0800000000000000
+      internalID: -2191706803974561982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_32
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 131
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7081178e2a4971fb0800000000000000
+      internalID: -4677106260595632121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_33
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 96
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f97888ef86cf4a0800000000000000
+      internalID: -6558251514936713453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_34
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 96
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfedd2961ae00470800000000000000
+      internalID: 8358938291073839060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_35
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da46fa12b84c64c0800000000000000
+      internalID: -4292976414997198120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_36
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 64
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5c78052dfeb52a0800000000000000
+      internalID: -6747535930111310360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_37
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 36
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82a48871c101f9a0800000000000000
+      internalID: -6201173281450188149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_38
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 15
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99bb3d2311b2f16a0800000000000000
+      internalID: -6476410386268308583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_39
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 15
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a66bf29e8194bd00800000000000000
+      internalID: 987574259838314148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_40
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 36
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9005328dc57eb6670800000000000000
+      internalID: 8533168304932737033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_41
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 2
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c3bac0b014692f70800000000000000
+      internalID: 9162964939710313416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_42
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 0
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52d53a8e8e598a670800000000000000
+      internalID: 8550248720130858277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ellipse 59_43
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 2
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80849ebafd6bee450800000000000000
+      internalID: 6120030015421237256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ellipse 59_0: -99608561727620787
+      Ellipse 59_1: -3370309098538924539
+      Ellipse 59_10: 938246351901814864
+      Ellipse 59_11: -3207012153400378084
+      Ellipse 59_12: 7502819765471894839
+      Ellipse 59_13: -5557707570370534955
+      Ellipse 59_14: 4589325410811359062
+      Ellipse 59_15: 2339513577691415576
+      Ellipse 59_16: -4296978405754466068
+      Ellipse 59_17: -8916826487460306409
+      Ellipse 59_18: -7782006794528715680
+      Ellipse 59_19: 7575086774617612061
+      Ellipse 59_2: -6838927115151293801
+      Ellipse 59_20: -7848182064910675272
+      Ellipse 59_21: 1608760835336602812
+      Ellipse 59_22: 3010837606077736998
+      Ellipse 59_23: 4652707426388657311
+      Ellipse 59_24: -8580094778891488861
+      Ellipse 59_25: 546004858126148904
+      Ellipse 59_26: 5929141630341002240
+      Ellipse 59_27: -7383106103774042626
+      Ellipse 59_28: 2985664450156401858
+      Ellipse 59_29: 9063594321204037509
+      Ellipse 59_3: 8025965645351321859
+      Ellipse 59_30: 8486458884417908065
+      Ellipse 59_31: -2191706803974561982
+      Ellipse 59_32: -4677106260595632121
+      Ellipse 59_33: -6558251514936713453
+      Ellipse 59_34: 8358938291073839060
+      Ellipse 59_35: -4292976414997198120
+      Ellipse 59_36: -6747535930111310360
+      Ellipse 59_37: -6201173281450188149
+      Ellipse 59_38: -6476410386268308583
+      Ellipse 59_39: 987574259838314148
+      Ellipse 59_4: -7154152742452297878
+      Ellipse 59_40: 8533168304932737033
+      Ellipse 59_41: 9162964939710313416
+      Ellipse 59_42: 8550248720130858277
+      Ellipse 59_43: 6120030015421237256
+      Ellipse 59_5: 7496867139823021004
+      Ellipse 59_6: -6216179400932538065
+      Ellipse 59_7: -4152774282362273644
+      Ellipse 59_8: -7515479299987598890
+      Ellipse 59_9: 6929155602271554199
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5f9b69ec006f0d745a238b6761fb3d09
+timeCreated: 1534344669
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Resources/Animators/Shape.controller
+  uploadId: 757176

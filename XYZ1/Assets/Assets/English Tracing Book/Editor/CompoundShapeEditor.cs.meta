@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 03cc978a011918d4aafc50f226364720
+timeCreated: 1531043804
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Editor/CompoundShapeEditor.cs
+  uploadId: 757176

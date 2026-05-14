@@ -1,0 +1,59 @@
+name: Notify on Push
+
+on:
+  push:
+    branches:
+      - '**' # Trigger on all branches
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Send Slack Notification
+        run: |
+          curl -X POST -H 'Content-type: application/json' \
+          --data "{
+            \"blocks\": [
+              {
+                \"type\": \"header\",
+                \"text\": {
+                  \"type\": \"plain_text\",
+                  \"text\": \"🚀 Code Push Notification\",
+                  \"emoji\": true
+                }
+              },
+              {
+                \"type\": \"section\",
+                \"fields\": [
+                  {
+                    \"type\": \"mrkdwn\",
+                    \"text\": \"*📁 Repository:*\n<https://github.com/${{ github.repository }}|${{ github.repository }}>\"
+                  },
+                  {
+                    \"type\": \"mrkdwn\",
+                    \"text\": \"*🌿 Branch:*\n${{ github.ref_name }}\"
+                  },
+                  {
+                    \"type\": \"mrkdwn\",
+                    \"text\": \"*👤 Author:*\n${{ github.actor }}\"
+                  },
+                  {
+                    \"type\": \"mrkdwn\",
+                    \"text\": \"*🔗 Commit:*\n<https://github.com/${{ github.repository }}/commit/${{ github.sha }}|View Commit>\"
+                  }
+                ]
+              },
+              {
+                \"type\": \"section\",
+                \"text\": {
+                  \"type\": \"mrkdwn\",
+                  \"text\": \"*💬 Commit Message:*\n${{ github.event.head_commit.message }}\"
+                }
+              }
+            ]
+          }" \
+          ${{ secrets.SLACK_WEBHOOK_URL }}

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e14d928894ea19e478069015f1ae2b2f, type: 3}
+  m_Name: MahashivratriEndTextAudioRetryItem 1
+  m_EditorClassIdentifier: Assembly-CSharp::TextAudioRetryLessonItemSO
+  transiton: 0
+  Sprite: {fileID: 21300000, guid: 0151dc8fb3b577a499d7b0f90f2ce3ab, type: 3}
+  Background: {fileID: 21300000, guid: 262a520fa54fc4b46879814e4f0f5d0e, type: 3}
+  DisplayName: Mahashivratri
+  TellText: Congrats!! Now you know all about "Mahashivratri". Select new island
+    to learn more stories or come back anytime to celebrate Mahashivratri all over
+    again.
+  SpeechClip: {fileID: 8300000, guid: 0f9a8393ab4bd8e4588d36c4e577d567, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  displayFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  mascotPos: {x: 50, y: 250}
+  backwardSkip: 1
+  isPlatformer: 1

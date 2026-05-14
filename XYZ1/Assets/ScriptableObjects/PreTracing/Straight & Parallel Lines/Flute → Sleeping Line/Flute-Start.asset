@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 587d7aeaaaa5e1a4f8e93fccdb61d2fb, type: 3}
+  m_Name: Flute-Start
+  m_EditorClassIdentifier: 
+  transiton: 1
+  Sprite: {fileID: 21300000, guid: 34275f31039831149bb187b52e0c9d57, type: 3}
+  Background: {fileID: 21300000, guid: 2d3a3c89dfbe8ca47b23da66beddda38, type: 3}
+  DisplayName: Straight & Parallel Lines
+  TextContent: Hello! I am flute! I am an instrument to play sweet music! When I
+    rest flat, I look like a sleeping line!
+  AudioClip: {fileID: 8300000, guid: 7d77ceb2cf9ebc14394fc86e5375cc01, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: fc762dd09aa3d8047bb8530805bffa80, type: 3}

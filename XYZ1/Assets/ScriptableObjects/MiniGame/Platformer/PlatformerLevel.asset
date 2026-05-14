@@ -1,0 +1,170 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ac0fc5480d45b64da7274ed73874aa4, type: 3}
+  m_Name: PlatformerLevel
+  m_EditorClassIdentifier: Assembly-CSharp::PlatformerLevelItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  playerSprite: {fileID: 4723107735738678597, guid: 0c71af70f45a892449b2e274cf93544a, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: 16b07d976c2a0a540b7ac9b9a33e10b6, type: 3}
+  backgroundMusic: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  idle: {fileID: 7400000, guid: 6ea38f817f36ad740a63ec56e6088784, type: 2}
+  walk: {fileID: 7400000, guid: 47a3e0cc9fc5be941b6dd84b891f8c6f, type: 2}
+  jump:
+  - {fileID: 7400000, guid: 5ede05c8c81f1364ba44ceb9b02e7437, type: 2}
+  - {fileID: 7400000, guid: 705b058cf37c78547ac54dc2444319f1, type: 2}
+  - {fileID: 7400000, guid: b596fbbf487f33e469e9774ca26077a4, type: 2}
+  - {fileID: 7400000, guid: 2c9b521751247bc499d4df555379cbcc, type: 2}
+  - {fileID: 7400000, guid: 729636aaed3f51b409baab2c65f9b158, type: 2}
+  popUpMascot: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+  segments:
+  - type: 0
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence:
+    - text: Namaste I am Octo Shiva
+      audio: {fileID: 8300000, guid: cef4f5e0a98d9b64e87c60638beecb01, type: 3}
+    - text: Today we are going to learn a very special Shloka
+      audio: {fileID: 8300000, guid: 580ceb6435632154aa3ebbf61771cbd0, type: 3}
+    - text: Om Namah Shivay
+      audio: {fileID: 8300000, guid: f9b5fd0024aad5b4b91b5b691967c52d, type: 3}
+    - text: I will show you what it means? How to say it and how to chant it with
+        confidence.
+      audio: {fileID: 8300000, guid: 2206bcda07ad8d9449be4a6942cb13a0, type: 3}
+    - text: Come lets begin our Shiva Shloka adventure.
+      audio: {fileID: 8300000, guid: dbddc9cd49b5b79498228c9ed3a6935e, type: 3}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 58a41dfa6f7034848813d5d523ca2251, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 73107d75668f5104f8d60fc0f0b621be, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 00e6b155f1e2789429417b107c4a1cac, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 34ef77925fbbf8f4c8972486d54466bd, type: 2}
+  - type: 2
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}

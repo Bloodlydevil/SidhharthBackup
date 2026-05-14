@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 53e5015b1c667074b9c466a6d329367b
+timeCreated: 1547989947
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Uppercase/L-letter-shape.prefab
+  uploadId: 757176

@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 861ed5e373bba4f448c5396f0424cb11, type: 3}
+  m_Name: Choose The Correct Option
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaImageSelectionLessonItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  isSecondImageRequired: 1
+  questions:
+  - questionDialogue: Choose the correct option!
+    dialogueQuestionAudio: {fileID: 8300000, guid: 1213497bbd4c66242b59974c8bafc5fc, type: 3}
+    secondQuestionMascot: {fileID: 21300000, guid: b2f4e86595b8bac4e88350a35a20c8a3, type: 3}
+    options:
+    - optionSprite: {fileID: 21300000, guid: 1d604e5d85c63554db3a6909bbfe87e2, type: 3}
+      Imagedescription: 
+      isCorrect: 1
+      feedbackDialogue: Yes Thats Correct
+      feedbackAudio: {fileID: 8300000, guid: b02a25828d874694396dc0134c6c86ce, type: 3}
+      secondarySprite: {fileID: 21300000, guid: a82c15f93ed53e145aaa7443bcb75b0d, type: 3}
+    - optionSprite: {fileID: 21300000, guid: f40dc2fe33462454684fb529f7f45764, type: 3}
+      Imagedescription: 
+      isCorrect: 0
+      feedbackDialogue: No not right
+      feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+      secondarySprite: {fileID: 0}
+    - optionSprite: {fileID: 21300000, guid: 2c72e6ba632f6864aa9bc04da28ef9f5, type: 3}
+      Imagedescription: 
+      isCorrect: 0
+      feedbackDialogue: No not right
+      feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+      secondarySprite: {fileID: 0}
+  background: {fileID: 21300000, guid: a04fb6d7f145b454e937480fe4622e71, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: c54b7ffa6a90b5a4984a0c2a022d9663, type: 3}
+  mascotQuestion: {fileID: 21300000, guid: df5978a415168be44995a8694d770e20, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 431102697852c924396b3bd8ba020476, type: 3}
+  headingText: Choose the correct option!
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  headingFont: {fileID: 11400000, guid: efb366d28de871845bf52b5575943b26, type: 2}
+  dialogueFont: {fileID: 11400000, guid: b9b6c054e97022f4b86e488f93dbc4f8, type: 2}
+  backwardSkip: 0
+  isPlatformer: 1

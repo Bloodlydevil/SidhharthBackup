@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebae074121a3d1e4e88bc4cdca1ceaf3, type: 3}
+  m_Name: MakarSanskrantiSunPathLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaSunPathLessonItemSO
+  transiton: 0
+  sunPathData:
+  - background: {fileID: 21300000, guid: 96d315fd392e30a4f9d321d554d71de5, type: 3}
+    backgroundThreshold: 0
+  - background: {fileID: 21300000, guid: 629e1b73778415d4c9dacc969e16403e, type: 3}
+    backgroundThreshold: 0.5
+  - background: {fileID: 21300000, guid: b45e9817fbb702d40834a4b94ae0bb0e, type: 3}
+    backgroundThreshold: 1
+  dialogueBoxBackground: {fileID: 21300000, guid: c54b7ffa6a90b5a4984a0c2a022d9663, type: 3}
+  mascotIdleSprite: {fileID: 21300000, guid: 961148a946c7fcf42a4e24100300d0e7, type: 3}
+  mascotCompleteSprite: {fileID: 21300000, guid: 056c9fd52f360ce438b1da1f46aabd3c, type: 3}
+  startBackground: {fileID: 21300000, guid: 96d315fd392e30a4f9d321d554d71de5, type: 3}
+  sunSprite: {fileID: 21300000, guid: 7bda0a1a4a8c5db4f8dce20ee8c100ea, type: 3}
+  headingText: "Follow the Sun\u2019s Path"
+  startDialogue: Trace the path!
+  completeDialogue: Good Job!
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  questionAudio: {fileID: 8300000, guid: 73810633b409b2a4a9b26b7b525115af, type: 3}
+  completeAudio: {fileID: 8300000, guid: 2a0b75fdfbd6aa24795ae0f0d6614a7a, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 1

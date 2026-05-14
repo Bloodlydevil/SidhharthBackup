@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 861ed5e373bba4f448c5396f0424cb11, type: 3}
+  m_Name: OmImageSelectionLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaImageSelectionLessonItemSO
+  transiton: 1
+  NextLessonOffset: 1
+  isSecondImageRequired: 0
+  questions:
+  - questionDialogue: Tap the images that match the shloka!
+    dialogueQuestionAudio: {fileID: 8300000, guid: eddbc268f2ba94747b04b9c427c59ae9, type: 3}
+    secondQuestionMascot: {fileID: 0}
+    options:
+    - optionSprite: {fileID: 21300000, guid: db217720ab0ff774aadcdf9772a1b86a, type: 3}
+      Imagedescription: Shivling
+      isCorrect: 1
+      feedbackDialogue: Thats Correct!
+      feedbackAudio: {fileID: 8300000, guid: 0265713089977a44298e7c874e147a76, type: 3}
+      secondarySprite: {fileID: 0}
+    - optionSprite: {fileID: 21300000, guid: 53eeefb54b08282478ac584ee25939ed, type: 3}
+      Imagedescription: Trishul
+      isCorrect: 1
+      feedbackDialogue: Thats Correct!
+      feedbackAudio: {fileID: 8300000, guid: 0265713089977a44298e7c874e147a76, type: 3}
+      secondarySprite: {fileID: 0}
+    - optionSprite: {fileID: -4978517752583073742, guid: c84fac028729c5146b3ff1ccc9960f30, type: 3}
+      Imagedescription: Banana
+      isCorrect: 0
+      feedbackDialogue: No! Not Quite
+      feedbackAudio: {fileID: 8300000, guid: f4567005f9202114eafdd47d84164e78, type: 3}
+      secondarySprite: {fileID: 0}
+  background: {fileID: 21300000, guid: 683a947d39487014f9ad3cb7a9811612, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: ec9a143f65a301641905cae4b6fdbcf6, type: 3}
+  mascotQuestion: {fileID: 21300000, guid: a1d3f32d813bd8f4eb1f932eedbace4d, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 39c3eccf893c596468b6c0fb71fe9000, type: 3}
+  headingText: Om Island
+  BackGroundAudio: {fileID: 0}
+  headingFont: {fileID: 11400000, guid: 361f3c47092107343b6f8fd644387dba, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 888b25f3fef373b4a90eb2695f88bbdf, type: 2}
+  backwardSkip: 1
+  isPlatformer: 1

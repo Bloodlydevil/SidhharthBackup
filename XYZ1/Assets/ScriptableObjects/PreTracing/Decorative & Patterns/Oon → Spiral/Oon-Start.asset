@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 587d7aeaaaa5e1a4f8e93fccdb61d2fb, type: 3}
+  m_Name: Oon-Start
+  m_EditorClassIdentifier: 
+  transiton: 1
+  Sprite: {fileID: 21300000, guid: c0994f8c79b16ab49b6edfd5b47da145, type: 3}
+  Background: {fileID: 21300000, guid: 269317c8185a2c942a36e11d467ea4e4, type: 3}
+  DisplayName: Decorative & Patterns
+  TextContent: Hello! I am a ball of yarn! I am soft and round, and my threads go
+    round and round. Look at me, my threads make a spiral pattern!
+  AudioClip: {fileID: 8300000, guid: 98b64985c143e91429a20a584a1000b8, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: 256add5bc0600da4ba55dc7219966318, type: 3}

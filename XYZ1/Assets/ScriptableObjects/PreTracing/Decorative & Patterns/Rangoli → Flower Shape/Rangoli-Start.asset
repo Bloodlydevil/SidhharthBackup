@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 587d7aeaaaa5e1a4f8e93fccdb61d2fb, type: 3}
+  m_Name: Rangoli-Start
+  m_EditorClassIdentifier: 
+  transiton: 1
+  Sprite: {fileID: 21300000, guid: fe19e7160dea2494187551ee57a97353, type: 3}
+  Background: {fileID: 21300000, guid: 269317c8185a2c942a36e11d467ea4e4, type: 3}
+  DisplayName: Decorative & Patterns
+  TextContent: Hello! I am a colorful Rangoli! I shine bright at the doorstep during
+    festivals. My design looks like petals all around, just like a flower shape!
+  AudioClip: {fileID: 8300000, guid: 03b95056c61f1bb49b1fdec41b546bbc, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: 256add5bc0600da4ba55dc7219966318, type: 3}

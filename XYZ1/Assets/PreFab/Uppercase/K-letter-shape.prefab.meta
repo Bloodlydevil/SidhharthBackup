@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 7df2e42e04ba8784bb1e9a103bfce1b2
+timeCreated: 1547989269
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Uppercase/K-letter-shape.prefab
+  uploadId: 757176

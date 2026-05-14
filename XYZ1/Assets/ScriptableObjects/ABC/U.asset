@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e2fa5ea125657c4fbc61c1843d50c14, type: 3}
+  m_Name: U
+  m_EditorClassIdentifier: 
+  TracingData:
+    letter: 0
+    attempts: 0
+    guided_time_sec: 0
+    unguided_time_sec: 0
+    events: []
+  NameID: U
+  Question:
+  - Text: U is for ?
+    Audio: {fileID: 8300000, guid: e6df90bca9aa1054aac7f0a32b6c0c9d, type: 3}
+  - Text: Can you find the word that starts with U ?
+    Audio: {fileID: 8300000, guid: c25da30c4fd7b954a89bbdcf92d4a10a, type: 3}
+  - Text: Tap the one that starts with letter U .
+    Audio: {fileID: 8300000, guid: 83118e6eed0b387499491065729c57b5, type: 3}
+  Answer: Utsav
+  Description: Utsav means festival, India has many to celebrate!
+  PronounceSentence: U for Utsav
+  showContents: 1
+  prefab: {fileID: 1350666000814042, guid: bd3413be177244344804ef85a81fc947, type: 3}
+  picture: {fileID: 21300000, guid: 9a7257b9cd7e63241985b51b81ceb766, type: 3}
+  clip: {fileID: 8300000, guid: f1c47c092e2b72f42beeafdcb3fb73c4, type: 3}
+  starsTimePeriod: 15
+  starsNumber: 0
+  ID: -1
+  isLocked: 1
+  sound: {fileID: 11400000, guid: 083fad79790b6c94fa4497cfc7374d52, type: 2}

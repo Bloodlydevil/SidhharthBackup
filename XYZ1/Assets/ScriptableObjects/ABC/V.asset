@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e2fa5ea125657c4fbc61c1843d50c14, type: 3}
+  m_Name: V
+  m_EditorClassIdentifier: 
+  TracingData:
+    letter: 0
+    attempts: 0
+    guided_time_sec: 0
+    unguided_time_sec: 0
+    events: []
+  NameID: V
+  Question:
+  - Text: V is for ?
+    Audio: {fileID: 8300000, guid: 900f2fab69749474d8e2d2da69ac79ad, type: 3}
+  - Text: Can you find the word that starts with V ?
+    Audio: {fileID: 8300000, guid: 4c120021557a6f64cb0bbeab4baf6c0c, type: 3}
+  - Text: Tap the one that starts with letter V .
+    Audio: {fileID: 8300000, guid: ef3df76e5b7e9884b9258bf7b65cf8bb, type: 3}
+  Answer: Volcano
+  Description: A volcano is a mountain that bursts with hot lava from deep inside
+    Earth!
+  PronounceSentence: V for Volcano
+  showContents: 1
+  prefab: {fileID: 1173306090248608, guid: 34b22d4156a95e842a84046b6c2fb7b1, type: 3}
+  picture: {fileID: 21300000, guid: 479dca7dba9131c43840d86c4cdb105f, type: 3}
+  clip: {fileID: 8300000, guid: f7f80dcbf215f144a898f4940be089f5, type: 3}
+  starsTimePeriod: 15
+  starsNumber: 0
+  ID: -1
+  isLocked: 1
+  sound: {fileID: 11400000, guid: 0d9f7442e6ef7934bb8b05d823975c6e, type: 2}

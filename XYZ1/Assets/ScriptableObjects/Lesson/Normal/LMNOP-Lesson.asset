@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: LMNOP-Lesson
+  m_EditorClassIdentifier: 
+  LessonName: LMNOP
+  OnAllLessonFinisedScene: 3
+  LessonItems:
+  - {fileID: 11400000, guid: e4c70fc6f822e9e47bf450119ffbff62, type: 2}
+  - {fileID: 11400000, guid: b5def0d8f236fb74c8a5bf68f318de9b, type: 2}
+  - {fileID: 11400000, guid: 926fd0d3eca59144c82f9cf758007644, type: 2}
+  - {fileID: 11400000, guid: d060f661bc3c7384fa92307390846bbc, type: 2}
+  - {fileID: 11400000, guid: 207388f23a3bf414a833f5d8026c9446, type: 2}
+  - {fileID: 11400000, guid: 7a45da123249c204988a8f75f97c9ce8, type: 2}
+  - {fileID: 11400000, guid: ca6107a3e03fb734f873c99715667231, type: 2}
+  - {fileID: 11400000, guid: e68ce3ce69372594fb731d36f8d3f24f, type: 2}
+  - {fileID: 11400000, guid: 93a497c4c459b564eb820ded1ddab516, type: 2}
+  - {fileID: 11400000, guid: 0859c2b2f4fd5084790cc45c75e8ffb3, type: 2}
+  - {fileID: 11400000, guid: a24332d2dcca8e245b4c6242018a484e, type: 2}

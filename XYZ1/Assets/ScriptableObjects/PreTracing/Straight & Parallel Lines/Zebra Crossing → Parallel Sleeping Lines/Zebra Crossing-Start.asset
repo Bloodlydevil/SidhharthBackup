@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 587d7aeaaaa5e1a4f8e93fccdb61d2fb, type: 3}
+  m_Name: Zebra Crossing-Start
+  m_EditorClassIdentifier: 
+  transiton: 1
+  Sprite: {fileID: 21300000, guid: 6fb1db323e57a8b4fb5f52eafbdfd8a9, type: 3}
+  Background: {fileID: 21300000, guid: 2d3a3c89dfbe8ca47b23da66beddda38, type: 3}
+  DisplayName: Straight & Parallel Lines
+  TextContent: Hello! We are Zebra Crossing lines! We lie flat on the road, side
+    by side, helping people cross safely. Our shape is called parallel sleeping lines!
+  AudioClip: {fileID: 8300000, guid: 6cb727916e4490d479b9858cb89f216d, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: fc762dd09aa3d8047bb8530805bffa80, type: 3}

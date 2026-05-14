@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: dacd65032bad7994f825f173420973cb
+timeCreated: 1437371829
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Pencils/Pink-Pencil.prefab
+  uploadId: 757176

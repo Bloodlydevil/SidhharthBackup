@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a40124f0dc1c44240945e7476200ce60
+timeCreated: 1548173887
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Numbers/2-number-shape.prefab
+  uploadId: 757176

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 587d7aeaaaa5e1a4f8e93fccdb61d2fb, type: 3}
+  m_Name: MahabharatStartItem
+  m_EditorClassIdentifier: Assembly-CSharp::TextAudioLessonItemSO
+  transiton: 0
+  Sprite: {fileID: 21300000, guid: 20f5bfc77f7c44a45a7a8d15aae67909, type: 3}
+  Background: {fileID: 21300000, guid: 7eb7d5768549da24e93bc14b8ae2107f, type: 3}
+  DisplayName: Mahabharat Story
+  TextContent: "Namaste! I am Octo Vyas. Long, long ago, a wise sage named Ved Vyas
+    wanted to share a very special story, the story of the Mahabharat. I will show
+    you what it means! Come, let\u2019s begin our Mahabharat adventure!"
+  AudioClip: {fileID: 8300000, guid: 644e0ecd1eadc934fac38a9fdaa7a372, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  displayFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}

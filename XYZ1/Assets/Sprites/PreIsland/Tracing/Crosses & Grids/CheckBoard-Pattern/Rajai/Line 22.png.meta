@@ -1,0 +1,1183 @@
+fileFormatVersion: 2
+guid: df055ca301e81624c8cf0af528cf2410
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6055035485343319725
+    second: Line 22_0
+  - first:
+      213: 3325104367809939993
+    second: Line 22_1
+  - first:
+      213: 398531835726580241
+    second: Line 22_2
+  - first:
+      213: -3884665950530172658
+    second: Line 22_3
+  - first:
+      213: 7962632538569711394
+    second: Line 22_4
+  - first:
+      213: 8949055939724852362
+    second: Line 22_5
+  - first:
+      213: 4649710391826880657
+    second: Line 22_6
+  - first:
+      213: 26947783621836827
+    second: Line 22_7
+  - first:
+      213: 5229770659627582851
+    second: Line 22_8
+  - first:
+      213: 9220971886229134125
+    second: Line 22_9
+  - first:
+      213: -4144103916350982416
+    second: Line 22_10
+  - first:
+      213: -5422922658226641942
+    second: Line 22_11
+  - first:
+      213: -5376987597891524613
+    second: Line 22_12
+  - first:
+      213: 1447914586342745514
+    second: Line 22_13
+  - first:
+      213: -5789622305277020188
+    second: Line 22_14
+  - first:
+      213: -6904108010123720671
+    second: Line 22_15
+  - first:
+      213: -3065434405262208168
+    second: Line 22_16
+  - first:
+      213: 6385980790101012015
+    second: Line 22_17
+  - first:
+      213: 3052026644183970260
+    second: Line 22_18
+  - first:
+      213: 1256889441900147294
+    second: Line 22_19
+  - first:
+      213: 8519749702806863961
+    second: Line 22_20
+  - first:
+      213: -6269555555432460918
+    second: Line 22_21
+  - first:
+      213: 176674474180572789
+    second: Line 22_22
+  - first:
+      213: -1724380394929955723
+    second: Line 22_23
+  - first:
+      213: 2967706294327196468
+    second: Line 22_24
+  - first:
+      213: 6829298615358687752
+    second: Line 22_25
+  - first:
+      213: 2511833867790560643
+    second: Line 22_26
+  - first:
+      213: 2519332422621942000
+    second: Line 22_27
+  - first:
+      213: 451470269643594166
+    second: Line 22_28
+  - first:
+      213: 2941169203650334812
+    second: Line 22_29
+  - first:
+      213: 7192976725144363431
+    second: Line 22_30
+  - first:
+      213: 856149898319690965
+    second: Line 22_31
+  - first:
+      213: -3645386421843299414
+    second: Line 22_32
+  - first:
+      213: 2083794578093491794
+    second: Line 22_33
+  - first:
+      213: -2139666569451721310
+    second: Line 22_34
+  - first:
+      213: -7003819550546865902
+    second: Line 22_35
+  - first:
+      213: 5945782846269416211
+    second: Line 22_36
+  - first:
+      213: -7280661080882512750
+    second: Line 22_37
+  - first:
+      213: 8764755839435607879
+    second: Line 22_38
+  - first:
+      213: -1777362039963321711
+    second: Line 22_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 1
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Line 22_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 359
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359f9b99e4138fba0800000000000000
+      internalID: -6055035485343319725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_1
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 359
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a496c2ec4252e20800000000000000
+      internalID: 3325104367809939993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_2
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 360
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11aca24d79ed78500800000000000000
+      internalID: 398531835726580241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_3
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 360
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09089b56e4e61ac0800000000000000
+      internalID: -3884665950530172658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_4
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 361
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22f1a622b14f08e60800000000000000
+      internalID: 7962632538569711394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_5
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 362
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c366a86fe613c70800000000000000
+      internalID: 8949055939724852362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_6
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 362
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198984557f6178040800000000000000
+      internalID: 4649710391826880657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_7
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 363
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b10834ecddcbf5000800000000000000
+      internalID: 26947783621836827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_8
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 363
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385ccd7d4b0e39840800000000000000
+      internalID: 5229770659627582851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_9
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 364
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2b1d82631977ff70800000000000000
+      internalID: 9220971886229134125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_10
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 364
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f63899c17f2d76c0800000000000000
+      internalID: -4144103916350982416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_11
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 365
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3ebfff298edb4b0800000000000000
+      internalID: -5422922658226641942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_12
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 365
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7aef9a44a1165b0800000000000000
+      internalID: -5376987597891524613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_13
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 366
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5e01815a6081410800000000000000
+      internalID: 1447914586342745514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_14
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 367
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e7f846203127afa0800000000000000
+      internalID: -5789622305277020188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_15
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 367
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12885a5285eaf20a0800000000000000
+      internalID: -6904108010123720671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_16
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 368
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853d51856a36575d0800000000000000
+      internalID: -3065434405262208168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_17
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 368
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e6078b1bf8f9850800000000000000
+      internalID: 6385980790101012015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_18
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 369
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1fc93001afa5a20800000000000000
+      internalID: 3052026644183970260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_19
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 369
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e52b562c94e517110800000000000000
+      internalID: 1256889441900147294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_20
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 0
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9500b03173b3c3670800000000000000
+      internalID: 8519749702806863961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_21
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 0
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8d0fda90701ef8a0800000000000000
+      internalID: -6269555555432460918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_22
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 0
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576796a8f7ca37200800000000000000
+      internalID: 176674474180572789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_23
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 0
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c5d8eba25c118e0800000000000000
+      internalID: -1724380394929955723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_24
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 0
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b301fa6296f2920800000000000000
+      internalID: 2967706294327196468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_25
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 0
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a858158ea86ce50800000000000000
+      internalID: 6829298615358687752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_26
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 0
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38da3703893dbd220800000000000000
+      internalID: 2511833867790560643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_27
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 0
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f051898d7776f220800000000000000
+      internalID: 2519332422621942000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_28
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 0
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b991c871d1f34600800000000000000
+      internalID: 451470269643594166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_29
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 0
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5095e7cec121d820800000000000000
+      internalID: 2941169203650334812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_30
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 0
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1e1e3b83692d360800000000000000
+      internalID: 7192976725144363431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_31
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 0
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dcf4d3ebc7a1eb00800000000000000
+      internalID: 856149898319690965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_32
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 0
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa37ff80d5cf86dc0800000000000000
+      internalID: -3645386421843299414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_33
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 0
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 256c52cd0202bec10800000000000000
+      internalID: 2083794578093491794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_34
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 0
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad2d0e67906e42e0800000000000000
+      internalID: -2139666569451721310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_35
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 0
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211d7b20a3f6dce90800000000000000
+      internalID: -7003819550546865902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_36
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 0
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313ef7f1ff9a38250800000000000000
+      internalID: 5945782846269416211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_37
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 0
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c7cff4255e5fa90800000000000000
+      internalID: -7280661080882512750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_38
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 0
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f07909ffaa2a970800000000000000
+      internalID: 8764755839435607879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Line 22_39
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 0
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19af8ba34aa8557e0800000000000000
+      internalID: -1777362039963321711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Line 22_0: -6055035485343319725
+      Line 22_1: 3325104367809939993
+      Line 22_10: -4144103916350982416
+      Line 22_11: -5422922658226641942
+      Line 22_12: -5376987597891524613
+      Line 22_13: 1447914586342745514
+      Line 22_14: -5789622305277020188
+      Line 22_15: -6904108010123720671
+      Line 22_16: -3065434405262208168
+      Line 22_17: 6385980790101012015
+      Line 22_18: 3052026644183970260
+      Line 22_19: 1256889441900147294
+      Line 22_2: 398531835726580241
+      Line 22_20: 8519749702806863961
+      Line 22_21: -6269555555432460918
+      Line 22_22: 176674474180572789
+      Line 22_23: -1724380394929955723
+      Line 22_24: 2967706294327196468
+      Line 22_25: 6829298615358687752
+      Line 22_26: 2511833867790560643
+      Line 22_27: 2519332422621942000
+      Line 22_28: 451470269643594166
+      Line 22_29: 2941169203650334812
+      Line 22_3: -3884665950530172658
+      Line 22_30: 7192976725144363431
+      Line 22_31: 856149898319690965
+      Line 22_32: -3645386421843299414
+      Line 22_33: 2083794578093491794
+      Line 22_34: -2139666569451721310
+      Line 22_35: -7003819550546865902
+      Line 22_36: 5945782846269416211
+      Line 22_37: -7280661080882512750
+      Line 22_38: 8764755839435607879
+      Line 22_39: -1777362039963321711
+      Line 22_4: 7962632538569711394
+      Line 22_5: 8949055939724852362
+      Line 22_6: 4649710391826880657
+      Line 22_7: 26947783621836827
+      Line 22_8: 5229770659627582851
+      Line 22_9: 9220971886229134125
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

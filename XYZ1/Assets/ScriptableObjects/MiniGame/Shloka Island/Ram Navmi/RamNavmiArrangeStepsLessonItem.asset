@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2feb95fa68f77424f929c6b763aba708, type: 3}
+  m_Name: RamNavmiArrangeStepsLessonItem
+  m_EditorClassIdentifier: Assembly-CSharp::ArrangeStepsLessonItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  background: {fileID: 21300000, guid: 53fe99010580ad446ae9f73ade82143c, type: 3}
+  headingTitle: Faith and Effort!
+  backGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  sucessAudio: {fileID: 8300000, guid: 8052ead000d1b37408ce9449c6182ded, type: 3}
+  failAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  gameCompleteAudio: {fileID: 8300000, guid: a62ca4dbc41792441bab9bd442a15ce9, type: 3}
+  questionAudio: {fileID: 8300000, guid: 84b950b869dc77844b3d752180b61576, type: 3}
+  steps:
+  - stepSprite: {fileID: 21300000, guid: 850132266cf34ff48930168388009aff, type: 3}
+    stepName: Preparation
+    stepNumber: 1
+  - stepSprite: {fileID: 21300000, guid: 5c7dde462f227274184b5657808fc1ae, type: 3}
+    stepName: Prayer
+    stepNumber: 2
+  - stepSprite: {fileID: 21300000, guid: 562ee3d7f726d5248a0216f1b485685b, type: 3}
+    stepName: Offering
+    stepNumber: 3
+  - stepSprite: {fileID: 21300000, guid: cacd249a11ba1f44886bf1db5edb8f18, type: 3}
+    stepName: Blessing
+    stepNumber: 4
+  backwardSkip: 0
+  isPlatformer: 1
+  sceneToLoad: 1

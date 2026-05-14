@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 838987bbb7848cf4eb54366174dbe40d, type: 3}
+  m_Name: GudiPadwaFestivalMatchLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::FestivalMatchLessonItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  cards:
+  - cardSprite: {fileID: 21300000, guid: 379a5302f1731e741885b9e5389383c9, type: 3}
+    isCorrect: 0
+  - cardSprite: {fileID: 21300000, guid: 48642c7c33a066b4e8e5c8e5fa9023ca, type: 3}
+    isCorrect: 0
+  - cardSprite: {fileID: 21300000, guid: c076c5acde121eb4995ebd3b22643ab0, type: 3}
+    isCorrect: 1
+  - cardSprite: {fileID: 21300000, guid: 1046b86efdfa0b649bc2fe5d8f2ba029, type: 3}
+    isCorrect: 1
+  - cardSprite: {fileID: 21300000, guid: 261e7897efd2b7b47ac58bad0b317c9b, type: 3}
+    isCorrect: 1
+  - cardSprite: {fileID: 21300000, guid: b3ce1b8dc6ef2f04ba731bf6ca74dfd1, type: 3}
+    isCorrect: 1
+  - cardSprite: {fileID: 21300000, guid: 60d8cbfbeb615d944a1c144e71a4ccfe, type: 3}
+    isCorrect: 1
+  - cardSprite: {fileID: 21300000, guid: 44627b469e58d4f4ebb950291c0de9da, type: 3}
+    isCorrect: 0
+  background: {fileID: 21300000, guid: 0baf35f7cdcc9c74aa5c7643cde3f8a2, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotIdle: {fileID: 21300000, guid: d7713b91fc0c15440b2e3503c5ccad9f, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: c51540da3a73a6c42966e8e8de7f486c, type: 3}
+  headingText: Drag the correct cards!
+  questionDialogueText: Match the cards that are Navratri related!
+  correctDialogue: Keep going!
+  wrongDialogue: Try again!
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  questionDialogueAudio: {fileID: 8300000, guid: 187ec97900169024ab8d931258ca8571, type: 3}
+  correctDialogueAudio: {fileID: 8300000, guid: a62ca4dbc41792441bab9bd442a15ce9, type: 3}
+  wrongDialogueAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 0
+  isPlatformer: 1
+  sceneToLoad: 0

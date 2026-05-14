@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 02e5f7b9833c9994e90ca642232b8650
+timeCreated: 1533543068
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Effects/BrightEffectMaterial.prefab
+  uploadId: 757176

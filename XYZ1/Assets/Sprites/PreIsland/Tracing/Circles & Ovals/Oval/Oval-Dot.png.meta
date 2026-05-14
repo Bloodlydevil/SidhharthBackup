@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: c004c3f2590002649a9bd14af3196620
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4612093927714109130
+    second: Oval-Dot 1_0
+  - first:
+      213: -3909486981311888647
+    second: Oval-Dot 1_1
+  - first:
+      213: 4381084424817890716
+    second: Oval-Dot 1_2
+  - first:
+      213: -666448126351791746
+    second: Oval-Dot 1_3
+  - first:
+      213: -3025189296298827036
+    second: Oval-Dot 1_4
+  - first:
+      213: 6266522329813147183
+    second: Oval-Dot 1_5
+  - first:
+      213: -1104418168089370759
+    second: Oval-Dot 1_6
+  - first:
+      213: 4340350822400797210
+    second: Oval-Dot 1_7
+  - first:
+      213: 6591204567040914830
+    second: Oval-Dot 1_8
+  - first:
+      213: -4032121048827510015
+    second: Oval-Dot 1_9
+  - first:
+      213: 6997230900928231788
+    second: Oval-Dot 1_10
+  - first:
+      213: 2220910724811891828
+    second: Oval-Dot 1_11
+  - first:
+      213: -3633196000291311507
+    second: Oval-Dot 1_12
+  - first:
+      213: -6583802681815712629
+    second: Oval-Dot 1_13
+  - first:
+      213: 2396748972669301410
+    second: Oval-Dot 1_14
+  - first:
+      213: -8363261608484638013
+    second: Oval-Dot 1_15
+  - first:
+      213: -8558305249897664157
+    second: Oval-Dot 1_16
+  - first:
+      213: 7084762137209791147
+    second: Oval-Dot 1_17
+  - first:
+      213: -8303078235110077874
+    second: Oval-Dot 1_18
+  - first:
+      213: -7301502660075774464
+    second: Oval-Dot 1_19
+  - first:
+      213: 1970763049267472032
+    second: Oval-Dot 1_20
+  - first:
+      213: -8265697784887627090
+    second: Oval-Dot 1_21
+  - first:
+      213: 6474205690392595822
+    second: Oval-Dot 1_22
+  - first:
+      213: 5718099639682406841
+    second: Oval-Dot 1_23
+  - first:
+      213: -1586687869660665985
+    second: Oval-Dot 1_24
+  - first:
+      213: -418276741024939357
+    second: Oval-Dot 1_25
+  - first:
+      213: 9108168890917386843
+    second: Oval-Dot 1_26
+  - first:
+      213: -985759777465106841
+    second: Oval-Dot 1_27
+  - first:
+      213: -4312269801831742785
+    second: Oval-Dot 1_28
+  - first:
+      213: -6785274769720275936
+    second: Oval-Dot 1_29
+  - first:
+      213: 2509308856817480824
+    second: Oval-Dot 1_30
+  - first:
+      213: -3835128324220779410
+    second: Oval-Dot 1_31
+  - first:
+      213: -5677970607420552907
+    second: Oval-Dot 1_32
+  - first:
+      213: 3680104498014382272
+    second: Oval-Dot 1_33
+  - first:
+      213: 4302921714235621381
+    second: Oval-Dot 1_34
+  - first:
+      213: 1333172936047409707
+    second: Oval-Dot 1_35
+  - first:
+      213: 9043251816064528059
+    second: Oval-Dot 1_36
+  - first:
+      213: -4836383029119228869
+    second: Oval-Dot 1_37
+  - first:
+      213: 2091483876232910465
+    second: Oval-Dot 1_38
+  - first:
+      213: 80671038096463620
+    second: Oval-Dot 1_39
+  - first:
+      213: 6573439412371881291
+    second: Oval-Dot 1_40
+  - first:
+      213: 886448067680681798
+    second: Oval-Dot 1_41
+  - first:
+      213: 9162571674931871752
+    second: Oval-Dot 1_42
+  - first:
+      213: 2610948459701216238
+    second: Oval-Dot 1_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 1
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Oval-Dot 1_0
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 665
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6394dd7320d8effb0800000000000000
+      internalID: -4612093927714109130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_1
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 672
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f204e8cd46beb9c0800000000000000
+      internalID: -3909486981311888647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_2
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 665
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c955448821dbccc30800000000000000
+      internalID: 4381084424817890716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_3
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 625
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79a397c5fc40c6f0800000000000000
+      internalID: -666448126351791746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_4
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 648
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e26bc7fc5e5406d0800000000000000
+      internalID: -3025189296298827036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_5
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 648
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ed0958bd827f650800000000000000
+      internalID: 6266522329813147183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_6
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 625
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f9b8f07815ca0f0800000000000000
+      internalID: -1104418168089370759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_7
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 596
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a26c9a3160c3c30800000000000000
+      internalID: 4340350822400797210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_8
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 596
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e85f76cc1a9a87b50800000000000000
+      internalID: 6591204567040914830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_9
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 563
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103c249e4470b08c0800000000000000
+      internalID: -4032121048827510015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_10
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 563
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69b6357e682b1160800000000000000
+      internalID: 6997230900928231788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_11
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 527
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474a44e898242de10800000000000000
+      internalID: 2220910724811891828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_12
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 527
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60344bbc7b449dc0800000000000000
+      internalID: -3633196000291311507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_13
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 490
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c3c17e752a1a4a0800000000000000
+      internalID: -6583802681815712629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_14
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 490
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a27cbbfd76f24120800000000000000
+      internalID: 2396748972669301410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_15
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 451
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c27c96a0e9bfeb80800000000000000
+      internalID: -8363261608484638013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_16
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 451
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3613d7418baca3980800000000000000
+      internalID: -8558305249897664157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_17
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 411
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2e68a80a1225260800000000000000
+      internalID: 7084762137209791147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_18
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 411
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a8cf5365a85cc80800000000000000
+      internalID: -8303078235110077874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 371
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e1d93040adbaa90800000000000000
+      internalID: -7301502660075774464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_20
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 371
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6ad004d8e895b10800000000000000
+      internalID: 1970763049267472032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 330
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea23a0f78a75a4d80800000000000000
+      internalID: -8265697784887627090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_22
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 330
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6dc9aa06cff8d950800000000000000
+      internalID: 6474205690392595822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 289
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b91f859355ca5f40800000000000000
+      internalID: 5718099639682406841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_24
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 289
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7764770ac3faf9e0800000000000000
+      internalID: -1586687869660665985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_25
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 248
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a28669258bf13af0800000000000000
+      internalID: -418276741024939357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_26
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 248
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5af4616957b66e70800000000000000
+      internalID: 9108168890917386843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_27
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 208
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ef25684b0e152f0800000000000000
+      internalID: -985759777465106841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_28
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 208
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2cc2e667db724c0800000000000000
+      internalID: -4312269801831742785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_29
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 169
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c076ffb8cd5d1a0800000000000000
+      internalID: -6785274769720275936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_30
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 169
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874f8524c1bd2d220800000000000000
+      internalID: 2509308856817480824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_31
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 131
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6408c6cb13e6cac0800000000000000
+      internalID: -3835128324220779410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_32
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 131
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539c693d0dbc331b0800000000000000
+      internalID: -5677970607420552907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_33
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 96
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8e67cfa8b521330800000000000000
+      internalID: 3680104498014382272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_34
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 96
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5004451508c07bb30800000000000000
+      internalID: 4302921714235621381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_35
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 64
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a354dc8b1608210800000000000000
+      internalID: 1333172936047409707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_36
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 64
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbeaeee0d95108d70800000000000000
+      internalID: 9043251816064528059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_37
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 36
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34ee9f5247b1ecb0800000000000000
+      internalID: -4836383029119228869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_38
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 15
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186d1581181760d10800000000000000
+      internalID: 2091483876232910465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_39
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 15
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407d669b1e99e1100800000000000000
+      internalID: 80671038096463620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_40
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 36
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d7af6615c893b50800000000000000
+      internalID: 6573439412371881291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_41
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 2
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f30f922db4d4c00800000000000000
+      internalID: 886448067680681798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_42
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 0
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800ce59946ef72f70800000000000000
+      internalID: 9162571674931871752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Oval-Dot 1_43
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 2
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3285b6ac3fb3420800000000000000
+      internalID: 2610948459701216238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Oval-Dot 1_0: -4612093927714109130
+      Oval-Dot 1_1: -3909486981311888647
+      Oval-Dot 1_10: 6997230900928231788
+      Oval-Dot 1_11: 2220910724811891828
+      Oval-Dot 1_12: -3633196000291311507
+      Oval-Dot 1_13: -6583802681815712629
+      Oval-Dot 1_14: 2396748972669301410
+      Oval-Dot 1_15: -8363261608484638013
+      Oval-Dot 1_16: -8558305249897664157
+      Oval-Dot 1_17: 7084762137209791147
+      Oval-Dot 1_18: -8303078235110077874
+      Oval-Dot 1_19: -7301502660075774464
+      Oval-Dot 1_2: 4381084424817890716
+      Oval-Dot 1_20: 1970763049267472032
+      Oval-Dot 1_21: -8265697784887627090
+      Oval-Dot 1_22: 6474205690392595822
+      Oval-Dot 1_23: 5718099639682406841
+      Oval-Dot 1_24: -1586687869660665985
+      Oval-Dot 1_25: -418276741024939357
+      Oval-Dot 1_26: 9108168890917386843
+      Oval-Dot 1_27: -985759777465106841
+      Oval-Dot 1_28: -4312269801831742785
+      Oval-Dot 1_29: -6785274769720275936
+      Oval-Dot 1_3: -666448126351791746
+      Oval-Dot 1_30: 2509308856817480824
+      Oval-Dot 1_31: -3835128324220779410
+      Oval-Dot 1_32: -5677970607420552907
+      Oval-Dot 1_33: 3680104498014382272
+      Oval-Dot 1_34: 4302921714235621381
+      Oval-Dot 1_35: 1333172936047409707
+      Oval-Dot 1_36: 9043251816064528059
+      Oval-Dot 1_37: -4836383029119228869
+      Oval-Dot 1_38: 2091483876232910465
+      Oval-Dot 1_39: 80671038096463620
+      Oval-Dot 1_4: -3025189296298827036
+      Oval-Dot 1_40: 6573439412371881291
+      Oval-Dot 1_41: 886448067680681798
+      Oval-Dot 1_42: 9162571674931871752
+      Oval-Dot 1_43: 2610948459701216238
+      Oval-Dot 1_5: 6266522329813147183
+      Oval-Dot 1_6: -1104418168089370759
+      Oval-Dot 1_7: 4340350822400797210
+      Oval-Dot 1_8: 6591204567040914830
+      Oval-Dot 1_9: -4032121048827510015
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

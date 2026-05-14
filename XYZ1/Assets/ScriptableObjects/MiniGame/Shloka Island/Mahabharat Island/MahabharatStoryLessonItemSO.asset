@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2955c19d636585d4d91cd889b9313835, type: 3}
+  m_Name: MahabharatStoryLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaStoryLessonItemSO
+  transiton: 0
+  steps:
+  - storySprite: {fileID: 21300000, guid: 15b5b81a47d5d864897e9471e3a78fc2, type: 3}
+    dialogueText: "Ganesha is sitting quietly\u2026 getting ready for something very
+      special!"
+    dialogueAudio: {fileID: 8300000, guid: d036ab1a3500ffd44bf3874ce82383fc, type: 3}
+  - storySprite: {fileID: 21300000, guid: a2ffa27f12e417c4c80fb22a145d3d58, type: 3}
+    dialogueText: "Ved Vyas wants to tell a very big story\u2026 and Ganesha listens
+      carefully."
+    dialogueAudio: {fileID: 8300000, guid: d8791532ff287074f823edf75901c43b, type: 3}
+  - storySprite: {fileID: 21300000, guid: a854a8e80ec5dd846afb19e2bf14c90a, type: 3}
+    dialogueText: "Ganesha smiles and says, \u2018Yes! I will help you write it!\u2019"
+    dialogueAudio: {fileID: 8300000, guid: f5234cfce7b38044c87012962caf40d6, type: 3}
+  - storySprite: {fileID: 21300000, guid: 98fc760914ae46c41b05471a237e1ab5, type: 3}
+    dialogueText: "First, he opens a fresh scroll\u2026 ready for the first word."
+    dialogueAudio: {fileID: 8300000, guid: 93f45b1cb5ac97c41b1540ded6f97324, type: 3}
+  - storySprite: {fileID: 21300000, guid: 8dfdf067eb452fd47b7ce8d6b04dfefa, type: 3}
+    dialogueText: "Tap-tap-tap\u2026 Ganesha begins writing the Mahabharat!"
+    dialogueAudio: {fileID: 8300000, guid: 907ded5bdf6ebb44daf065d3a832e322, type: 3}
+  - storySprite: {fileID: 21300000, guid: 0de23b7a5660f56409c060a7f6992f20, type: 3}
+    dialogueText: Wow! He writes so fast! Ved Vyas keeps speaking without stopping.
+    dialogueAudio: {fileID: 8300000, guid: 42cc8026e999c4a48b12581a2328834e, type: 3}
+  - storySprite: {fileID: 21300000, guid: 42fba0f6ba9f2c44ca21d4abdc35b778, type: 3}
+    dialogueText: "Sometimes, Ganesha thinks very carefully\u2026 every word must
+      be perfect!"
+    dialogueAudio: {fileID: 8300000, guid: 6c497eeae2b6a62479019fc919d9bb5b, type: 3}
+  - storySprite: {fileID: 21300000, guid: 8164cc490f9680b4894aefc6bc11c244, type: 3}
+    dialogueText: He did it! Ganesha writes the whole story beautifully.
+    dialogueAudio: {fileID: 8300000, guid: 8ab37e7ae7cf91f4cb5b8161dd816fdd, type: 3}
+  - storySprite: {fileID: 21300000, guid: 9d377e0d663f64845910e06afeaec820, type: 3}
+    dialogueText: "And Ganesha blesses the Mahabharat\u2026 so people can learn from
+      it forever."
+    dialogueAudio: {fileID: 8300000, guid: a04186f74c1e63948a8de0acaab22118, type: 3}
+  background: {fileID: 21300000, guid: 7eb7d5768549da24e93bc14b8ae2107f, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: c54b7ffa6a90b5a4984a0c2a022d9663, type: 3}
+  sideMascot: {fileID: 21300000, guid: 20f5bfc77f7c44a45a7a8d15aae67909, type: 3}
+  headingText: Ganesha Writing the Mahabharat
+  dialogueFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  isShakeEnabled: 0
+  shakeIntensity: 2.5

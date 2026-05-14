@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 60e5c7f58ec906f42a9e532a4e7fae21
+timeCreated: 1549553416
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Sentences/PANDA-sentence.prefab
+  uploadId: 757176

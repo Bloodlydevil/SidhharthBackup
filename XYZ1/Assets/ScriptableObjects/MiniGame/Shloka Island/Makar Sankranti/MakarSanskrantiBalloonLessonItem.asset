@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ad2eae4728cb164b899299a696c3e39, type: 3}
+  m_Name: MakarSanskrantiBalloonLessonItem
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaIslandBalloonLessonItemSO
+  transiton: 0
+  balloons:
+  - balloonSprite: {fileID: 21300000, guid: bd30fe093a84b314b90d3b85204fe9ef, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! That is a Pongal Pot!
+    feedbackAudio: {fileID: 8300000, guid: a60695a704effbb468653984103a10a3, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: cd5dc24ea5afa8f4a8c1e257c02a9a6f, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! That is a Kite!
+    feedbackAudio: {fileID: 8300000, guid: 2c59615213527054a973e34124840abe, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: c780d6e98c5b9404ab5c891e99c660b5, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! Those are SugarCanes!
+    feedbackAudio: {fileID: 8300000, guid: 98ad533dc3aa57948965a147034c2c45, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: efb77ce5f0af08a4a9b88ee28c4b192c, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! Those are Laddoo!
+    feedbackAudio: {fileID: 8300000, guid: 56375f4a142b4cc4488608ed16d9a253, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 40db72beab4a9ea41891c302d5785ecd, type: 3}
+    isCorrect: 0
+    feedbackDialogue: Not quite right! Try again!
+    feedbackAudio: {fileID: 8300000, guid: f4567005f9202114eafdd47d84164e78, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: bcfe63e1407fe2747b33b67abcadb034, type: 3}
+    isCorrect: 0
+    feedbackDialogue: Not quite right! Try again!
+    feedbackAudio: {fileID: 8300000, guid: f4567005f9202114eafdd47d84164e78, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  background: {fileID: 21300000, guid: e82f550724396004c8a85db742b941a8, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotNormal: {fileID: 21300000, guid: 961148a946c7fcf42a4e24100300d0e7, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 056c9fd52f360ce438b1da1f46aabd3c, type: 3}
+  headingText: Pop the Right Balloon!
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  QuestionAudio: {fileID: 8300000, guid: 4de947806f94e8d458042a25f062c825, type: 3}
+  BackGroundAudio: {fileID: 0}
+  backwardSkip: 2

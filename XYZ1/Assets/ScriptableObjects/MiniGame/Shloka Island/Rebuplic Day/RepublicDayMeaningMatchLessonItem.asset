@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8dc72993d5364c245adc0e89a56b6997, type: 3}
+  m_Name: RepublicDayMeaningMatchLessonItem
+  m_EditorClassIdentifier: Assembly-CSharp::MeaningMatchLessonItemSO
+  transiton: 0
+  matchData:
+  - matchId: 0
+    leftSprite: {fileID: 21300000, guid: 533bd8169c91df240b6f596c0a7a3b52, type: 3}
+    rightSprite: {fileID: 21300000, guid: 5ebdf4029217fcf4cb041a80ee8487fb, type: 3}
+  - matchId: 1
+    leftSprite: {fileID: 21300000, guid: c2e2c3a8905548d4d9021886825ea9e5, type: 3}
+    rightSprite: {fileID: 21300000, guid: 1cef81bde32de2e4bbcf8225afa39e39, type: 3}
+  - matchId: 2
+    leftSprite: {fileID: 21300000, guid: 4c5dddf3cb2786a4dad4dee255c2df56, type: 3}
+    rightSprite: {fileID: 21300000, guid: e4169ebc4c88f8c49b8c2354f9846ae8, type: 3}
+  background: {fileID: 21300000, guid: b990acd4c200d9d4188fcf81accfd616, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotNormal: {fileID: 21300000, guid: 313a285ed3fc31c448d26c89d0356591, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 7264a5e42700e1e4187271ac98513171, type: 3}
+  mascotWrong: {fileID: 21300000, guid: 313a285ed3fc31c448d26c89d0356591, type: 3}
+  headingText: Tricolour Meaning Match!
+  questionDialogue: Match the colors with the correct images!
+  correctDialogue: Keep Going!
+  wrongDialogue: Try Again!
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  questionAudio: {fileID: 8300000, guid: 2974da6605e16134e8ef6b22b8bc114d, type: 3}
+  correctAudio: {fileID: 8300000, guid: a62ca4dbc41792441bab9bd442a15ce9, type: 3}
+  wrongAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  backgroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 1

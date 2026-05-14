@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 37e03b26bd1db3f43b77dd9da1c2cac2
+timeCreated: 1549552809
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Sentences/EGG-sentence.prefab
+  uploadId: 757176

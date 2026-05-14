@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e30e65757ab91346b599a241f1dd9d0, type: 3}
+  m_Name: DressUpLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::DressUpLessonItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  background: {fileID: 21300000, guid: a04fb6d7f145b454e937480fe4622e71, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotQuestion: {fileID: 21300000, guid: df5978a415168be44995a8694d770e20, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 431102697852c924396b3bd8ba020476, type: 3}
+  headingText: Dress the boy up!
+  instructionText: Dress up the boy for Mahavir Jayanti
+  correctText: Keep Going!
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  instructionAudio: {fileID: 8300000, guid: 58c233a9fefea144eaec6c82be7c3cdc, type: 3}
+  correctAudio: {fileID: 8300000, guid: 56f7cb161a7b64646a21358633476d41, type: 3}
+  wrongAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  backgroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 0
+  isPlatformer: 1
+  sceneToLoad: 0
+  dressItems:
+  - itemType: 0
+    rightGridSprite: {fileID: 21300000, guid: 09e20b61c3b9cc540bacf250fe255ab4, type: 3}
+    characterSprite: {fileID: 21300000, guid: f6ffd53820379c94da313d9e94191d57, type: 3}
+  - itemType: 2
+    rightGridSprite: {fileID: 21300000, guid: f85de21519fc76e4f98c12365e290a7b, type: 3}
+    characterSprite: {fileID: 21300000, guid: 7efbef21585649141852f8f5eb8af97b, type: 3}
+  - itemType: 3
+    rightGridSprite: {fileID: 21300000, guid: 83e6c08579a2f234b90dfe0a9d90cb64, type: 3}
+    characterSprite: {fileID: 21300000, guid: 39674380d6f1ab94795ff663d4911a36, type: 3}
+  characterSprite: {fileID: 21300000, guid: 49a358879d13bfd42b338c6af7aa1f4f, type: 3}

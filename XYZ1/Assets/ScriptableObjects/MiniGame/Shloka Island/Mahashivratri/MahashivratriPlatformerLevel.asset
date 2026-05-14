@@ -1,0 +1,373 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ac0fc5480d45b64da7274ed73874aa4, type: 3}
+  m_Name: MahashivratriPlatformerLevel
+  m_EditorClassIdentifier: Assembly-CSharp::PlatformerLevelItemSO
+  transiton: 1
+  NextLessonOffset: 1
+  playerSprite: {fileID: 4723107735738678597, guid: 1849062c17b69b344a5e61d2d0d4b89c, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: 262a520fa54fc4b46879814e4f0f5d0e, type: 3}
+  backgroundMusic: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  idle: {fileID: 7400000, guid: 6ea38f817f36ad740a63ec56e6088784, type: 2}
+  walk: {fileID: 7400000, guid: 47a3e0cc9fc5be941b6dd84b891f8c6f, type: 2}
+  jump:
+  - {fileID: 7400000, guid: 5ede05c8c81f1364ba44ceb9b02e7437, type: 2}
+  - {fileID: 7400000, guid: 705b058cf37c78547ac54dc2444319f1, type: 2}
+  - {fileID: 7400000, guid: b596fbbf487f33e469e9774ca26077a4, type: 2}
+  - {fileID: 7400000, guid: 2c9b521751247bc499d4df555379cbcc, type: 2}
+  - {fileID: 7400000, guid: 729636aaed3f51b409baab2c65f9b158, type: 2}
+  popUpMascot: {fileID: 21300000, guid: 0151dc8fb3b577a499d7b0f90f2ce3ab, type: 3}
+  segments:
+  - type: 0
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence:
+    - text: Test 1
+      audio: {fileID: 0}
+    - text: Test 2
+      audio: {fileID: 0}
+    - text: Test 3
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence:
+    - text: Test Dialogue 1
+      audio: {fileID: 0}
+    - text: Test Dialogue 2
+      audio: {fileID: 0}
+    - text: Test Dialogue 3
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence:
+    - text: Hello, little one. Welcome to Mahashivratri, the Great Night of Lord
+        Shiva.
+      audio: {fileID: 8300000, guid: e9f7f66490819d946877232cae159462, type: 3}
+    - text: ' It comes once a year, on a dark, quiet night with no moon.'
+      audio: {fileID: 8300000, guid: 29c6caf2fe8ac8d4cb73e2316b247cdd, type: 3}
+    - text: ' Lord Shiva loves calm, silence, and peaceful places like Mount Kailash.'
+      audio: {fileID: 8300000, guid: af97409d4e9ffab44af511e95c388560, type: 3}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: c9bdeeff099813d40aa639e0c1f89267, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence:
+    - text: Test 1
+      audio: {fileID: 0}
+    - text: Test 2
+      audio: {fileID: 0}
+    - text: Test 3
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: f096571d034ec944cac6b57cd7495f31, type: 3}
+    dialogueSequence:
+    - text: On this night people pray softly and offer walter, milk and bell leaves.
+      audio: {fileID: 8300000, guid: bdc0de780fb6e434fa186afb249c094d, type: 3}
+    - text: Some even make Shivling from mud and stay awake beside it. This night
+        teaches us calm and respect for nature.
+      audio: {fileID: 8300000, guid: 8192f61f69076f64a9bb79f82aa06d7c, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: 7150c2a49880ab248854f21038f74732, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 4f0c18082cc9a014a95ccd40fefe8510, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence:
+    - text: Test 1
+      audio: {fileID: 0}
+    - text: Test 2
+      audio: {fileID: 0}
+    - text: Test 3
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: -6110630208155628217, guid: a51dd5d351ff5054caf10f3e59724b52, type: 3}
+    dialogueSequence:
+    - text: "\_Let me tell you about Parvati and Lord Shiva.\L Parvati loved Shiva
+        and waited with great patience."
+      audio: {fileID: 8300000, guid: 8badd52a2f2a26741b73e038eb94b296, type: 3}
+    - text: Shiva was in deep meditation and did not rush anything. Because of her
+        love and calm waiting Shiva opened his eyes.
+      audio: {fileID: 8300000, guid: 5e08c1a4f4edbcf498e93298eebf3b2d, type: 3}
+    - text: On Mahashivratri Shiva and Parvati were married. That is why this night
+        is about love, patience and togatherness.
+      audio: {fileID: 8300000, guid: cb6371dc3ad45af4baa830c36bb63838, type: 3}
+    gifSprites:
+    - {fileID: -4116127185937395971, guid: 757ebba8ea9983247a7b87ed1ee2149f, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence:
+    - text: Test 1
+      audio: {fileID: 0}
+    - text: Test 2
+      audio: {fileID: 0}
+    - text: Test 3
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: bc4acc597868228478c7c62957f20585, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 398bbaab6dcfbee4aaad147a8eead35f, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence:
+    - text: Test 1
+      audio: {fileID: 0}
+    - text: Test 2
+      audio: {fileID: 0}
+    - text: Test 3
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 9e35ec952378f724f873dad6d6f40a1b, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence:
+    - text: Test 1
+      audio: {fileID: 0}
+    - text: Test 2
+      audio: {fileID: 0}
+    - text: Test 3
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence:
+    - text: Test 1
+      audio: {fileID: 0}
+    - text: Test 2
+      audio: {fileID: 0}
+    - text: Test 3
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 1abc5776895071647b941924647ac3db, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 12a20c58440a88945a53cd6a110f1a03, type: 3}
+    dialogueSequence:
+    - text: Did you know lord shiva is also a poerful dancer?
+      audio: {fileID: 8300000, guid: cd2846bce5a75314e9cae2a425c4a84e, type: 3}
+    - text: On Mahashivratri he danced the "Tandva" shaking the universe!!
+      audio: {fileID: 8300000, guid: 3ea8db03c73e702468e1c2d529f2537f, type: 3}
+    - text: And there is yet another story about Shivs's greatness.
+      audio: {fileID: 8300000, guid: e02743b517cf3354da52c1d0e66d6ff1, type: 3}
+    - text: Once Bramha and Vishnu argued about, "Who was greatest?" Shva appeared
+        as a pillar of endless light with no beginning or end
+      audio: {fileID: 8300000, guid: 4f125025d07c65445a382b08a20a47ba, type: 3}
+    - text: This light became Shivlingam that we worship today.
+      audio: {fileID: 8300000, guid: 8e90cb31a7aa1394a89860672db8ab04, type: 3}
+    gifSprites:
+    - {fileID: 8228857807475954272, guid: fc0a6b5eee5286f458c6b8402add0d7f, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence:
+    - text: Test 1
+      audio: {fileID: 0}
+    - text: Test 2
+      audio: {fileID: 0}
+    - text: Test 3
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence:
+    - text: Test 1
+      audio: {fileID: 0}
+    - text: Test 2
+      audio: {fileID: 0}
+    - text: Test 3
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 9024b36910dae5f4cbc807ee321b70cd, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 51d15caec8007644297e63f911463c0d, type: 3}
+    dialogueSequence:
+    - text: Now listen to a gental story of a hunter named Lukdhaka.
+      audio: {fileID: 8300000, guid: 47c14d9d56aee2b4bbda2db927fa01f1, type: 3}
+    - text: Once in a forest he stayed awake all night on a Bell tree to stay safe!
+      audio: {fileID: 8300000, guid: a9637af1d4a8b7a41af27a65fa4754ad, type: 3}
+    - text: Without knowing the bell leaves fell onto a Shivalingam below. He chanted
+        Shiva's name with a simple honest heart.
+      audio: {fileID: 8300000, guid: 735e7ae1dcbde49459d6e3f099d0e77c, type: 3}
+    - text: Shiva was pleased and blessed him deeply. This teaches us that pure intentions
+        matter more than grand actions!
+      audio: {fileID: 8300000, guid: 1c88cff9bff31c2459a2d5a111bc13c8, type: 3}
+    gifSprites:
+    - {fileID: 6202990652901510634, guid: 0322d4eb417fd094abd81a2e45cb0add, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence:
+    - text: Test 1
+      audio: {fileID: 0}
+    - text: Test 2
+      audio: {fileID: 0}
+    - text: Test 3
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: c5be0a519536c0649a3e51231dbf3653, type: 2}
+  - type: 2
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence:
+    - text: Test 1
+      audio: {fileID: 0}
+    - text: Test 2
+      audio: {fileID: 0}
+    - text: Test 3
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5869ac0a8cd5ae84382d6cc73f0d648e, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3fdc0ee87f36085498a5d098255cccdc, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence:
+    - text: Test 1
+      audio: {fileID: 0}
+    - text: Test 2
+      audio: {fileID: 0}
+    - text: Test 3
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}

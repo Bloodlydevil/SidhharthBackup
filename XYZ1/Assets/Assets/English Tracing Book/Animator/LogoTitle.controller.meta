@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 277d355f4770f484291c71f185bda650
+timeCreated: 1467365779
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Animator/LogoTitle.controller
+  uploadId: 757176

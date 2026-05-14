@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8772e2f6688182d418c913e709ba5d63
+timeCreated: 1549553636
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Sentences/VOLE-sentence.prefab
+  uploadId: 757176

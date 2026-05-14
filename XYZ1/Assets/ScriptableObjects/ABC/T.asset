@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e2fa5ea125657c4fbc61c1843d50c14, type: 3}
+  m_Name: T
+  m_EditorClassIdentifier: 
+  TracingData:
+    letter: 0
+    attempts: 0
+    guided_time_sec: 0
+    unguided_time_sec: 0
+    events: []
+  NameID: T
+  Question:
+  - Text: T is for ?
+    Audio: {fileID: 8300000, guid: 7ce5e5c9dce582349afb934c3553aa56, type: 3}
+  - Text: Can you find the word that starts with T ?
+    Audio: {fileID: 8300000, guid: 1a39f29dd49d1384ca4f225e34a1a985, type: 3}
+  - Text: Tap the one that starts with letter T .
+    Audio: {fileID: 8300000, guid: 23b34b809db70494a999f16007b606ce, type: 3}
+  Answer: Tabla
+  Description: The tabla is a drum we play with our hands, tap, tap, music begins!
+  PronounceSentence: T for Tabla
+  showContents: 1
+  prefab: {fileID: 1019999453864306, guid: 9d15294b907bc034985a7d617dc974c3, type: 3}
+  picture: {fileID: 21300000, guid: e24ca0fa1495c3542b250d0457ec050b, type: 3}
+  clip: {fileID: 8300000, guid: 5ea44c71ff64d4a479a1df1843548251, type: 3}
+  starsTimePeriod: 15
+  starsNumber: 0
+  ID: -1
+  isLocked: 1
+  sound: {fileID: 11400000, guid: 6a99f468161a11448be6e207bc109100, type: 2}

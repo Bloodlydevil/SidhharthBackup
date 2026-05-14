@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: HoliIsland
+  m_EditorClassIdentifier: Assembly-CSharp::LessonSO
+  m_currentIndex: 0
+  LessonName: Holi Island
+  OnAllLessonFinisedScene: 28
+  LessonItems:
+  - {fileID: 11400000, guid: a88c88ad418082c409ab1849b9587102, type: 2}
+  - {fileID: 11400000, guid: fb8959e13e9f1ed4b997ee74d0fdb28f, type: 2}
+  - {fileID: 11400000, guid: 750a6eb0f5242d842928224ec013e0cf, type: 2}
+  - {fileID: 11400000, guid: 7d9ed9dbd4965644baa528a87e469fcd, type: 2}
+  - {fileID: 11400000, guid: dc87ca3aec5decc498848d9a38bbc327, type: 2}
+  - {fileID: 11400000, guid: 0fcab539fd7147b45a9352320641bcfa, type: 2}
+  - {fileID: 11400000, guid: 915cb2fe01c37a14dbd483e569593f3c, type: 2}
+  - {fileID: 11400000, guid: 785221e82f11d7e40b229aea6d95888d, type: 2}
+  - {fileID: 11400000, guid: 58797a66320ffe749af788ca04d2c6a3, type: 2}

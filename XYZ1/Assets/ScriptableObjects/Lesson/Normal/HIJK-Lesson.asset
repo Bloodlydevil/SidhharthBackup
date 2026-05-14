@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: HIJK-Lesson
+  m_EditorClassIdentifier: 
+  LessonName: HIJK
+  OnAllLessonFinisedScene: 3
+  LessonItems:
+  - {fileID: 11400000, guid: 872e88e5a341b6b4f9b6cc45779bad0e, type: 2}
+  - {fileID: 11400000, guid: d288c9b44e6e67f43b5940970c3e2f7b, type: 2}
+  - {fileID: 11400000, guid: 7817de6773262b14eb291a91a08932c6, type: 2}
+  - {fileID: 11400000, guid: 2711764ef62644b4081e08c54743238d, type: 2}
+  - {fileID: 11400000, guid: 8cd7002ad78962343830d3a4637ee169, type: 2}
+  - {fileID: 11400000, guid: 08eeecf53a887114da3f66e81a92d069, type: 2}
+  - {fileID: 11400000, guid: 0aff7c03efc24a04884321524ebf8707, type: 2}
+  - {fileID: 11400000, guid: 9434520fbb242d840826b373693c91be, type: 2}
+  - {fileID: 11400000, guid: eb67a7f5a8418e84fa01115e0b1b5b54, type: 2}

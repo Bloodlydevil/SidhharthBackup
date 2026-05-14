@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2459b1ccdc71d5a4ebf201a4416e5dd2
+timeCreated: 1437371892
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Pencils/Gray-Pencil.prefab
+  uploadId: 757176

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e2fa5ea125657c4fbc61c1843d50c14, type: 3}
+  m_Name: M
+  m_EditorClassIdentifier: 
+  TracingData:
+    letter: 0
+    attempts: 0
+    guided_time_sec: 0
+    unguided_time_sec: 0
+    events: []
+  NameID: M
+  Question:
+  - Text: M is for ?
+    Audio: {fileID: 8300000, guid: 4ec7d6893b369d248bab1d002b98ee35, type: 3}
+  - Text: Can you find the word that starts with M ?
+    Audio: {fileID: 8300000, guid: 5f58ba68585148645bde51b29d8b1757, type: 3}
+  - Text: Tap the one that starts with letter M .
+    Audio: {fileID: 8300000, guid: fef49d44ae6bac64ead788c587b6aa88, type: 3}
+  Answer: Mandir
+  Description: In a mandir, we fold our hands and say thank you with our heart.
+  PronounceSentence: M for Mandir
+  showContents: 1
+  prefab: {fileID: 1226635594363902, guid: 96a2915ded504ef4191cf12c027439bc, type: 3}
+  picture: {fileID: 21300000, guid: a72b106dae6ec084090ec780795fd812, type: 3}
+  clip: {fileID: 8300000, guid: 76d6306ba3011ec41bbc3f5e6cce5c35, type: 3}
+  starsTimePeriod: 15
+  starsNumber: 0
+  ID: -1
+  isLocked: 1
+  sound: {fileID: 11400000, guid: 71dcb01a572daf14494267940884e978, type: 2}

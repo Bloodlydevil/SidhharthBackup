@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d70ae7f2b62ccdd40b2dca7b8d7e479d
+timeCreated: 1538933133
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Uppercase/G-letter-shape.prefab
+  uploadId: 757176

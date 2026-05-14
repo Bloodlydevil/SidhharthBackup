@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 587d7aeaaaa5e1a4f8e93fccdb61d2fb, type: 3}
+  m_Name: Charpai-Start
+  m_EditorClassIdentifier: 
+  transiton: 1
+  Sprite: {fileID: 21300000, guid: 3283e3bf77712e048aebc0a40e3761fb, type: 3}
+  Background: {fileID: 21300000, guid: 83d9dbb592aeaae46b7890c64ef7f9ff, type: 3}
+  DisplayName: Crosses & Grids
+  TextContent: "Hello! I am a Charpai! People rest on me in the garden or at home.
+    I am made with criss cross ropes, going this way and that way. Look at me\u2026
+    my ropes make little crosses. That is called \u201CCross lines\u2019 "
+  AudioClip: {fileID: 8300000, guid: 302e9593c58f82b4192af4445b0b312d, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: d34f674c380e5004b8c378aa0972a2b0, type: 3}

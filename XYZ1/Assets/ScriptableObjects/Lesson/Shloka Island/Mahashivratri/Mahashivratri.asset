@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: Mahashivratri
+  m_EditorClassIdentifier: Assembly-CSharp::LessonSO
+  LessonName: Mahashivratri
+  OnAllLessonFinisedScene: 28
+  LessonItems:
+  - {fileID: 11400000, guid: f5d0622b81aa2d84490818300eb6df27, type: 2}
+  - {fileID: 11400000, guid: c9bdeeff099813d40aa639e0c1f89267, type: 2}
+  - {fileID: 11400000, guid: 4f0c18082cc9a014a95ccd40fefe8510, type: 2}
+  - {fileID: 11400000, guid: bc4acc597868228478c7c62957f20585, type: 2}
+  - {fileID: 11400000, guid: 9e35ec952378f724f873dad6d6f40a1b, type: 2}
+  - {fileID: 11400000, guid: 1abc5776895071647b941924647ac3db, type: 2}
+  - {fileID: 11400000, guid: 9024b36910dae5f4cbc807ee321b70cd, type: 2}
+  - {fileID: 11400000, guid: c5be0a519536c0649a3e51231dbf3653, type: 2}
+  - {fileID: 11400000, guid: 09f820c37e9bd7b4d9f3ea08e01415b5, type: 2}

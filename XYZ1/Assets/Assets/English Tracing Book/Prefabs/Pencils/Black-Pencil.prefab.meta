@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 532a79ef351ec4349b8dbb42af7fcccd
+timeCreated: 1437371695
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Pencils/Black-Pencil.prefab
+  uploadId: 757176

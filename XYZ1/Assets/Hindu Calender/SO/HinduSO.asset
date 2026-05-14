@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8b564a4550abe148a3d2256cf80981c, type: 3}
+  m_Name: HinduSO
+  m_EditorClassIdentifier: Assembly-CSharp::HinduPhaseSO
+  HinduPhase:
+  - Krishna Paksha Amavasya
+  - Shukla Paksha Pratipada
+  - Shukla Paksha Dwitiya
+  - Shukla Paksha Tritiya
+  - Shukla Paksha Chaturthi
+  - Shukla Paksha Panchami
+  - Shukla Paksha Shashthi
+  - Shukla Paksha Saptami
+  - Shukla Paksha Ashtami
+  - Shukla Paksha Navami
+  - Shukla Paksha Dashami
+  - Shukla Paksha Ekadashi
+  - Shukla Paksha Dwadashi
+  - Shukla Paksha Trayodashi
+  - Shukla Paksha Chaturdashi
+  - Shukla Paksha Purnima
+  - Krishna Paksha Pratipada
+  - Krishna Paksha Dwitiya
+  - Krishna Paksha Tritiya
+  - Krishna Paksha Chaturthi
+  - Krishna Paksha Panchami
+  - Krishna Paksha Shashthi
+  - Krishna Paksha Saptami
+  - Krishna Paksha Ashtami
+  - Krishna Paksha Navami
+  - Krishna Paksha Dashami
+  - Krishna Paksha Ekadashi
+  - Krishna Paksha Dwadashi
+  - Krishna Paksha Trayodashi
+  - Krishna Paksha Chaturdashi

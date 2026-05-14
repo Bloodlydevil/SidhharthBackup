@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 35df4659b66a0f34b82250fcc1c7ac75
+timeCreated: 1548156068
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Lowercase/r-letter-shape.prefab
+  uploadId: 757176

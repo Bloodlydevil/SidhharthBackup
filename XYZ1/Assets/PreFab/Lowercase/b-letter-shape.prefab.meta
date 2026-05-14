@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c7325fc030a53b6408e7947acbcab1ba
+timeCreated: 1548065657
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Lowercase/b-letter-shape.prefab
+  uploadId: 757176

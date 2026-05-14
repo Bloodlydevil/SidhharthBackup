@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 587d7aeaaaa5e1a4f8e93fccdb61d2fb, type: 3}
+  m_Name: RepublicStartAudioItem
+  m_EditorClassIdentifier: Assembly-CSharp::TextAudioLessonItemSO
+  transiton: 2
+  Sprite: {fileID: 21300000, guid: 313a285ed3fc31c448d26c89d0356591, type: 3}
+  Background: {fileID: 21300000, guid: b990acd4c200d9d4188fcf81accfd616, type: 3}
+  DisplayName: Republic Day
+  TextContent: "Namaste! I\u2019m Octo. Today is Republic Day! It is a special day
+    for our country, India. We remember the people who helped make our country strong
+    and kind. Look up! Planes are flying in the sky, and the flag is waving proudly.
+    Let\u2019s learn, play, and be kind to everyone. Come, let\u2019s celebrate Republic
+    Day together!"
+  AudioClip: {fileID: 8300000, guid: c64cdbc397c5e0a4f80a0549b3a40ef7, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  isUsingBackButton: 0
+  displayFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  backwardSkip: 0

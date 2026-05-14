@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fab37946b0800e44d8b42a841a3d7dcc, type: 3}
+  m_Name: MakarSanskrantiFromLandToWaterLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::FromLandToWaterLessonItemSO
+  transiton: 0
+  paths:
+  - spawnPointIndex: 0
+    arrowRotationZ: 60
+    isCorrect: 0
+    feedbackDialogue: Not Quite! Makar does not go in Water!
+    feedbackAudio: {fileID: 0}
+  - spawnPointIndex: 1
+    arrowRotationZ: 0
+    isCorrect: 1
+    feedbackDialogue: Correct path! Good job!
+    feedbackAudio: {fileID: 0}
+  - spawnPointIndex: 2
+    arrowRotationZ: -60
+    isCorrect: 0
+    feedbackDialogue: Not Quite! Makar does not go on land!
+    feedbackAudio: {fileID: 0}
+  background: {fileID: 21300000, guid: 2fb4191381edcd24d8c373b169ae2c44, type: 3}
+  correctBackground: {fileID: 21300000, guid: 47aa451c83f51334ab6c2e2705530238, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotNormal: {fileID: 21300000, guid: 961148a946c7fcf42a4e24100300d0e7, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 056c9fd52f360ce438b1da1f46aabd3c, type: 3}
+  mascotWrong: {fileID: 21300000, guid: 961148a946c7fcf42a4e24100300d0e7, type: 3}
+  arrowSprite: {fileID: 21300000, guid: 324f22d94d204844b9b94719fc5f16e4, type: 3}
+  initialCharacterSprite: {fileID: 21300000, guid: 94d8aa084a4e4a946bf270be069e907f, type: 3}
+  correctCharacterSprite: {fileID: 21300000, guid: cfa64e47eed868847880687568dfe09d, type: 3}
+  headingText: From Land To Water
+  dialogueText: Choose the correct path for the Magar!!
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  questionAudio: {fileID: 8300000, guid: b263d28b161b517478670065ba7a29bb, type: 3}
+  correctAudio: {fileID: 8300000, guid: 0265713089977a44298e7c874e147a76, type: 3}
+  wrongAudio: {fileID: 8300000, guid: f4567005f9202114eafdd47d84164e78, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  isPlatformer: 0
+  sceneToLoad: 1

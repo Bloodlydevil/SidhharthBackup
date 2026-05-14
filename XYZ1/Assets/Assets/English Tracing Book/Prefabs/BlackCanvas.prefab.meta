@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 92a4e97183cb3c443a3104065562bd0f
+timeCreated: 1529041155
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/BlackCanvas.prefab
+  uploadId: 757176

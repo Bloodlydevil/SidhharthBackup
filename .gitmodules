@@ -1,0 +1,6 @@
+[submodule "MyThings"]
+	path = MyThings
+	url = https://github.com/Bloodlydevil/MyThings
+[submodule "XYZ/Assets/MyThings"]
+	path = XYZ/Assets/MyThings
+	url = https://github.com/Bloodlydevil/MyThings.git

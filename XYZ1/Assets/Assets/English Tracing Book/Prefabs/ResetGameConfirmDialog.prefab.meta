@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 86e26fd9958d63d438c44f3b0fe747b9
+timeCreated: 1528014163
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/ResetGameConfirmDialog.prefab
+  uploadId: 757176

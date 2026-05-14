@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c5ed319a45b3b044091f7a011d01dc47
+timeCreated: 1479909762
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/ShapeManager/NShapesManager.prefab
+  uploadId: 757176

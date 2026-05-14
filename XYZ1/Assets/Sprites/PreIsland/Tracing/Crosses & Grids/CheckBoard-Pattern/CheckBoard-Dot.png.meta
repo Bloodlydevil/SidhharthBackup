@@ -1,0 +1,5057 @@
+fileFormatVersion: 2
+guid: 308daf1a6143043488e8ee6aa427ef37
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 276381994291848598
+    second: CheckBoard-Dot_0
+  - first:
+      213: -1072162010390206417
+    second: CheckBoard-Dot_1
+  - first:
+      213: -7001648904702233132
+    second: CheckBoard-Dot_2
+  - first:
+      213: -8626888960997468479
+    second: CheckBoard-Dot_3
+  - first:
+      213: 4837654747081693734
+    second: CheckBoard-Dot_4
+  - first:
+      213: -562542859231927140
+    second: CheckBoard-Dot_5
+  - first:
+      213: -49021631688234671
+    second: CheckBoard-Dot_6
+  - first:
+      213: 4323255024634553195
+    second: CheckBoard-Dot_7
+  - first:
+      213: -8973142297440769248
+    second: CheckBoard-Dot_8
+  - first:
+      213: -8915356849143620138
+    second: CheckBoard-Dot_9
+  - first:
+      213: -6214366061411506295
+    second: CheckBoard-Dot_10
+  - first:
+      213: -193442736785864593
+    second: CheckBoard-Dot_11
+  - first:
+      213: 5659053808715915654
+    second: CheckBoard-Dot_12
+  - first:
+      213: 5529975677048581065
+    second: CheckBoard-Dot_13
+  - first:
+      213: 1217711862403533624
+    second: CheckBoard-Dot_14
+  - first:
+      213: 3460724255039641966
+    second: CheckBoard-Dot_15
+  - first:
+      213: 7496862023934301326
+    second: CheckBoard-Dot_16
+  - first:
+      213: -4524831559150503902
+    second: CheckBoard-Dot_17
+  - first:
+      213: 5749702475593427675
+    second: CheckBoard-Dot_18
+  - first:
+      213: 5099730207444468379
+    second: CheckBoard-Dot_19
+  - first:
+      213: 2584394163006632551
+    second: CheckBoard-Dot_20
+  - first:
+      213: 2586962499367219681
+    second: CheckBoard-Dot_21
+  - first:
+      213: 4621282604116301749
+    second: CheckBoard-Dot_22
+  - first:
+      213: 5972860901717993170
+    second: CheckBoard-Dot_23
+  - first:
+      213: -4320846613389078735
+    second: CheckBoard-Dot_24
+  - first:
+      213: -6956101564499759109
+    second: CheckBoard-Dot_25
+  - first:
+      213: 1222896786684230448
+    second: CheckBoard-Dot_26
+  - first:
+      213: -5245570360060019790
+    second: CheckBoard-Dot_27
+  - first:
+      213: 8970746651928138139
+    second: CheckBoard-Dot_28
+  - first:
+      213: 1274164879489498373
+    second: CheckBoard-Dot_29
+  - first:
+      213: 8536520259342542907
+    second: CheckBoard-Dot_30
+  - first:
+      213: 6703167508665504512
+    second: CheckBoard-Dot_31
+  - first:
+      213: 3597161631701641065
+    second: CheckBoard-Dot_32
+  - first:
+      213: -4540812267603563576
+    second: CheckBoard-Dot_33
+  - first:
+      213: 3889603149744562424
+    second: CheckBoard-Dot_34
+  - first:
+      213: 2885413787131623352
+    second: CheckBoard-Dot_35
+  - first:
+      213: -2706659415029577558
+    second: CheckBoard-Dot_36
+  - first:
+      213: 6380298331876868344
+    second: CheckBoard-Dot_37
+  - first:
+      213: -7957538981113774007
+    second: CheckBoard-Dot_38
+  - first:
+      213: 8328579430947510253
+    second: CheckBoard-Dot_39
+  - first:
+      213: -1522068785859031027
+    second: CheckBoard-Dot_40
+  - first:
+      213: -3804938148323300313
+    second: CheckBoard-Dot_41
+  - first:
+      213: -6206661619579188330
+    second: CheckBoard-Dot_42
+  - first:
+      213: -9127263994588067112
+    second: CheckBoard-Dot_43
+  - first:
+      213: -7614014096580225959
+    second: CheckBoard-Dot_44
+  - first:
+      213: 2923212426475809245
+    second: CheckBoard-Dot_45
+  - first:
+      213: 5258327567056504425
+    second: CheckBoard-Dot_46
+  - first:
+      213: -7118743565136687003
+    second: CheckBoard-Dot_47
+  - first:
+      213: -1899980636454666956
+    second: CheckBoard-Dot_48
+  - first:
+      213: -88873226438912435
+    second: CheckBoard-Dot_49
+  - first:
+      213: 5809651585541507308
+    second: CheckBoard-Dot_50
+  - first:
+      213: -1363135103460350422
+    second: CheckBoard-Dot_51
+  - first:
+      213: -5893967275587609175
+    second: CheckBoard-Dot_52
+  - first:
+      213: 1784931974640239316
+    second: CheckBoard-Dot_53
+  - first:
+      213: 6286777268572570791
+    second: CheckBoard-Dot_54
+  - first:
+      213: -1009465443253585609
+    second: CheckBoard-Dot_55
+  - first:
+      213: -5605974246080228544
+    second: CheckBoard-Dot_56
+  - first:
+      213: 7746736980241905977
+    second: CheckBoard-Dot_57
+  - first:
+      213: -1691944894632312149
+    second: CheckBoard-Dot_58
+  - first:
+      213: 5710866223621791669
+    second: CheckBoard-Dot_59
+  - first:
+      213: 8696139019864559639
+    second: CheckBoard-Dot_60
+  - first:
+      213: -736110817589908831
+    second: CheckBoard-Dot_61
+  - first:
+      213: -6274493231059504600
+    second: CheckBoard-Dot_62
+  - first:
+      213: 6494418522689707676
+    second: CheckBoard-Dot_63
+  - first:
+      213: -202461773933825098
+    second: CheckBoard-Dot_64
+  - first:
+      213: -5939131800091677733
+    second: CheckBoard-Dot_65
+  - first:
+      213: -3365233494180304832
+    second: CheckBoard-Dot_66
+  - first:
+      213: 6094392710964348436
+    second: CheckBoard-Dot_67
+  - first:
+      213: 8151699770969994987
+    second: CheckBoard-Dot_68
+  - first:
+      213: -4888535903594904592
+    second: CheckBoard-Dot_69
+  - first:
+      213: 264749601832390837
+    second: CheckBoard-Dot_70
+  - first:
+      213: -8684136089322029902
+    second: CheckBoard-Dot_71
+  - first:
+      213: 9068141468022558873
+    second: CheckBoard-Dot_72
+  - first:
+      213: 477503355366457033
+    second: CheckBoard-Dot_73
+  - first:
+      213: -2544287921717425381
+    second: CheckBoard-Dot_74
+  - first:
+      213: -270644207709922944
+    second: CheckBoard-Dot_75
+  - first:
+      213: 3761808780899587222
+    second: CheckBoard-Dot_76
+  - first:
+      213: -7223447277902167363
+    second: CheckBoard-Dot_77
+  - first:
+      213: -618362751337779641
+    second: CheckBoard-Dot_78
+  - first:
+      213: 1961749577316543431
+    second: CheckBoard-Dot_79
+  - first:
+      213: 8949257110431210998
+    second: CheckBoard-Dot_80
+  - first:
+      213: 5554985394313844907
+    second: CheckBoard-Dot_81
+  - first:
+      213: -923109302827404433
+    second: CheckBoard-Dot_82
+  - first:
+      213: 3632417260665056123
+    second: CheckBoard-Dot_83
+  - first:
+      213: 5383378601410231782
+    second: CheckBoard-Dot_84
+  - first:
+      213: -2155611783293512862
+    second: CheckBoard-Dot_85
+  - first:
+      213: -2927966927415157969
+    second: CheckBoard-Dot_86
+  - first:
+      213: 8307581888305519324
+    second: CheckBoard-Dot_87
+  - first:
+      213: 4201725418889112102
+    second: CheckBoard-Dot_88
+  - first:
+      213: 8602780095337368746
+    second: CheckBoard-Dot_89
+  - first:
+      213: -5562568987230300834
+    second: CheckBoard-Dot_90
+  - first:
+      213: -4701036953867770187
+    second: CheckBoard-Dot_91
+  - first:
+      213: 3059342054918022932
+    second: CheckBoard-Dot_92
+  - first:
+      213: 6624049091215698034
+    second: CheckBoard-Dot_93
+  - first:
+      213: 9193234346619818520
+    second: CheckBoard-Dot_94
+  - first:
+      213: -8716220031034595333
+    second: CheckBoard-Dot_95
+  - first:
+      213: 6406458130514098536
+    second: CheckBoard-Dot_96
+  - first:
+      213: 6774824151176002366
+    second: CheckBoard-Dot_97
+  - first:
+      213: -4759601319096033590
+    second: CheckBoard-Dot_98
+  - first:
+      213: 5608058610336991624
+    second: CheckBoard-Dot_99
+  - first:
+      213: -1854814800923527745
+    second: CheckBoard-Dot_100
+  - first:
+      213: -2765272695616795813
+    second: CheckBoard-Dot_101
+  - first:
+      213: -3101922813642503942
+    second: CheckBoard-Dot_102
+  - first:
+      213: 63949224187739596
+    second: CheckBoard-Dot_103
+  - first:
+      213: 1878262602869083671
+    second: CheckBoard-Dot_104
+  - first:
+      213: 308974421926171541
+    second: CheckBoard-Dot_105
+  - first:
+      213: -3810701545268867770
+    second: CheckBoard-Dot_106
+  - first:
+      213: -1536660991101912741
+    second: CheckBoard-Dot_107
+  - first:
+      213: -8557074385190717815
+    second: CheckBoard-Dot_108
+  - first:
+      213: 3102640631570396499
+    second: CheckBoard-Dot_109
+  - first:
+      213: -7818784548261806133
+    second: CheckBoard-Dot_110
+  - first:
+      213: 4373524357544692060
+    second: CheckBoard-Dot_111
+  - first:
+      213: -4005656422435000879
+    second: CheckBoard-Dot_112
+  - first:
+      213: -6067779988601779793
+    second: CheckBoard-Dot_113
+  - first:
+      213: -4298154725016487288
+    second: CheckBoard-Dot_114
+  - first:
+      213: 3341227035951222144
+    second: CheckBoard-Dot_115
+  - first:
+      213: -3139785817576131030
+    second: CheckBoard-Dot_116
+  - first:
+      213: 8228015125137213436
+    second: CheckBoard-Dot_117
+  - first:
+      213: -4440233896930760317
+    second: CheckBoard-Dot_118
+  - first:
+      213: -3059778271718951700
+    second: CheckBoard-Dot_119
+  - first:
+      213: 6369040207716161900
+    second: CheckBoard-Dot_120
+  - first:
+      213: 4509250513257784507
+    second: CheckBoard-Dot_121
+  - first:
+      213: 391637077090104901
+    second: CheckBoard-Dot_122
+  - first:
+      213: -918455252313065341
+    second: CheckBoard-Dot_123
+  - first:
+      213: -5892741404919077450
+    second: CheckBoard-Dot_124
+  - first:
+      213: -2132928085971640183
+    second: CheckBoard-Dot_125
+  - first:
+      213: 7467051981456617338
+    second: CheckBoard-Dot_126
+  - first:
+      213: -5323444364582199936
+    second: CheckBoard-Dot_127
+  - first:
+      213: -7307888685549418241
+    second: CheckBoard-Dot_128
+  - first:
+      213: 4432419107055684514
+    second: CheckBoard-Dot_129
+  - first:
+      213: 7049591737555902895
+    second: CheckBoard-Dot_130
+  - first:
+      213: -4040661178593460606
+    second: CheckBoard-Dot_131
+  - first:
+      213: 4386790752649624113
+    second: CheckBoard-Dot_132
+  - first:
+      213: -1658595722980375445
+    second: CheckBoard-Dot_133
+  - first:
+      213: 7784658852294157484
+    second: CheckBoard-Dot_134
+  - first:
+      213: 6335764397516080012
+    second: CheckBoard-Dot_135
+  - first:
+      213: 6981830239847131712
+    second: CheckBoard-Dot_136
+  - first:
+      213: 5719089197782929351
+    second: CheckBoard-Dot_137
+  - first:
+      213: 5606069993189640914
+    second: CheckBoard-Dot_138
+  - first:
+      213: 6795859701735832771
+    second: CheckBoard-Dot_139
+  - first:
+      213: 4293077573745470077
+    second: CheckBoard-Dot_140
+  - first:
+      213: 8636513094670775572
+    second: CheckBoard-Dot_141
+  - first:
+      213: -6909041788451745017
+    second: CheckBoard-Dot_142
+  - first:
+      213: 5374606577097139226
+    second: CheckBoard-Dot_143
+  - first:
+      213: -6999043764564930476
+    second: CheckBoard-Dot_144
+  - first:
+      213: -1710033129311504585
+    second: CheckBoard-Dot_145
+  - first:
+      213: -4860935492891881586
+    second: CheckBoard-Dot_146
+  - first:
+      213: 2588560905096862636
+    second: CheckBoard-Dot_147
+  - first:
+      213: -3324935767080981771
+    second: CheckBoard-Dot_148
+  - first:
+      213: -8591920535114499848
+    second: CheckBoard-Dot_149
+  - first:
+      213: -8982014678782976664
+    second: CheckBoard-Dot_150
+  - first:
+      213: 4259792033234180269
+    second: CheckBoard-Dot_151
+  - first:
+      213: -8891140362866216714
+    second: CheckBoard-Dot_152
+  - first:
+      213: 1187089132735637400
+    second: CheckBoard-Dot_153
+  - first:
+      213: -798351645286013792
+    second: CheckBoard-Dot_154
+  - first:
+      213: 6410145676201164888
+    second: CheckBoard-Dot_155
+  - first:
+      213: 7462902412629654631
+    second: CheckBoard-Dot_156
+  - first:
+      213: 7332500003907511657
+    second: CheckBoard-Dot_157
+  - first:
+      213: 4741242675489246086
+    second: CheckBoard-Dot_158
+  - first:
+      213: -8423790002127258314
+    second: CheckBoard-Dot_159
+  - first:
+      213: -5860590450379423266
+    second: CheckBoard-Dot_160
+  - first:
+      213: -4578752889119854719
+    second: CheckBoard-Dot_161
+  - first:
+      213: -8996355290664910079
+    second: CheckBoard-Dot_162
+  - first:
+      213: 7848868277111673573
+    second: CheckBoard-Dot_163
+  - first:
+      213: -8641512551865650631
+    second: CheckBoard-Dot_164
+  - first:
+      213: -602937057571680375
+    second: CheckBoard-Dot_165
+  - first:
+      213: 6282882316666511600
+    second: CheckBoard-Dot_166
+  - first:
+      213: -6901151841278535444
+    second: CheckBoard-Dot_167
+  - first:
+      213: -8894858295669760096
+    second: CheckBoard-Dot_168
+  - first:
+      213: -440225816725840085
+    second: CheckBoard-Dot_169
+  - first:
+      213: 7608107408869395755
+    second: CheckBoard-Dot_170
+  - first:
+      213: -7664229639052429195
+    second: CheckBoard-Dot_171
+  - first:
+      213: -7901047864711404624
+    second: CheckBoard-Dot_172
+  - first:
+      213: -3910848293904868987
+    second: CheckBoard-Dot_173
+  - first:
+      213: -770017841419467452
+    second: CheckBoard-Dot_174
+  - first:
+      213: 1895009847265884270
+    second: CheckBoard-Dot_175
+  - first:
+      213: 9099217891060924902
+    second: CheckBoard-Dot_176
+  - first:
+      213: 6007922706706039915
+    second: CheckBoard-Dot_177
+  - first:
+      213: -763848324517226614
+    second: CheckBoard-Dot_178
+  - first:
+      213: -9107166184668470504
+    second: CheckBoard-Dot_179
+  - first:
+      213: -2518064882317360476
+    second: CheckBoard-Dot_180
+  - first:
+      213: 4757223135437321365
+    second: CheckBoard-Dot_181
+  - first:
+      213: -5498991600952530139
+    second: CheckBoard-Dot_182
+  - first:
+      213: -623645326560415656
+    second: CheckBoard-Dot_183
+  - first:
+      213: -4136654794486683621
+    second: CheckBoard-Dot_184
+  - first:
+      213: -4677220193720778960
+    second: CheckBoard-Dot_185
+  - first:
+      213: -6170005123451466947
+    second: CheckBoard-Dot_186
+  - first:
+      213: -13576250270943185
+    second: CheckBoard-Dot_187
+  - first:
+      213: -3421869766465933810
+    second: CheckBoard-Dot_188
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 1
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CheckBoard-Dot_0
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 786
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6956410a5f7e5d300800000000000000
+      internalID: 276381994291848598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_1
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 786
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28e505055aee11f0800000000000000
+      internalID: -1072162010390206417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_2
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 786
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d57831ea6525de90800000000000000
+      internalID: -7001648904702233132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_3
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 786
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6d10b7232274880800000000000000
+      internalID: -8626888960997468479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_4
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 786
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a59c98c5dc22340800000000000000
+      internalID: 4837654747081693734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_5
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 745
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c946c8000427138f0800000000000000
+      internalID: -562542859231927140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_6
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 745
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159a9e0f517d15ff0800000000000000
+      internalID: -49021631688234671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_7
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 745
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63e3c01a894ffb30800000000000000
+      internalID: 4323255024634553195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_8
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 745
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ba20a4f9ef87380800000000000000
+      internalID: -8973142297440769248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_9
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 745
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddd2f86e2a464480800000000000000
+      internalID: -8915356849143620138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_10
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 704
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987e2550ef222c9a0800000000000000
+      internalID: -6214366061411506295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_11
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 712
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68cf751bd0c05df0800000000000000
+      internalID: -193442736785864593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_12
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 712
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6816551c47ff88e40800000000000000
+      internalID: 5659053808715915654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_13
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 713
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cbe707449b6ebc40800000000000000
+      internalID: 5529975677048581065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_14
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 704
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b8755bc7e26e010800000000000000
+      internalID: 1217711862403533624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_15
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 714
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69573fcf56f60030800000000000000
+      internalID: 3460724255039641966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_16
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 714
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8458ba6a443a0860800000000000000
+      internalID: 7496862023934301326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_17
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 715
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2287b58aba19431c0800000000000000
+      internalID: -4524831559150503902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_18
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 704
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda2ee530fb0bcf40800000000000000
+      internalID: 5749702475593427675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_19
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 716
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b928e09aa91e5c640800000000000000
+      internalID: 5099730207444468379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_20
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 716
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7627a9d6ccc9dd320800000000000000
+      internalID: 2584394163006632551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_21
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 717
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e13a06dfacb6e320800000000000000
+      internalID: 2586962499367219681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_22
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 704
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b75b093b08122040800000000000000
+      internalID: 4621282604116301749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_23
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 717
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d668b3385dd3e250800000000000000
+      internalID: 5972860901717993170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_24
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 718
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f8effd5e44904c0800000000000000
+      internalID: -4320846613389078735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_25
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 718
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bffe37a6b76f67f90800000000000000
+      internalID: -6956101564499759109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_26
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 704
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03bb747f52a98f010800000000000000
+      internalID: 1222896786684230448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_27
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 719
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bbfd4cbc8df337b0800000000000000
+      internalID: -5245570360060019790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_28
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 720
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9193360d8e7e7c70800000000000000
+      internalID: 8970746651928138139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_29
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 710
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50dff33053ebea110800000000000000
+      internalID: 1274164879489498373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_30
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 710
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38a90c82ffc77670800000000000000
+      internalID: 8536520259342542907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_31
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 711
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00392ff855f660d50800000000000000
+      internalID: 6703167508665504512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_32
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 664
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967ad39027fabe130800000000000000
+      internalID: 3597161631701641065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_33
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 664
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbe0c50d4bcbf0c0800000000000000
+      internalID: -4540812267603563576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_34
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 664
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0e3c9e475aaf530800000000000000
+      internalID: 3889603149744562424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_35
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 664
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b7bef34d8c0b0820800000000000000
+      internalID: 2885413787131623352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_36
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 664
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8023f3a93007ad0800000000000000
+      internalID: -2706659415029577558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_37
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 623
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0c980578f5b8850800000000000000
+      internalID: 6380298331876868344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_38
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 623
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940c3602574219190800000000000000
+      internalID: -7957538981113774007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_39
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 623
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de75041adde059370800000000000000
+      internalID: 8328579430947510253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_40
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 623
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d009927e08680eae0800000000000000
+      internalID: -1522068785859031027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_41
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 623
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c6bdcd9e4223bc0800000000000000
+      internalID: -3804938148323300313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_42
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 582
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b8eeb24228dd9a0800000000000000
+      internalID: -6206661619579188330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_43
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 582
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da8d5751c1755180800000000000000
+      internalID: -9127263994588067112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_44
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 582
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954d48a1586955690800000000000000
+      internalID: -7614014096580225959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_45
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 582
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9291bc636519820800000000000000
+      internalID: 2923212426475809245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_46
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 582
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9660c0bff0559f840800000000000000
+      internalID: 5258327567056504425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_47
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 574
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5601ee8b174253d90800000000000000
+      internalID: -7118743565136687003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_48
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 565
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43dbffb7da9e1a5e0800000000000000
+      internalID: -1899980636454666956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_49
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 565
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46d01c754244cef0800000000000000
+      internalID: -88873226438912435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_50
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 566
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce88cf0165700a050800000000000000
+      internalID: 5809651585541507308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_51
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 566
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26616978db251de0800000000000000
+      internalID: -1363135103460350422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_52
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 567
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9add2dc8dfb643ea0800000000000000
+      internalID: -5893967275587609175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_53
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 567
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d20ba88c2a55c810800000000000000
+      internalID: 1784931974640239316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_54
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 568
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4c443fd9e1f3750800000000000000
+      internalID: 6286777268572570791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_55
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 568
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73976d91788adf1f0800000000000000
+      internalID: -1009465443253585609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_56
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 569
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043566aff149332b0800000000000000
+      internalID: -5605974246080228544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_57
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 569
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93973b35d30f18b60800000000000000
+      internalID: 7746736980241905977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_58
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 570
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2c7e725110588e0800000000000000
+      internalID: -1691944894632312149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_59
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 570
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfd0caa292114f40800000000000000
+      internalID: 5710866223621791669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_60
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 571
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710d07c4d54eea870800000000000000
+      internalID: 8696139019864559639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_61
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 571
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aa2b3a8c1fc8c5f0800000000000000
+      internalID: -736110817589908831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_62
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 572
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822fa1966a58ce8a0800000000000000
+      internalID: -6274493231059504600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_63
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 573
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e13abcc3fc02a50800000000000000
+      internalID: 6494418522689707676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_64
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 573
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3341cd616b03df0800000000000000
+      internalID: -202461773933825098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_65
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 564
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb2f4d3817f39da0800000000000000
+      internalID: -5939131800091677733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_66
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 564
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048e22187f94c41d0800000000000000
+      internalID: -3365233494180304832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_67
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 541
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41682c291e1a39450800000000000000
+      internalID: 6094392710964348436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_68
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 541
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6bc4c80c7a02170800000000000000
+      internalID: 8151699770969994987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_69
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 541
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f38b7a0f7e682cb0800000000000000
+      internalID: -4888535903594904592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_70
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 541
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b055a33c549ca300800000000000000
+      internalID: 264749601832390837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_71
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 541
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bc7fcebc30cb7780800000000000000
+      internalID: -8684136089322029902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_72
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 501
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 990597ebe9288dd70800000000000000
+      internalID: 9068141468022558873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_73
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 501
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cebca395ce60a600800000000000000
+      internalID: 477503355366457033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_74
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 501
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b47bb8d9fd0bcd0800000000000000
+      internalID: -2544287921717425381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_75
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 501
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089deeae68a7e3cf0800000000000000
+      internalID: -270644207709922944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_76
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 501
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6941772c721a43430800000000000000
+      internalID: 3761808780899587222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_77
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 460
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db201e2e8f821cb90800000000000000
+      internalID: -7223447277902167363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_78
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 460
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ead289a522b67f0800000000000000
+      internalID: -618362751337779641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_79
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 460
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cba936c8d8893b10800000000000000
+      internalID: 1961749577316543431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_80
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 460
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd14ee3de5223c70800000000000000
+      internalID: 8949257110431210998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_81
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 460
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba85f88d8c5471d40800000000000000
+      internalID: 5554985394313844907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_82
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 419
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f633d1cdaf47033f0800000000000000
+      internalID: -923109302827404433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_83
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 420
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b20f1d040f86230800000000000000
+      internalID: 3632417260665056123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_84
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 420
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6edfe7cc05a95ba40800000000000000
+      internalID: 5383378601410231782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_85
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 421
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263d427018ab512e0800000000000000
+      internalID: -2155611783293512862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_86
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 419
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bd351b795cd57d0800000000000000
+      internalID: -2927966927415157969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_87
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 421
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda5be246b57a4370800000000000000
+      internalID: 8307581888305519324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_88
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 422
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a6d9cb1078f4a30800000000000000
+      internalID: 4201725418889112102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_89
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 422
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac826fcae6336770800000000000000
+      internalID: 8602780095337368746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_90
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 419
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5598855af8cdc2b0800000000000000
+      internalID: -5562568987230300834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_91
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 423
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b62ab03ccf82ceb0800000000000000
+      internalID: -4701036953867770187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_92
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 424
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4176dcdc367f47a20800000000000000
+      internalID: 3059342054918022932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_93
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 424
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27829a08d895deb50800000000000000
+      internalID: 6624049091215698034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_94
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 419
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 812d13f2eede49f70800000000000000
+      internalID: 9193234346619818520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_95
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 425
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7e902ff04c90780800000000000000
+      internalID: -8716220031034595333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_96
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 425
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869b4b11abf48e850800000000000000
+      internalID: 6406458130514098536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_97
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 426
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b3592cba2050e50800000000000000
+      internalID: 6774824151176002366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_98
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 419
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acedcc651df72fdb0800000000000000
+      internalID: -4759601319096033590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_99
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 427
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88905b4e793d3dd40800000000000000
+      internalID: 5608058610336991624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_100
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 428
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5f0da04cf5246e0800000000000000
+      internalID: -1854814800923527745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_101
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 418
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b8ca66227cf99d0800000000000000
+      internalID: -2765272695616795813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_102
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 418
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af8882cb2a1c3f4d0800000000000000
+      internalID: -3101922813642503942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_103
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 419
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd3f570b7133e000800000000000000
+      internalID: 63949224187739596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_104
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 378
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e89e6c2ede01a10800000000000000
+      internalID: 1878262602869083671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_105
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 378
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59357978992b94400800000000000000
+      internalID: 308974421926171541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_106
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 378
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d8731722bad1bc0800000000000000
+      internalID: -3810701545268867770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_107
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 378
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59bb2d58feacaae0800000000000000
+      internalID: -1536660991101912741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_108
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 378
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986fc1a1f2a2f3980800000000000000
+      internalID: -8557074385190717815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_109
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 338
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3557276473bce0b20800000000000000
+      internalID: 3102640631570396499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_110
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 338
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcfba8901e81e7390800000000000000
+      internalID: -7818784548261806133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_111
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 338
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5948f33b31e1bc30800000000000000
+      internalID: 4373524357544692060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_112
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 338
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ddef78e4bc0968c0800000000000000
+      internalID: -4005656422435000879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_113
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 338
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9ca24bf3aeacba0800000000000000
+      internalID: -6067779988601779793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_114
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 297
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ab9b9dc03e954c0800000000000000
+      internalID: -4298154725016487288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_115
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 297
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08dcdcf594c6e5e20800000000000000
+      internalID: 3341227035951222144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_116
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 297
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26b0982f6d3d64d0800000000000000
+      internalID: -3139785817576131030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_117
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 297
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf748549928cf2270800000000000000
+      internalID: 8228015125137213436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_118
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 297
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3892bcdcbce1162c0800000000000000
+      internalID: -4440233896930760317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_119
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 273
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce4bbbe8fdb7985d0800000000000000
+      internalID: -3059778271718951700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_120
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 273
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c691a150350636850800000000000000
+      internalID: 6369040207716161900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_121
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 274
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb46af56373149e30800000000000000
+      internalID: 4509250513257784507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_122
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 274
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546f3dcb8df5f6500800000000000000
+      internalID: 391637077090104901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_123
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 275
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388b9cf60ddf043f0800000000000000
+      internalID: -918455252313065341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_124
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 275
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5ef8ec9e6c83ea0800000000000000
+      internalID: -5892741404919077450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_125
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 256
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980e430e4315662e0800000000000000
+      internalID: -2132928085971640183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_126
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 276
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f291a073c40a760800000000000000
+      internalID: 7467051981456617338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_127
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 277
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08dd5832e835f16b0800000000000000
+      internalID: -5323444364582199936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_128
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 277
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff80bb795f9259a90800000000000000
+      internalID: -7307888685549418241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_129
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 278
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab45b3a1bd138d30800000000000000
+      internalID: 4432419107055684514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_130
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 278
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa16c80c55e25d160800000000000000
+      internalID: 7049591737555902895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_131
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 279
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28eb9300110bce7c0800000000000000
+      internalID: -4040661178593460606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_132
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 280
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a36a382f201ec30800000000000000
+      internalID: 4386790752649624113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_133
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 280
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64c5c14afb7bf8e0800000000000000
+      internalID: -1658595722980375445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_134
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 281
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4e7943bf9a80c60800000000000000
+      internalID: 7784658852294157484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_135
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 271
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c834386b6282de750800000000000000
+      internalID: 6335764397516080012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_136
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 271
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a2b20ac9174e060800000000000000
+      internalID: 6981830239847131712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_137
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 272
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf00a803594e5f40800000000000000
+      internalID: 5719089197782929351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_138
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 256
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da8b02e4f2cccd40800000000000000
+      internalID: 5606069993189640914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_139
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 256
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc3b59846ebf4e50800000000000000
+      internalID: 6795859701735832771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_140
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 256
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a6b40ce43149b30800000000000000
+      internalID: 4293077573745470077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_141
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 256
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4157cd1c6ee0bd770800000000000000
+      internalID: 8636513094670775572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_142
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 215
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703110d59172e10a0800000000000000
+      internalID: -6909041788451745017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_143
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 215
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a146a5bb430769a40800000000000000
+      internalID: 5374606577097139226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_144
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 215
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450d1b557c66ede90800000000000000
+      internalID: -6999043764564930476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_145
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 215
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737fc35ddedb448e0800000000000000
+      internalID: -1710033129311504585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_146
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 215
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f471e6cec7a8cb0800000000000000
+      internalID: -4860935492891881586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_147
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 174
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab13cbad6a6ce320800000000000000
+      internalID: 2588560905096862636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_148
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 174
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5faa52e39847bd1d0800000000000000
+      internalID: -3324935767080981771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_149
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 174
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8bd169bcd53c880800000000000000
+      internalID: -8591920535114499848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_150
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 174
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ddbc70d39795380800000000000000
+      internalID: -8982014678782976664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_151
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 174
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da856fde842dd1b30800000000000000
+      internalID: 4259792033234180269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_152
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 132
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f0b83f72f25c9480800000000000000
+      internalID: -8891140362866216714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_153
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 133
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8972f69d643697010800000000000000
+      internalID: 1187089132735637400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_154
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 133
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a4e0e0986fabe4f0800000000000000
+      internalID: -798351645286013792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_155
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 134
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8500a74b78965f850800000000000000
+      internalID: 6410145676201164888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_156
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 134
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c3232443e819760800000000000000
+      internalID: 7462902412629654631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_157
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 134
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 965257087e542c560800000000000000
+      internalID: 7332500003907511657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_158
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 135
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b857ad7174cc140800000000000000
+      internalID: 4741242675489246086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_159
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 135
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63db7bccf9fa81b80800000000000000
+      internalID: -8423790002127258314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_160
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 134
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1861f39000baea0800000000000000
+      internalID: -5860590450379423266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_161
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 136
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18fa7b1b1800570c0800000000000000
+      internalID: -4578752889119854719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_162
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 137
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10346b22786862380800000000000000
+      internalID: -8996355290664910079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_163
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 137
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2d21aec18ccec60800000000000000
+      internalID: 7848868277111673573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_164
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 134
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932f7f76e1e231880800000000000000
+      internalID: -8641512551865650631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_165
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 138
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f458dc0ffe1a7f0800000000000000
+      internalID: -602937057571680375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_166
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 138
+        width: 23
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0ad7acd28413750800000000000000
+      internalID: 6282882316666511600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_167
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 139
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce85f87d6fe2a30a0800000000000000
+      internalID: -6901151841278535444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_168
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 134
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0afda2fc18d1f8480800000000000000
+      internalID: -8894858295669760096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_169
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 140
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2f991db3f004e9f0800000000000000
+      internalID: -440225816725840085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_170
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 141
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d8daef06d659960800000000000000
+      internalID: 7608107408869395755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_171
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 131
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578724700cf23a590800000000000000
+      internalID: -7664229639052429195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_172
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 131
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3a48e14d6d95290800000000000000
+      internalID: -7901047864711404624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_173
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 132
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5899b5f7230e9b9c0800000000000000
+      internalID: -3910848293904868987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_174
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 93
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445ca7b5ad85055f0800000000000000
+      internalID: -770017841419467452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_175
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 93
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6876287a6d6c4a10800000000000000
+      internalID: 1895009847265884270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_176
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 93
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1c092567ae64e70800000000000000
+      internalID: 9099217891060924902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_177
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 93
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b648733dedd606350800000000000000
+      internalID: 6007922706706039915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_178
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 93
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a879fd2fef34665f0800000000000000
+      internalID: -763848324517226614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_179
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 52
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 813e26c5b98dc9180800000000000000
+      internalID: -9107166184668470504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_180
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 52
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a28610b4590e0dd0800000000000000
+      internalID: -2518064882317360476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_181
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 52
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 594f201ac3d050240800000000000000
+      internalID: 4757223135437321365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_182
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 52
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52b2e5a1648afa3b0800000000000000
+      internalID: -5498991600952530139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_183
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 52
+        width: 9
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850b88431ed5857f0800000000000000
+      internalID: -623645326560415656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_184
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 22
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b186430a166a796c0800000000000000
+      internalID: -4136654794486683621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_185
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 22
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03f3df8c30d271fb0800000000000000
+      internalID: -4677220193720778960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_186
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 22
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3bc552c70dbf5aa0800000000000000
+      internalID: -6170005123451466947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_187
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 22
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28f739e874cfcff0800000000000000
+      internalID: -13576250270943185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CheckBoard-Dot_188
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 22
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e2626c3931380d0800000000000000
+      internalID: -3421869766465933810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CheckBoard-Dot_0: 276381994291848598
+      CheckBoard-Dot_1: -1072162010390206417
+      CheckBoard-Dot_10: -6214366061411506295
+      CheckBoard-Dot_100: -1854814800923527745
+      CheckBoard-Dot_101: -2765272695616795813
+      CheckBoard-Dot_102: -3101922813642503942
+      CheckBoard-Dot_103: 63949224187739596
+      CheckBoard-Dot_104: 1878262602869083671
+      CheckBoard-Dot_105: 308974421926171541
+      CheckBoard-Dot_106: -3810701545268867770
+      CheckBoard-Dot_107: -1536660991101912741
+      CheckBoard-Dot_108: -8557074385190717815
+      CheckBoard-Dot_109: 3102640631570396499
+      CheckBoard-Dot_11: -193442736785864593
+      CheckBoard-Dot_110: -7818784548261806133
+      CheckBoard-Dot_111: 4373524357544692060
+      CheckBoard-Dot_112: -4005656422435000879
+      CheckBoard-Dot_113: -6067779988601779793
+      CheckBoard-Dot_114: -4298154725016487288
+      CheckBoard-Dot_115: 3341227035951222144
+      CheckBoard-Dot_116: -3139785817576131030
+      CheckBoard-Dot_117: 8228015125137213436
+      CheckBoard-Dot_118: -4440233896930760317
+      CheckBoard-Dot_119: -3059778271718951700
+      CheckBoard-Dot_12: 5659053808715915654
+      CheckBoard-Dot_120: 6369040207716161900
+      CheckBoard-Dot_121: 4509250513257784507
+      CheckBoard-Dot_122: 391637077090104901
+      CheckBoard-Dot_123: -918455252313065341
+      CheckBoard-Dot_124: -5892741404919077450
+      CheckBoard-Dot_125: -2132928085971640183
+      CheckBoard-Dot_126: 7467051981456617338
+      CheckBoard-Dot_127: -5323444364582199936
+      CheckBoard-Dot_128: -7307888685549418241
+      CheckBoard-Dot_129: 4432419107055684514
+      CheckBoard-Dot_13: 5529975677048581065
+      CheckBoard-Dot_130: 7049591737555902895
+      CheckBoard-Dot_131: -4040661178593460606
+      CheckBoard-Dot_132: 4386790752649624113
+      CheckBoard-Dot_133: -1658595722980375445
+      CheckBoard-Dot_134: 7784658852294157484
+      CheckBoard-Dot_135: 6335764397516080012
+      CheckBoard-Dot_136: 6981830239847131712
+      CheckBoard-Dot_137: 5719089197782929351
+      CheckBoard-Dot_138: 5606069993189640914
+      CheckBoard-Dot_139: 6795859701735832771
+      CheckBoard-Dot_14: 1217711862403533624
+      CheckBoard-Dot_140: 4293077573745470077
+      CheckBoard-Dot_141: 8636513094670775572
+      CheckBoard-Dot_142: -6909041788451745017
+      CheckBoard-Dot_143: 5374606577097139226
+      CheckBoard-Dot_144: -6999043764564930476
+      CheckBoard-Dot_145: -1710033129311504585
+      CheckBoard-Dot_146: -4860935492891881586
+      CheckBoard-Dot_147: 2588560905096862636
+      CheckBoard-Dot_148: -3324935767080981771
+      CheckBoard-Dot_149: -8591920535114499848
+      CheckBoard-Dot_15: 3460724255039641966
+      CheckBoard-Dot_150: -8982014678782976664
+      CheckBoard-Dot_151: 4259792033234180269
+      CheckBoard-Dot_152: -8891140362866216714
+      CheckBoard-Dot_153: 1187089132735637400
+      CheckBoard-Dot_154: -798351645286013792
+      CheckBoard-Dot_155: 6410145676201164888
+      CheckBoard-Dot_156: 7462902412629654631
+      CheckBoard-Dot_157: 7332500003907511657
+      CheckBoard-Dot_158: 4741242675489246086
+      CheckBoard-Dot_159: -8423790002127258314
+      CheckBoard-Dot_16: 7496862023934301326
+      CheckBoard-Dot_160: -5860590450379423266
+      CheckBoard-Dot_161: -4578752889119854719
+      CheckBoard-Dot_162: -8996355290664910079
+      CheckBoard-Dot_163: 7848868277111673573
+      CheckBoard-Dot_164: -8641512551865650631
+      CheckBoard-Dot_165: -602937057571680375
+      CheckBoard-Dot_166: 6282882316666511600
+      CheckBoard-Dot_167: -6901151841278535444
+      CheckBoard-Dot_168: -8894858295669760096
+      CheckBoard-Dot_169: -440225816725840085
+      CheckBoard-Dot_17: -4524831559150503902
+      CheckBoard-Dot_170: 7608107408869395755
+      CheckBoard-Dot_171: -7664229639052429195
+      CheckBoard-Dot_172: -7901047864711404624
+      CheckBoard-Dot_173: -3910848293904868987
+      CheckBoard-Dot_174: -770017841419467452
+      CheckBoard-Dot_175: 1895009847265884270
+      CheckBoard-Dot_176: 9099217891060924902
+      CheckBoard-Dot_177: 6007922706706039915
+      CheckBoard-Dot_178: -763848324517226614
+      CheckBoard-Dot_179: -9107166184668470504
+      CheckBoard-Dot_18: 5749702475593427675
+      CheckBoard-Dot_180: -2518064882317360476
+      CheckBoard-Dot_181: 4757223135437321365
+      CheckBoard-Dot_182: -5498991600952530139
+      CheckBoard-Dot_183: -623645326560415656
+      CheckBoard-Dot_184: -4136654794486683621
+      CheckBoard-Dot_185: -4677220193720778960
+      CheckBoard-Dot_186: -6170005123451466947
+      CheckBoard-Dot_187: -13576250270943185
+      CheckBoard-Dot_188: -3421869766465933810
+      CheckBoard-Dot_19: 5099730207444468379
+      CheckBoard-Dot_2: -7001648904702233132
+      CheckBoard-Dot_20: 2584394163006632551
+      CheckBoard-Dot_21: 2586962499367219681
+      CheckBoard-Dot_22: 4621282604116301749
+      CheckBoard-Dot_23: 5972860901717993170
+      CheckBoard-Dot_24: -4320846613389078735
+      CheckBoard-Dot_25: -6956101564499759109
+      CheckBoard-Dot_26: 1222896786684230448
+      CheckBoard-Dot_27: -5245570360060019790
+      CheckBoard-Dot_28: 8970746651928138139
+      CheckBoard-Dot_29: 1274164879489498373
+      CheckBoard-Dot_3: -8626888960997468479
+      CheckBoard-Dot_30: 8536520259342542907
+      CheckBoard-Dot_31: 6703167508665504512
+      CheckBoard-Dot_32: 3597161631701641065
+      CheckBoard-Dot_33: -4540812267603563576
+      CheckBoard-Dot_34: 3889603149744562424
+      CheckBoard-Dot_35: 2885413787131623352
+      CheckBoard-Dot_36: -2706659415029577558
+      CheckBoard-Dot_37: 6380298331876868344
+      CheckBoard-Dot_38: -7957538981113774007
+      CheckBoard-Dot_39: 8328579430947510253
+      CheckBoard-Dot_4: 4837654747081693734
+      CheckBoard-Dot_40: -1522068785859031027
+      CheckBoard-Dot_41: -3804938148323300313
+      CheckBoard-Dot_42: -6206661619579188330
+      CheckBoard-Dot_43: -9127263994588067112
+      CheckBoard-Dot_44: -7614014096580225959
+      CheckBoard-Dot_45: 2923212426475809245
+      CheckBoard-Dot_46: 5258327567056504425
+      CheckBoard-Dot_47: -7118743565136687003
+      CheckBoard-Dot_48: -1899980636454666956
+      CheckBoard-Dot_49: -88873226438912435
+      CheckBoard-Dot_5: -562542859231927140
+      CheckBoard-Dot_50: 5809651585541507308
+      CheckBoard-Dot_51: -1363135103460350422
+      CheckBoard-Dot_52: -5893967275587609175
+      CheckBoard-Dot_53: 1784931974640239316
+      CheckBoard-Dot_54: 6286777268572570791
+      CheckBoard-Dot_55: -1009465443253585609
+      CheckBoard-Dot_56: -5605974246080228544
+      CheckBoard-Dot_57: 7746736980241905977
+      CheckBoard-Dot_58: -1691944894632312149
+      CheckBoard-Dot_59: 5710866223621791669
+      CheckBoard-Dot_6: -49021631688234671
+      CheckBoard-Dot_60: 8696139019864559639
+      CheckBoard-Dot_61: -736110817589908831
+      CheckBoard-Dot_62: -6274493231059504600
+      CheckBoard-Dot_63: 6494418522689707676
+      CheckBoard-Dot_64: -202461773933825098
+      CheckBoard-Dot_65: -5939131800091677733
+      CheckBoard-Dot_66: -3365233494180304832
+      CheckBoard-Dot_67: 6094392710964348436
+      CheckBoard-Dot_68: 8151699770969994987
+      CheckBoard-Dot_69: -4888535903594904592
+      CheckBoard-Dot_7: 4323255024634553195
+      CheckBoard-Dot_70: 264749601832390837
+      CheckBoard-Dot_71: -8684136089322029902
+      CheckBoard-Dot_72: 9068141468022558873
+      CheckBoard-Dot_73: 477503355366457033
+      CheckBoard-Dot_74: -2544287921717425381
+      CheckBoard-Dot_75: -270644207709922944
+      CheckBoard-Dot_76: 3761808780899587222
+      CheckBoard-Dot_77: -7223447277902167363
+      CheckBoard-Dot_78: -618362751337779641
+      CheckBoard-Dot_79: 1961749577316543431
+      CheckBoard-Dot_8: -8973142297440769248
+      CheckBoard-Dot_80: 8949257110431210998
+      CheckBoard-Dot_81: 5554985394313844907
+      CheckBoard-Dot_82: -923109302827404433
+      CheckBoard-Dot_83: 3632417260665056123
+      CheckBoard-Dot_84: 5383378601410231782
+      CheckBoard-Dot_85: -2155611783293512862
+      CheckBoard-Dot_86: -2927966927415157969
+      CheckBoard-Dot_87: 8307581888305519324
+      CheckBoard-Dot_88: 4201725418889112102
+      CheckBoard-Dot_89: 8602780095337368746
+      CheckBoard-Dot_9: -8915356849143620138
+      CheckBoard-Dot_90: -5562568987230300834
+      CheckBoard-Dot_91: -4701036953867770187
+      CheckBoard-Dot_92: 3059342054918022932
+      CheckBoard-Dot_93: 6624049091215698034
+      CheckBoard-Dot_94: 9193234346619818520
+      CheckBoard-Dot_95: -8716220031034595333
+      CheckBoard-Dot_96: 6406458130514098536
+      CheckBoard-Dot_97: 6774824151176002366
+      CheckBoard-Dot_98: -4759601319096033590
+      CheckBoard-Dot_99: 5608058610336991624
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

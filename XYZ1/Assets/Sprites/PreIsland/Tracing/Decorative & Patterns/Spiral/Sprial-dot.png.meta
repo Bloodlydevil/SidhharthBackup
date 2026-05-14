@@ -1,0 +1,3419 @@
+fileFormatVersion: 2
+guid: 4a43935423045ec4796afe592f4929af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1490884086855849502
+    second: Sprial-dot_0
+  - first:
+      213: 6492443535768918164
+    second: Sprial-dot_1
+  - first:
+      213: 1639210287440874103
+    second: Sprial-dot_2
+  - first:
+      213: -5971613533437432273
+    second: Sprial-dot_3
+  - first:
+      213: 2982960060604360341
+    second: Sprial-dot_4
+  - first:
+      213: 474617203155206100
+    second: Sprial-dot_5
+  - first:
+      213: -5328851893238501775
+    second: Sprial-dot_6
+  - first:
+      213: 6231732644422174338
+    second: Sprial-dot_7
+  - first:
+      213: -5307995634476540104
+    second: Sprial-dot_8
+  - first:
+      213: 576618790549384203
+    second: Sprial-dot_9
+  - first:
+      213: -2488557766470872567
+    second: Sprial-dot_10
+  - first:
+      213: -8178124634568816346
+    second: Sprial-dot_11
+  - first:
+      213: 8080851443597497008
+    second: Sprial-dot_12
+  - first:
+      213: 975869692812505383
+    second: Sprial-dot_13
+  - first:
+      213: 8921186459075754757
+    second: Sprial-dot_14
+  - first:
+      213: -3650593311354660002
+    second: Sprial-dot_15
+  - first:
+      213: 177012057347599038
+    second: Sprial-dot_16
+  - first:
+      213: -671436788752146257
+    second: Sprial-dot_17
+  - first:
+      213: -5670917615028773780
+    second: Sprial-dot_18
+  - first:
+      213: 115996230441375961
+    second: Sprial-dot_19
+  - first:
+      213: 2036023243762206976
+    second: Sprial-dot_20
+  - first:
+      213: 3594144546301575121
+    second: Sprial-dot_21
+  - first:
+      213: -7390118349249851640
+    second: Sprial-dot_22
+  - first:
+      213: -1484097069025079477
+    second: Sprial-dot_23
+  - first:
+      213: 2259300655009605824
+    second: Sprial-dot_24
+  - first:
+      213: 3033858526548994611
+    second: Sprial-dot_25
+  - first:
+      213: 1270263420525960083
+    second: Sprial-dot_26
+  - first:
+      213: -8171767517270162318
+    second: Sprial-dot_27
+  - first:
+      213: -1032284330401897508
+    second: Sprial-dot_28
+  - first:
+      213: 4664791102485687072
+    second: Sprial-dot_29
+  - first:
+      213: -435989569353054252
+    second: Sprial-dot_30
+  - first:
+      213: -3126168125851768635
+    second: Sprial-dot_31
+  - first:
+      213: 2731080536275961178
+    second: Sprial-dot_32
+  - first:
+      213: -8497242051957151142
+    second: Sprial-dot_33
+  - first:
+      213: 7957221726275855086
+    second: Sprial-dot_34
+  - first:
+      213: -3582082550544631112
+    second: Sprial-dot_35
+  - first:
+      213: 2349933479197730293
+    second: Sprial-dot_36
+  - first:
+      213: -4861085348629769679
+    second: Sprial-dot_37
+  - first:
+      213: -6534977856801712791
+    second: Sprial-dot_38
+  - first:
+      213: 4328225991389775717
+    second: Sprial-dot_39
+  - first:
+      213: -2765440262993059714
+    second: Sprial-dot_40
+  - first:
+      213: -4212800469469398433
+    second: Sprial-dot_41
+  - first:
+      213: 1699451927992671774
+    second: Sprial-dot_42
+  - first:
+      213: 6180828440615674222
+    second: Sprial-dot_43
+  - first:
+      213: 3333563606524249732
+    second: Sprial-dot_44
+  - first:
+      213: 8768745801551023547
+    second: Sprial-dot_45
+  - first:
+      213: -2899073408725795790
+    second: Sprial-dot_46
+  - first:
+      213: 712302914274904144
+    second: Sprial-dot_47
+  - first:
+      213: 5273561740924612765
+    second: Sprial-dot_48
+  - first:
+      213: 5925854626958885176
+    second: Sprial-dot_49
+  - first:
+      213: 7581093177649790519
+    second: Sprial-dot_50
+  - first:
+      213: 6985349421109373179
+    second: Sprial-dot_51
+  - first:
+      213: -8453366198073661057
+    second: Sprial-dot_52
+  - first:
+      213: -6972467178572642192
+    second: Sprial-dot_53
+  - first:
+      213: 7284785883901816342
+    second: Sprial-dot_54
+  - first:
+      213: -8323720370395524527
+    second: Sprial-dot_55
+  - first:
+      213: 9085672646413952484
+    second: Sprial-dot_56
+  - first:
+      213: 9177930790326884251
+    second: Sprial-dot_57
+  - first:
+      213: 4494371704730953872
+    second: Sprial-dot_58
+  - first:
+      213: -8230342773764476555
+    second: Sprial-dot_59
+  - first:
+      213: -1840486258074204432
+    second: Sprial-dot_60
+  - first:
+      213: -732555065239857571
+    second: Sprial-dot_61
+  - first:
+      213: 5066014866264602562
+    second: Sprial-dot_62
+  - first:
+      213: 5589205517591922203
+    second: Sprial-dot_63
+  - first:
+      213: -1173025039767472628
+    second: Sprial-dot_64
+  - first:
+      213: 3246947810214429995
+    second: Sprial-dot_65
+  - first:
+      213: -7759204819590959894
+    second: Sprial-dot_66
+  - first:
+      213: -1076726249265856749
+    second: Sprial-dot_67
+  - first:
+      213: -7652653826261367966
+    second: Sprial-dot_68
+  - first:
+      213: 1633429348693349602
+    second: Sprial-dot_69
+  - first:
+      213: 4735209354048577496
+    second: Sprial-dot_70
+  - first:
+      213: -4968997814991786814
+    second: Sprial-dot_71
+  - first:
+      213: 1241632113348628745
+    second: Sprial-dot_72
+  - first:
+      213: 6408538940823494039
+    second: Sprial-dot_73
+  - first:
+      213: 9050215899690097010
+    second: Sprial-dot_74
+  - first:
+      213: 7452092777545236019
+    second: Sprial-dot_75
+  - first:
+      213: -904913459404147782
+    second: Sprial-dot_76
+  - first:
+      213: -8043486880348670225
+    second: Sprial-dot_77
+  - first:
+      213: 6386703221858251578
+    second: Sprial-dot_78
+  - first:
+      213: -7287779886561900452
+    second: Sprial-dot_79
+  - first:
+      213: -1361071329942359416
+    second: Sprial-dot_80
+  - first:
+      213: -5291085645219222257
+    second: Sprial-dot_81
+  - first:
+      213: -1739351748968163755
+    second: Sprial-dot_82
+  - first:
+      213: -4395226972265372612
+    second: Sprial-dot_83
+  - first:
+      213: -2105071017139406976
+    second: Sprial-dot_84
+  - first:
+      213: 8743193518719547355
+    second: Sprial-dot_85
+  - first:
+      213: -5589690969944115158
+    second: Sprial-dot_86
+  - first:
+      213: -5693805613334068492
+    second: Sprial-dot_87
+  - first:
+      213: -6023167877058983106
+    second: Sprial-dot_88
+  - first:
+      213: 8411901912323989594
+    second: Sprial-dot_89
+  - first:
+      213: 6147988795278564295
+    second: Sprial-dot_90
+  - first:
+      213: -3166331484187117238
+    second: Sprial-dot_91
+  - first:
+      213: -4036952736940425744
+    second: Sprial-dot_92
+  - first:
+      213: 8430423589671395737
+    second: Sprial-dot_93
+  - first:
+      213: 5074103317759879095
+    second: Sprial-dot_94
+  - first:
+      213: 294169313199453751
+    second: Sprial-dot_95
+  - first:
+      213: 2246324359885105141
+    second: Sprial-dot_96
+  - first:
+      213: -7684742424827941199
+    second: Sprial-dot_97
+  - first:
+      213: -3000651586443125472
+    second: Sprial-dot_98
+  - first:
+      213: -7906650794729926947
+    second: Sprial-dot_99
+  - first:
+      213: -644271979060523848
+    second: Sprial-dot_100
+  - first:
+      213: 3980428903462380425
+    second: Sprial-dot_101
+  - first:
+      213: -8950526815313291450
+    second: Sprial-dot_102
+  - first:
+      213: -182776670482432601
+    second: Sprial-dot_103
+  - first:
+      213: -937602420929240947
+    second: Sprial-dot_104
+  - first:
+      213: -4172814027247065262
+    second: Sprial-dot_105
+  - first:
+      213: -4679912299156502455
+    second: Sprial-dot_106
+  - first:
+      213: 6302816406167487856
+    second: Sprial-dot_107
+  - first:
+      213: 8650360361159018228
+    second: Sprial-dot_108
+  - first:
+      213: -479269961944069716
+    second: Sprial-dot_109
+  - first:
+      213: 7618356817189484282
+    second: Sprial-dot_110
+  - first:
+      213: -7034262801369250394
+    second: Sprial-dot_111
+  - first:
+      213: 2903499451754705628
+    second: Sprial-dot_112
+  - first:
+      213: 8582647785896577278
+    second: Sprial-dot_113
+  - first:
+      213: -5422921502051200728
+    second: Sprial-dot_114
+  - first:
+      213: 3425050274351287385
+    second: Sprial-dot_115
+  - first:
+      213: -4521576740565808868
+    second: Sprial-dot_116
+  - first:
+      213: 8572831226388757083
+    second: Sprial-dot_117
+  - first:
+      213: -1050921774858160498
+    second: Sprial-dot_118
+  - first:
+      213: 8078818139275379586
+    second: Sprial-dot_119
+  - first:
+      213: -2968152343859702041
+    second: Sprial-dot_120
+  - first:
+      213: 6456985661417640097
+    second: Sprial-dot_121
+  - first:
+      213: -1510692733294535625
+    second: Sprial-dot_122
+  - first:
+      213: -4101802118021830929
+    second: Sprial-dot_123
+  - first:
+      213: 1241671272523224916
+    second: Sprial-dot_124
+  - first:
+      213: 1076847617162684725
+    second: Sprial-dot_125
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 1
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sprial-dot_0
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 643
+        width: 37
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16535e8d2fa0b410800000000000000
+      internalID: 1490884086855849502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_1
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 659
+        width: 37
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49899c15ffac91a50800000000000000
+      internalID: 6492443535768918164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_2
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 664
+        width: 38
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a441f4215afb610800000000000000
+      internalID: 1639210287440874103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_3
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 661
+        width: 38
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2eeb8b5121902da0800000000000000
+      internalID: -5971613533437432273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_4
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 646
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5962087ee5a956920800000000000000
+      internalID: 2982960060604360341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_5
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 605
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dffa56e4dd269600800000000000000
+      internalID: 474617203155206100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_6
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 624
+        width: 34
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ee9d2cf6d1c06b0800000000000000
+      internalID: -5328851893238501775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_7
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 627
+        width: 36
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2864dfda2df8b7650800000000000000
+      internalID: 6231732644422174338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_8
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 594
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f93b9e7163656b0800000000000000
+      internalID: -5307995634476540104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_9
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 595
+        width: 51
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ce2852cbf800800800000000000000
+      internalID: 576618790549384203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_10
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 597
+        width: 53
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902d67675edd67dd0800000000000000
+      internalID: -2488557766470872567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_11
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 568
+        width: 50
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62987a379f6718e80800000000000000
+      internalID: -8178124634568816346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_12
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 598
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2d452e293f42070800000000000000
+      internalID: 8080851443597497008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_13
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 557
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 721b823b05cfa8d00800000000000000
+      internalID: 975869692812505383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_14
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 562
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b3c3c61db6ecb70800000000000000
+      internalID: 8921186459075754757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_15
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 563
+        width: 46
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bd94999bc765dc0800000000000000
+      internalID: -3650593311354660002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_16
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 566
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba2a2f378fd47200800000000000000
+      internalID: 177012057347599038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_17
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 508
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0ac4d4cc39ea6f0800000000000000
+      internalID: -671436788752146257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_18
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 522
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c54b5997adc41b0800000000000000
+      internalID: -5670917615028773780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_19
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 511
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d81ebef4f91c9100800000000000000
+      internalID: 115996230441375961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_20
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 510
+        width: 38
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00982e65a58614c10800000000000000
+      internalID: 2036023243762206976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_21
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 534
+        width: 42
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1df76b91c67f0e130800000000000000
+      internalID: 3594144546301575121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_22
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 537
+        width: 43
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fcdd01486017990800000000000000
+      internalID: -7390118349249851640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_23
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 515
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fcf8c249d676be0800000000000000
+      internalID: -1484097069025079477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_24
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 516
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c8a7a6b9f5aa5f10800000000000000
+      internalID: 2259300655009605824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_25
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 524
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a2ebd714e6a1a20800000000000000
+      internalID: 3033858526548994611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_26
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 453
+        width: 20
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b5f9fc9d1e0a110800000000000000
+      internalID: 1270263420525960083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_27
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 481
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274490a2dbc089e80800000000000000
+      internalID: -8171767517270162318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_28
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 445
+        width: 28
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3613beed69ca1f0800000000000000
+      internalID: -1032284330401897508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_29
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 470
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02bef07eacaacb040800000000000000
+      internalID: 4664791102485687072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_30
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 474
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d78fe0fbcd03f9f0800000000000000
+      internalID: -435989569353054252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_31
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 477
+        width: 34
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8e47617ae9d94d0800000000000000
+      internalID: -3126168125851768635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_32
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 463
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5546b1274fb6e520800000000000000
+      internalID: 2731080536275961178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_33
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 476
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5a2592cf5bb31a80800000000000000
+      internalID: -8497242051957151142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_34
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 446
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee261b9300bbd6e60800000000000000
+      internalID: 7957221726275855086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_35
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 481
+        width: 26
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba79a226e2e94ec0800000000000000
+      internalID: -3582082550544631112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_36
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 435
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5e0618c04ac9020800000000000000
+      internalID: 2349933479197730293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_37
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 420
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132111c61a4f98cb0800000000000000
+      internalID: -4861085348629769679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_38
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 429
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9655a4653481f45a0800000000000000
+      internalID: -6534977856801712791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_39
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 456
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56786647b92f01c30800000000000000
+      internalID: 4328225991389775717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_40
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 437
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e706cb49bbe2f99d0800000000000000
+      internalID: -2765440262993059714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_41
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 423
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a7dab1b402985c0800000000000000
+      internalID: -4212800469469398433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_42
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 431
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e1bd0468aa59710800000000000000
+      internalID: 1699451927992671774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_43
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 397
+        width: 16
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61678428b6b6c550800000000000000
+      internalID: 6180828440615674222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_44
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 388
+        width: 16
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4864c0b2072334e20800000000000000
+      internalID: 3333563606524249732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_45
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 370
+        width: 18
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd852309d7d0b970800000000000000
+      internalID: 8768745801551023547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_46
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 395
+        width: 20
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c3e1f381c64c7d0800000000000000
+      internalID: -2899073408725795790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_47
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 392
+        width: 73
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058c4d10abb92e900800000000000000
+      internalID: 712302914274904144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_48
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 411
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90f6ec76747f2940800000000000000
+      internalID: 5273561740924612765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_49
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 397
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8314d7ef26ddc3250800000000000000
+      internalID: 5925854626958885176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_50
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 400
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73ef3f62414753960800000000000000
+      internalID: 7581093177649790519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_51
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 364
+        width: 22
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8643dd942f0f060800000000000000
+      internalID: 6985349421109373179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_52
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 381
+        width: 18
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79668f0b3c9faa80800000000000000
+      internalID: -8453366198073661057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_53
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 339
+        width: 14
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0788b15fa02dc3f90800000000000000
+      internalID: -6972467178572642192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_54
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 341
+        width: 14
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e6fba3a22c81560800000000000000
+      internalID: 7284785883901816342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_55
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 365
+        width: 16
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15254e09c643c7c80800000000000000
+      internalID: -8323720370395524527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_56
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 359
+        width: 15
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e5acfa422bc61e70800000000000000
+      internalID: 9085672646413952484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_57
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 377
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97dd825d6f8e5f70800000000000000
+      internalID: 9177930790326884251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_58
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 353
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0982e05d0473f5e30800000000000000
+      internalID: 4494371704730953872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_59
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 356
+        width: 18
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571b01e7ad2f7cd80800000000000000
+      internalID: -8230342773764476555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_60
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 360
+        width: 20
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6cf75ef774576e0800000000000000
+      internalID: -1840486258074204432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_61
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 294
+        width: 18
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5617f5ac0175d5f0800000000000000
+      internalID: -732555065239857571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_62
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 296
+        width: 21
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c7bc821ea91e4640800000000000000
+      internalID: 5066014866264602562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_63
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 309
+        width: 19
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1648bc2ec8d09d40800000000000000
+      internalID: 5589205517591922203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_64
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 323
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c067508f0f398bfe0800000000000000
+      internalID: -1173025039767472628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_65
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 325
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b25401094d97f0d20800000000000000
+      internalID: 3246947810214429995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_66
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 310
+        width: 16
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec28cc9354c15490800000000000000
+      internalID: -7759204819590959894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_67
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 295
+        width: 17
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f7b285e23be01f0800000000000000
+      internalID: -1076726249265856749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_68
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 279
+        width: 19
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26348a8f3ef4cc590800000000000000
+      internalID: -7652653826261367966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_69
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 329
+        width: 14
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4909e965b1ba610800000000000000
+      internalID: 1633429348693349602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_70
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 282
+        width: 19
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df1c2db1d7d6b140800000000000000
+      internalID: 4735209354048577496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_71
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 291
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cce8bb60d29a0bb0800000000000000
+      internalID: -4968997814991786814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_72
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 275
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901dcd124d92b3110800000000000000
+      internalID: 1241632113348628745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_73
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 299
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79dda097634bfe850800000000000000
+      internalID: 6408538940823494039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_74
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 265
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279de912963d89d70800000000000000
+      internalID: 9050215899690097010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_75
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 276
+        width: 16
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e76d6f5e62b6760800000000000000
+      internalID: 7452092777545236019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_76
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 228
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3febbc00a1173f0800000000000000
+      internalID: -904913459404147782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_77
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 249
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe67d4d6c4bcf5090800000000000000
+      internalID: -8043486880348670225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_78
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 228
+        width: 31
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3334b8fdb022a850800000000000000
+      internalID: 6386703221858251578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_79
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 260
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58cd343eca9cda90800000000000000
+      internalID: -7287779886561900452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_80
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 267
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88231d036d08c1de0800000000000000
+      internalID: -1361071329942359416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_81
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 252
+        width: 29
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d2a8893a94296b0800000000000000
+      internalID: -5291085645219222257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_82
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 257
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5565c4fbcc49cd7e0800000000000000
+      internalID: -1739351748968163755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_83
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 232
+        width: 26
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3428ea0b540103c0800000000000000
+      internalID: -4395226972265372612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_84
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 220
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0877f64201949c2e0800000000000000
+      internalID: -2105071017139406976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_85
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 246
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7b6cd8e20165970800000000000000
+      internalID: 8743193518719547355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_86
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 248
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28b544adad6d62b0800000000000000
+      internalID: -5589690969944115158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_87
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 227
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f2091536f98bf0b0800000000000000
+      internalID: -5693805613334068492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_88
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 199
+        width: 30
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b0b595ab8696ca0800000000000000
+      internalID: -6023167877058983106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_89
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 226
+        width: 20
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50208998341db470800000000000000
+      internalID: 8411901912323989594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_90
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 177
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb19a16c3b025550800000000000000
+      internalID: 6147988795278564295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_91
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 206
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4934e38a4eee04d0800000000000000
+      internalID: -3166331484187117238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_92
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 174
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fdff9bdfdcd9f7c0800000000000000
+      internalID: -4036952736940425744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_93
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 195
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 991ef68a691eef470800000000000000
+      internalID: 8430423589671395737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_94
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 200
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b765b07516da6640800000000000000
+      internalID: 5074103317759879095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_95
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 180
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736f2198e69151400800000000000000
+      internalID: 294169313199453751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_96
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 177
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f722419a1c8c2f10800000000000000
+      internalID: 2246324359885105141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_97
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 169
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bea1c9ea7f4a5590800000000000000
+      internalID: -7684742424827941199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_98
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 184
+        width: 39
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d585fb74b8b56d0800000000000000
+      internalID: -3000651586443125472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_99
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 186
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dde00115efee54290800000000000000
+      internalID: -7906650794729926947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_100
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 131
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc0c5d6c061f07f0800000000000000
+      internalID: -644271979060523848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_101
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 134
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983a29c9ff25d3730800000000000000
+      internalID: 3980428903462380425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_102
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 138
+        width: 46
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64794ac884759c380800000000000000
+      internalID: -8950526815313291450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_103
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 124
+        width: 46
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad7aaa2695a67df0800000000000000
+      internalID: -182776670482432601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_104
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 142
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8067f7d097fcf2f0800000000000000
+      internalID: -937602420929240947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_105
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 132
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257eb2030cf2716c0800000000000000
+      internalID: -4172814027247065262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_106
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 133
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9488bc42f8c9d0fb0800000000000000
+      internalID: -4679912299156502455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_107
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 108
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0750e1ea02a187750800000000000000
+      internalID: 6302816406167487856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_108
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 122
+        width: 48
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6c00abae04c0870800000000000000
+      internalID: 8650360361159018228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_109
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 92
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca90fc6428a4959f0800000000000000
+      internalID: -479269961944069716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_110
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 89
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af631c45927d9b960800000000000000
+      internalID: 7618356817189484282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_111
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 84
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a544a35047416e90800000000000000
+      internalID: -7034262801369250394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_112
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 71
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd271633e5d4b4820800000000000000
+      internalID: 2903499451754705628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_113
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 84
+        width: 51
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef888ae30b0bb1770800000000000000
+      internalID: 8582647785896577278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_114
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 60
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821196130a9edb4b0800000000000000
+      internalID: -5422921502051200728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_115
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 57
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c009ce319388f20800000000000000
+      internalID: 3425050274351287385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_116
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 61
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1908e929e12041c0800000000000000
+      internalID: -4521576740565808868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_117
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 61
+        width: 35
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5a37406490d8f670800000000000000
+      internalID: 8572831226388757083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_118
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 62
+        width: 45
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e863bdab6306a61f0800000000000000
+      internalID: -1050921774858160498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_119
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 28
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283cd745b4abd1070800000000000000
+      internalID: 8078818139275379586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_120
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 12
+        width: 40
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6dff05b210fc6d0800000000000000
+      internalID: -2968152343859702041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_121
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 14
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0d69c9f32db9950800000000000000
+      internalID: 6456985661417640097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_122
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 31
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c173b86f0f80be0800000000000000
+      internalID: -1510692733294535625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_123
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 0
+        width: 40
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe62d58b4b87317c0800000000000000
+      internalID: -4101802118021830929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_124
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 0
+        width: 40
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457dd86917d4b3110800000000000000
+      internalID: 1241671272523224916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprial-dot_125
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 0
+        width: 40
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5392532d33bb1fe00800000000000000
+      internalID: 1076847617162684725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sprial-dot_0: 1490884086855849502
+      Sprial-dot_1: 6492443535768918164
+      Sprial-dot_10: -2488557766470872567
+      Sprial-dot_100: -644271979060523848
+      Sprial-dot_101: 3980428903462380425
+      Sprial-dot_102: -8950526815313291450
+      Sprial-dot_103: -182776670482432601
+      Sprial-dot_104: -937602420929240947
+      Sprial-dot_105: -4172814027247065262
+      Sprial-dot_106: -4679912299156502455
+      Sprial-dot_107: 6302816406167487856
+      Sprial-dot_108: 8650360361159018228
+      Sprial-dot_109: -479269961944069716
+      Sprial-dot_11: -8178124634568816346
+      Sprial-dot_110: 7618356817189484282
+      Sprial-dot_111: -7034262801369250394
+      Sprial-dot_112: 2903499451754705628
+      Sprial-dot_113: 8582647785896577278
+      Sprial-dot_114: -5422921502051200728
+      Sprial-dot_115: 3425050274351287385
+      Sprial-dot_116: -4521576740565808868
+      Sprial-dot_117: 8572831226388757083
+      Sprial-dot_118: -1050921774858160498
+      Sprial-dot_119: 8078818139275379586
+      Sprial-dot_12: 8080851443597497008
+      Sprial-dot_120: -2968152343859702041
+      Sprial-dot_121: 6456985661417640097
+      Sprial-dot_122: -1510692733294535625
+      Sprial-dot_123: -4101802118021830929
+      Sprial-dot_124: 1241671272523224916
+      Sprial-dot_125: 1076847617162684725
+      Sprial-dot_13: 975869692812505383
+      Sprial-dot_14: 8921186459075754757
+      Sprial-dot_15: -3650593311354660002
+      Sprial-dot_16: 177012057347599038
+      Sprial-dot_17: -671436788752146257
+      Sprial-dot_18: -5670917615028773780
+      Sprial-dot_19: 115996230441375961
+      Sprial-dot_2: 1639210287440874103
+      Sprial-dot_20: 2036023243762206976
+      Sprial-dot_21: 3594144546301575121
+      Sprial-dot_22: -7390118349249851640
+      Sprial-dot_23: -1484097069025079477
+      Sprial-dot_24: 2259300655009605824
+      Sprial-dot_25: 3033858526548994611
+      Sprial-dot_26: 1270263420525960083
+      Sprial-dot_27: -8171767517270162318
+      Sprial-dot_28: -1032284330401897508
+      Sprial-dot_29: 4664791102485687072
+      Sprial-dot_3: -5971613533437432273
+      Sprial-dot_30: -435989569353054252
+      Sprial-dot_31: -3126168125851768635
+      Sprial-dot_32: 2731080536275961178
+      Sprial-dot_33: -8497242051957151142
+      Sprial-dot_34: 7957221726275855086
+      Sprial-dot_35: -3582082550544631112
+      Sprial-dot_36: 2349933479197730293
+      Sprial-dot_37: -4861085348629769679
+      Sprial-dot_38: -6534977856801712791
+      Sprial-dot_39: 4328225991389775717
+      Sprial-dot_4: 2982960060604360341
+      Sprial-dot_40: -2765440262993059714
+      Sprial-dot_41: -4212800469469398433
+      Sprial-dot_42: 1699451927992671774
+      Sprial-dot_43: 6180828440615674222
+      Sprial-dot_44: 3333563606524249732
+      Sprial-dot_45: 8768745801551023547
+      Sprial-dot_46: -2899073408725795790
+      Sprial-dot_47: 712302914274904144
+      Sprial-dot_48: 5273561740924612765
+      Sprial-dot_49: 5925854626958885176
+      Sprial-dot_5: 474617203155206100
+      Sprial-dot_50: 7581093177649790519
+      Sprial-dot_51: 6985349421109373179
+      Sprial-dot_52: -8453366198073661057
+      Sprial-dot_53: -6972467178572642192
+      Sprial-dot_54: 7284785883901816342
+      Sprial-dot_55: -8323720370395524527
+      Sprial-dot_56: 9085672646413952484
+      Sprial-dot_57: 9177930790326884251
+      Sprial-dot_58: 4494371704730953872
+      Sprial-dot_59: -8230342773764476555
+      Sprial-dot_6: -5328851893238501775
+      Sprial-dot_60: -1840486258074204432
+      Sprial-dot_61: -732555065239857571
+      Sprial-dot_62: 5066014866264602562
+      Sprial-dot_63: 5589205517591922203
+      Sprial-dot_64: -1173025039767472628
+      Sprial-dot_65: 3246947810214429995
+      Sprial-dot_66: -7759204819590959894
+      Sprial-dot_67: -1076726249265856749
+      Sprial-dot_68: -7652653826261367966
+      Sprial-dot_69: 1633429348693349602
+      Sprial-dot_7: 6231732644422174338
+      Sprial-dot_70: 4735209354048577496
+      Sprial-dot_71: -4968997814991786814
+      Sprial-dot_72: 1241632113348628745
+      Sprial-dot_73: 6408538940823494039
+      Sprial-dot_74: 9050215899690097010
+      Sprial-dot_75: 7452092777545236019
+      Sprial-dot_76: -904913459404147782
+      Sprial-dot_77: -8043486880348670225
+      Sprial-dot_78: 6386703221858251578
+      Sprial-dot_79: -7287779886561900452
+      Sprial-dot_8: -5307995634476540104
+      Sprial-dot_80: -1361071329942359416
+      Sprial-dot_81: -5291085645219222257
+      Sprial-dot_82: -1739351748968163755
+      Sprial-dot_83: -4395226972265372612
+      Sprial-dot_84: -2105071017139406976
+      Sprial-dot_85: 8743193518719547355
+      Sprial-dot_86: -5589690969944115158
+      Sprial-dot_87: -5693805613334068492
+      Sprial-dot_88: -6023167877058983106
+      Sprial-dot_89: 8411901912323989594
+      Sprial-dot_9: 576618790549384203
+      Sprial-dot_90: 6147988795278564295
+      Sprial-dot_91: -3166331484187117238
+      Sprial-dot_92: -4036952736940425744
+      Sprial-dot_93: 8430423589671395737
+      Sprial-dot_94: 5074103317759879095
+      Sprial-dot_95: 294169313199453751
+      Sprial-dot_96: 2246324359885105141
+      Sprial-dot_97: -7684742424827941199
+      Sprial-dot_98: -3000651586443125472
+      Sprial-dot_99: -7906650794729926947
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

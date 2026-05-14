@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e2fa5ea125657c4fbc61c1843d50c14, type: 3}
+  m_Name: R
+  m_EditorClassIdentifier: 
+  TracingData:
+    letter: 0
+    attempts: 0
+    guided_time_sec: 0
+    unguided_time_sec: 0
+    events: []
+  NameID: R
+  Question:
+  - Text: R is for ?
+    Audio: {fileID: 8300000, guid: 1c50781cb5c348a44aa6c00f4407f1f3, type: 3}
+  - Text: Can you find the word that starts with R ?
+    Audio: {fileID: 8300000, guid: 2ae8ff58ae03185449dc61d70a236273, type: 3}
+  - Text: Tap the one that starts with letter R .
+    Audio: {fileID: 8300000, guid: 4615f85a27a60d74d8943daf4f8f88a3, type: 3}
+  Answer: Rangoli
+  Description: Rangoli is a colourful art made on the floor to welcome guests.
+  PronounceSentence: R for Rangoli
+  showContents: 1
+  prefab: {fileID: 1786108664693468, guid: 1d5cea2df4750c842ab6ce046a669814, type: 3}
+  picture: {fileID: 21300000, guid: 5d822c6ee49b9f34ba482bcb74adc3ca, type: 3}
+  clip: {fileID: 8300000, guid: b9391d0af2f71f946b664d6b3226fb9c, type: 3}
+  starsTimePeriod: 15
+  starsNumber: 0
+  ID: -1
+  isLocked: 1
+  sound: {fileID: 11400000, guid: f42c741d0ecd11843b2bdd1a8a003c97, type: 2}

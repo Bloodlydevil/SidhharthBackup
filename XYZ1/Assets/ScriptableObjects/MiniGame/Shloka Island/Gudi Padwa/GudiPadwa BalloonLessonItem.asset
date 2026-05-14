@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ad2eae4728cb164b899299a696c3e39, type: 3}
+  m_Name: GudiPadwa BalloonLessonItem
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaIslandBalloonLessonItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  balloons:
+  - balloonSprite: {fileID: 21300000, guid: ce3a883450fadf840848aa0a21eb1063, type: 3}
+    isCorrect: 0
+    feedbackDialogue: No Not Quite!
+    feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 2e2a2c32f65e9b44d9706ab7620dc3cc, type: 3}
+    isCorrect: 0
+    feedbackDialogue: No Not Quite!
+    feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: beae9b42b20f0d84887bde7216256ff7, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! That is a Gudi
+    feedbackAudio: {fileID: 8300000, guid: 1e8c0bf74acb4824193f9bb7f9d73120, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 6de6ce400418a4b498dbec6fde0784d0, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! That is jagary and neem leves
+    feedbackAudio: {fileID: 8300000, guid: 194308441bb1f62489a1d586a0e7720d, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 439ee10428673e24388cf52a3929f0fc, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! That is a Welcome Garland
+    feedbackAudio: {fileID: 8300000, guid: e1fc1507c5c63d848941d73ab921d76f, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: fade0b9a40319f641be8c54ebfb5bf26, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great!That is wheat harvest
+    feedbackAudio: {fileID: 8300000, guid: bb96e8e9361e63949b4f0456e930c430, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  background: {fileID: 21300000, guid: 2a379349d3db6384b8db12fef586dea1, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotNormal: {fileID: 21300000, guid: f476a39030148384696a1b59fcd47ecf, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 07eca12e994c9ce4fb7646b1460e65d3, type: 3}
+  headingText: Pop the balloons that are matching with Gudi Padwa
+  dialogueText: Pop the correct Ballons.
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  QuestionAudio: {fileID: 8300000, guid: 479f34cc6ece0694da18ca89fd6068ca, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 0
+  isPlatformer: 1
+  sceneToLoad: 0

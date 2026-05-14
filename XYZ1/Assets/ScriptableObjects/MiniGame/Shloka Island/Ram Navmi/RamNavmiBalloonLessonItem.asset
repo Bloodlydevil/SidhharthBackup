@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ad2eae4728cb164b899299a696c3e39, type: 3}
+  m_Name: RamNavmiBalloonLessonItem
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaIslandBalloonLessonItemSO
+  transiton: 1
+  NextLessonOffset: 1
+  balloons:
+  - balloonSprite: {fileID: 21300000, guid: 167b80fa94cb01a4b830e441b3804eca, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! that is a book having Ram on it.
+    feedbackAudio: {fileID: 8300000, guid: 6ddba6cdb93fb1a489952447e6535bc3, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 67af58bd138fd0649a22b1048aceedf8, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! that is a Temple bell
+    feedbackAudio: {fileID: 8300000, guid: 0a1d60994179dff4d900255acf735e35, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 2f3de5f946ae3a7468fee252e3f300af, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! that is Ram's bow.
+    feedbackAudio: {fileID: 8300000, guid: a4c40f553c0263545a9decb9a60a6a51, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 7fecaf9e84417fb4c96499a185ddc38a, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! that is a Swing.
+    feedbackAudio: {fileID: 8300000, guid: 523170f2ab7286e4fa57008cbae2a2fe, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 32e0084af4197ca4e95250122013e5e0, type: 3}
+    isCorrect: 0
+    feedbackDialogue: Not Quite!
+    feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 4ef950dbcf330544bb0e70b92e310e25, type: 3}
+    isCorrect: 0
+    feedbackDialogue: Great! That is a Fort.
+    feedbackAudio: {fileID: 8300000, guid: c47f77ed153ad184698a150b4497baaa, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  background: {fileID: 21300000, guid: 53fe99010580ad446ae9f73ade82143c, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotNormal: {fileID: 21300000, guid: 253c309b7a1ab594281b56f20e9190bc, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: dbfba04cc2c36fd4fa7bfe16040ad5d7, type: 3}
+  headingText: Pop the balloons that are matching with Ram Navami
+  dialogueText: Pop the correct Ballons.
+  headingFont: {fileID: 11400000, guid: 361f3c47092107343b6f8fd644387dba, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 888b25f3fef373b4a90eb2695f88bbdf, type: 2}
+  QuestionAudio: {fileID: 8300000, guid: 2058847be1d81004284d7fa0cca18f27, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 0
+  isPlatformer: 1
+  sceneToLoad: 0

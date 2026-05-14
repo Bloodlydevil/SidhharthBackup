@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 838987bbb7848cf4eb54366174dbe40d, type: 3}
+  m_Name: WomansDayFestivalMatchLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::FestivalMatchLessonItemSO
+  transiton: 1
+  NextLessonOffset: 1
+  cards:
+  - cardSprite: {fileID: 21300000, guid: 7bf166bf70526fb4092702564bc7b666, type: 3}
+    isCorrect: 0
+  - cardSprite: {fileID: 21300000, guid: 0d340635b1e06b94ab531fab8478b494, type: 3}
+    isCorrect: 0
+  - cardSprite: {fileID: 21300000, guid: 34a1ea3bcb2f55f44ba9080f98539307, type: 3}
+    isCorrect: 0
+  - cardSprite: {fileID: 21300000, guid: 249586878d05bf64f87a40ff9ad58bf0, type: 3}
+    isCorrect: 0
+  - cardSprite: {fileID: 21300000, guid: 7c256b4e723b2fd43aeb30c8895ac154, type: 3}
+    isCorrect: 1
+  - cardSprite: {fileID: 21300000, guid: 2ea1ecb67dbdcc74b909b66628fe2cfd, type: 3}
+    isCorrect: 1
+  - cardSprite: {fileID: 21300000, guid: 4d5418d750783cd448af7b98f3028300, type: 3}
+    isCorrect: 1
+  - cardSprite: {fileID: 21300000, guid: 933ccfaeb19bc6440a89e477d3287235, type: 3}
+    isCorrect: 1
+  background: {fileID: 21300000, guid: a226290d507c76242bd8aa3817b918c7, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotIdle: {fileID: 21300000, guid: f844a861e33fca546a22c3a07f2e3faa, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 1551a64184353714d91407850bf8278d, type: 3}
+  headingText: Drag the correct cards!
+  questionDialogueText: Match the cards that are Woman's Dayrelated!
+  correctDialogue: Keep going!
+  wrongDialogue: Try again!
+  headingFont: {fileID: 11400000, guid: 7065cf98243ba874ea185173cb670b8b, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 84974d8fdebf3bc4f9a343b0ee578334, type: 2}
+  questionDialogueAudio: {fileID: 8300000, guid: 0ef7861edce5ad448ae56a8d54a1a363, type: 3}
+  correctDialogueAudio: {fileID: 8300000, guid: a62ca4dbc41792441bab9bd442a15ce9, type: 3}
+  wrongDialogueAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 0
+  isPlatformer: 1
+  sceneToLoad: 0

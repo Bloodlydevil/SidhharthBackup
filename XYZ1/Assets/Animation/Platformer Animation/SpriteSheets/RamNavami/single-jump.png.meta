@@ -1,0 +1,795 @@
+fileFormatVersion: 2
+guid: 919a24dc577a6414cb9293d0f710c344
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2455656839022594589
+    second: single-jump_0
+  - first:
+      213: 5579452301186200142
+    second: single-jump_1
+  - first:
+      213: 7751699953157681287
+    second: single-jump_2
+  - first:
+      213: 7320223021225753307
+    second: single-jump_3
+  - first:
+      213: 2110632327802824726
+    second: single-jump_4
+  - first:
+      213: -3330917526141620668
+    second: single-jump_5
+  - first:
+      213: 8500647578906752139
+    second: single-jump_6
+  - first:
+      213: -6753522971890908277
+    second: single-jump_7
+  - first:
+      213: 2298635761510901164
+    second: single-jump_8
+  - first:
+      213: -8985129389219086314
+    second: single-jump_9
+  - first:
+      213: -1783807046063810478
+    second: single-jump_10
+  - first:
+      213: 2168796988140157476
+    second: single-jump_11
+  - first:
+      213: -4424066222413255244
+    second: single-jump_12
+  - first:
+      213: 6976696529842958326
+    second: single-jump_13
+  - first:
+      213: -7544553117153128070
+    second: single-jump_14
+  - first:
+      213: -1072842654313166129
+    second: single-jump_15
+  - first:
+      213: 4153534890262079851
+    second: single-jump_16
+  - first:
+      213: 7145981457538938271
+    second: single-jump_17
+  - first:
+      213: -4804442743476842544
+    second: single-jump_18
+  - first:
+      213: 4713018940559212706
+    second: single-jump_19
+  - first:
+      213: -2437214724659119628
+    second: single-jump_20
+  - first:
+      213: 3137588925730213226
+    second: single-jump_21
+  - first:
+      213: -7578766842001941506
+    second: single-jump_22
+  - first:
+      213: -5144587830002065126
+    second: single-jump_23
+  - first:
+      213: 3388531354134192952
+    second: single-jump_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 300
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 1
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: single-jump_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3856
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e5bcc39d11cbedd0800000000000000
+      internalID: -2455656839022594589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_1
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 3856
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4270758e423e6d40800000000000000
+      internalID: 5579452301186200142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_2
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 3856
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78030618902939b60800000000000000
+      internalID: 7751699953157681287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_3
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 3856
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda3cc8bd08a69560800000000000000
+      internalID: 7320223021225753307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_4
+      rect:
+        serializedVersion: 2
+        x: 2776
+        y: 3856
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 618a4266be87a4d10800000000000000
+      internalID: 2110632327802824726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2892
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ea43e682436c1d0800000000000000
+      internalID: -3330917526141620668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_6
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 2892
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8475854fed58f570800000000000000
+      internalID: 8500647578906752139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_7
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 2892
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83800683aaa642a0800000000000000
+      internalID: -6753522971890908277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_8
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 2892
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5edd0eb0566ef10800000000000000
+      internalID: 2298635761510901164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_9
+      rect:
+        serializedVersion: 2
+        x: 2776
+        y: 2892
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6108caefc686e4380800000000000000
+      internalID: -8985129389219086314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1928
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258178f41f4ae37e0800000000000000
+      internalID: -1783807046063810478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_11
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 1928
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42af704be5d191e10800000000000000
+      internalID: 2168796988140157476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_12
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 1928
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bde04ed53f8a92c0800000000000000
+      internalID: -4424066222413255244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_13
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 1928
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff6dfe978432d060800000000000000
+      internalID: 6976696529842958326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_14
+      rect:
+        serializedVersion: 2
+        x: 2776
+        y: 1928
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a719507a9ec5c4790800000000000000
+      internalID: -7544553117153128070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 964
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcac6c14a4f7c11f0800000000000000
+      internalID: -1072842654313166129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_16
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 964
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b692340f9f154a930800000000000000
+      internalID: 4153534890262079851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_17
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 964
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f95f22c4640ab2360800000000000000
+      internalID: 7145981457538938271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_18
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 964
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df0c53a7c0335db0800000000000000
+      internalID: -4804442743476842544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_19
+      rect:
+        serializedVersion: 2
+        x: 2776
+        y: 964
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a048bb71c1086140800000000000000
+      internalID: 4713018940559212706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9775fee164d2ed0800000000000000
+      internalID: -2437214724659119628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_21
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 0
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d49591184fa8b20800000000000000
+      internalID: 3137588925730213226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_22
+      rect:
+        serializedVersion: 2
+        x: 1388
+        y: 0
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb17f216bfc2d690800000000000000
+      internalID: -7578766842001941506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_23
+      rect:
+        serializedVersion: 2
+        x: 2082
+        y: 0
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11ede430a0ca98b0800000000000000
+      internalID: -5144587830002065126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: single-jump_24
+      rect:
+        serializedVersion: 2
+        x: 2776
+        y: 0
+        width: 694
+        height: 964
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8332179305b760f20800000000000000
+      internalID: 3388531354134192952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ffe9d7c6c96eea549ba703fd3061d3f3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":5.0},"gridSpriteSize":{"x":694.0,"y":964.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      single-jump_0: -2455656839022594589
+      single-jump_1: 5579452301186200142
+      single-jump_10: -1783807046063810478
+      single-jump_11: 2168796988140157476
+      single-jump_12: -4424066222413255244
+      single-jump_13: 6976696529842958326
+      single-jump_14: -7544553117153128070
+      single-jump_15: -1072842654313166129
+      single-jump_16: 4153534890262079851
+      single-jump_17: 7145981457538938271
+      single-jump_18: -4804442743476842544
+      single-jump_19: 4713018940559212706
+      single-jump_2: 7751699953157681287
+      single-jump_20: -2437214724659119628
+      single-jump_21: 3137588925730213226
+      single-jump_22: -7578766842001941506
+      single-jump_23: -5144587830002065126
+      single-jump_24: 3388531354134192952
+      single-jump_3: 7320223021225753307
+      single-jump_4: 2110632327802824726
+      single-jump_5: -3330917526141620668
+      single-jump_6: 8500647578906752139
+      single-jump_7: -6753522971890908277
+      single-jump_8: 2298635761510901164
+      single-jump_9: -8985129389219086314
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

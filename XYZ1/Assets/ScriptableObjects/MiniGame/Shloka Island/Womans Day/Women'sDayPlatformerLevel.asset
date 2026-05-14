@@ -1,0 +1,257 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ac0fc5480d45b64da7274ed73874aa4, type: 3}
+  m_Name: Women'sDayPlatformerLevel
+  m_EditorClassIdentifier: Assembly-CSharp::PlatformerLevelItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  playerSprite: {fileID: 8793639957104055765, guid: a5eb431ae5d7eae4faacf4f02552872a, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: a4161f627dcc10c4d892d7bde373df2f, type: 3}
+  backgroundMusic: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  idle: {fileID: 7400000, guid: 53c91804b93436949950c3335635c1bb, type: 2}
+  walk: {fileID: 7400000, guid: c09a250320b9ccb46a4e2ce0015f94f4, type: 2}
+  jump:
+  - {fileID: 7400000, guid: 17351424b3f112c4194257b300417a19, type: 2}
+  - {fileID: 7400000, guid: b1b7e0d953b5afb439f63a88ad9eed3a, type: 2}
+  - {fileID: 7400000, guid: 34111b1cbef119047b046d6161c0472a, type: 2}
+  - {fileID: 7400000, guid: f3269748c2cc1c04183eada8d9293b40, type: 2}
+  - {fileID: 7400000, guid: 3cb60b29ea53c564092758278ef28ab9, type: 2}
+  popUpMascot: {fileID: 21300000, guid: f844a861e33fca546a22c3a07f2e3faa, type: 3}
+  isFemale: 1
+  segments:
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: aa88a31d5821dfa46a5b7e2b722b14e2, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 0
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: aa88a31d5821dfa46a5b7e2b722b14e2, type: 3}
+    dialogueSequence:
+    - text: "Namaste! I\u2019m Octo\u2019s sister. Today is Women\u2019s Day, a special
+        day to celebrate strength, courage, and kindness. "
+      audio: {fileID: 8300000, guid: c343cc4131ddd224d8f6650cf826b4ef, type: 3}
+    - text: "It\u2019s time to honor the women who inspire us with their love and
+        determination.Look around, the world shines because of them."
+      audio: {fileID: 8300000, guid: 50572d3ca247e9c43adfa5793cc317de, type: 3}
+    - text: "Let\u2019s respect their dreams, support their voices, and spread equality
+        and love everywhere. Come, let\u2019s celebrate Women\u2019s Day together."
+      audio: {fileID: 8300000, guid: cb624f8bede7c854982f04484a4c33f6, type: 3}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: aa88a31d5821dfa46a5b7e2b722b14e2, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 67abe62b59e81a442bd837a7c32148f0, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: aa88a31d5821dfa46a5b7e2b722b14e2, type: 3}
+    dialogueSequence:
+    - text: "Children, today I will tell you about International Women\u2019s Day,
+        celebrated on March 8."
+      audio: {fileID: 8300000, guid: 3c002813a1f364e4a8ff2a6e2930ba55, type: 3}
+    - text: Long ago, many women worked very hard but were not paid fairly, were
+        not allowed to vote, and were often not given the chance to study.
+      audio: {fileID: 8300000, guid: 3081e9289c49f9c4d828804c2dd1f516, type: 3}
+    - text: In the early 1900s, brave women stood together and asked for equal rights,
+        fair wages, and respect.
+      audio: {fileID: 8300000, guid: 18fe0b4cc8465e743a13037ba38bd2ea, type: 3}
+    - text: "International Women\u2019s Day honors their courage and reminds us how
+        change began."
+      audio: {fileID: 8300000, guid: 5ce6d413461a5a84e8e9686104700fb7, type: 3}
+    - text: Today, women shine in every field, proving that talent and dreams do
+        not depend on gender.
+      audio: {fileID: 8300000, guid: 833bc6dec5e15204fa6ae50739d65eaa, type: 3}
+    - text: This day teaches us that true equality means giving everyone the same
+        respect and opportunity to grow.
+      audio: {fileID: 8300000, guid: 36d29670f42d71f45b35c07e7a1664c4, type: 3}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: aa88a31d5821dfa46a5b7e2b722b14e2, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: f5ced358c97fee142a76825535949ee3, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: aa88a31d5821dfa46a5b7e2b722b14e2, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: dbbaef5aeae7d7c4bbf206857b9bfe64, type: 3}
+    dialogueSequence:
+    - text: Children, now I will tell you about women who showed courage in different
+        ways.
+      audio: {fileID: 8300000, guid: 6fd79de6ccf94e44d9f5ddb81ae281cf, type: 3}
+    - text: First, Rani Lakshmibai. As a young girl, she learned horse riding and
+        sword fighting.
+      audio: {fileID: 8300000, guid: 289819fe9731cff4bba4378870f4167e, type: 3}
+    - text: When her kingdom was threatened, she bravely fought to protect it. Her
+        story teaches us that true bravery comes from the heart.
+      audio: {fileID: 8300000, guid: 17a7714760e07e444816ef22cfd6f1fe, type: 3}
+    - text: Her story teaches us that true bravery comes from the heart.
+      audio: {fileID: 8300000, guid: 851bb9b61fe07254cadf8d1d391f2bed, type: 3}
+    - text: 'Next, Kalpana Chawla. She dreamed of flying as a child, studied hard,
+        and traveled into space. '
+      audio: {fileID: 8300000, guid: c8fcce72e39d5694ba7815089bd50dfa, type: 3}
+    - text: 'Her journey shows us that dreams can take us beyond the sky. '
+      audio: {fileID: 8300000, guid: 3de2a3ea00d9df4408535263362706a3, type: 3}
+    - text: Then, Savitribai Phule. When girls were not allowed to study, she opened
+        a school for them and continued teaching despite difficulties. That is real
+        courage.
+      audio: {fileID: 8300000, guid: 89914b909e2c92646a64762a8bd5cd14, type: 3}
+    - text: And Mother Teresa, who cared for the sick and helpless with kindness
+        and compassion.
+      audio: {fileID: 8300000, guid: e045f928547618e43a1606a60d935175, type: 3}
+    - text: Children, courage can mean fighting for justice, following your dreams,
+        teaching others, or helping those in need.
+      audio: {fileID: 8300000, guid: ff472892ac295694e935313fb5fadb93, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: ea049b020de368541adc361ce26005fb, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: aa88a31d5821dfa46a5b7e2b722b14e2, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: ec064d551468f244eba4e6a23fd58886, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: aa88a31d5821dfa46a5b7e2b722b14e2, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: e1143f8d0bc29ab44a9194a42a78f274, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 03e4247ac24e5a441ae7b2a99b41d7cc, type: 3}
+    dialogueSequence:
+    - text: Children, let me share one last story.
+      audio: {fileID: 8300000, guid: 21998a1b558af9b41abad203e380bc48, type: 3}
+    - text: ' There was a girl named Anaya who loved science, but some people told
+        her it was only for boys.'
+      audio: {fileID: 8300000, guid: 05028fb0aa3243e45a47fb6ab1deb315, type: 3}
+    - text: She felt sad, yet her mother reminded her that dreams belong to the brave.
+        Anaya kept learning, kept asking questions, and one day she became an engineer.
+      audio: {fileID: 8300000, guid: 8896d6cd6f3044b4ab36250518fbd470, type: 3}
+    - text: This story teaches us an important lesson. If anyone says you cannot
+        do something because you are a girl, remember the courage of Rani Lakshmibai.
+      audio: {fileID: 8300000, guid: e43d6597e5134e44c9dabb72db8403a7, type: 3}
+    - text: ' If someone says your dreams are too big, remember Kalpana Chawla. '
+      audio: {fileID: 8300000, guid: e833de83ad07cf74c88ab97b77d9657e, type: 3}
+    - text: If education seems difficult, think of Savitribai Phule. And if kindness
+        feels small, remember Mother Teresa.
+      audio: {fileID: 8300000, guid: 6a8680a65fe0a0a419eff049df6338a3, type: 3}
+    - text: "International Women\u2019s Day is not only about girls. It reminds boys
+        and girls to respect, support, and stand beside one another. "
+      audio: {fileID: 8300000, guid: 9356a80b4f2713c4a9ed03291ed5cde2, type: 3}
+    - text: Equality means cooperation, where every dream is valued and every voice
+        matters.
+      audio: {fileID: 8300000, guid: 548f28a8646587046b5f26a26b12adfa, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: 54990e29708d6894fb4c819b3318d301, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: aa88a31d5821dfa46a5b7e2b722b14e2, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: a0a7d06d6c579a64c966d9fc7007ceb3, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: aa88a31d5821dfa46a5b7e2b722b14e2, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 6822cbbf1c5b0654fb449928ca645356, type: 2}
+  - type: 2
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: aa88a31d5821dfa46a5b7e2b722b14e2, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 6822cbbf1c5b0654fb449928ca645356, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: aa88a31d5821dfa46a5b7e2b722b14e2, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}

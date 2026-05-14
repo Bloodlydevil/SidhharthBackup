@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 95defa59d8b69644b9258d8a506ab584, type: 3}
+  m_Name: BasantGuessTheActionSO
+  m_EditorClassIdentifier: Assembly-CSharp::GuessTheActionSO
+  transiton: 0
+  questions:
+  - actionSprite: {fileID: 21300000, guid: f9b54993a69a25a428517ee5564edb2f, type: 3}
+    options:
+    - optionSprite: {fileID: 21300000, guid: 2ff26b451c172d84ca4e31b163463e18, type: 3}
+      optionText: Reading
+      isCorrect: 1
+      feedbackDialogue: Good Job!
+      feedbackAudio: {fileID: 8300000, guid: 80a7319473369c94ba9f32da37fcfbd0, type: 3}
+    - optionSprite: {fileID: 21300000, guid: f2788b29e66d3224f9da95ec45d0bde8, type: 3}
+      optionText: Helping
+      isCorrect: 0
+      feedbackDialogue: Not Quite! Try again!
+      feedbackAudio: {fileID: 0}
+    - optionSprite: {fileID: 21300000, guid: 316a588dfa54ff34a82476e0e546f3a5, type: 3}
+      optionText: Shouting
+      isCorrect: 0
+      feedbackDialogue: Not Quite! Try again!
+      feedbackAudio: {fileID: 0}
+    - optionSprite: {fileID: 21300000, guid: d2cb4a9ee783ad648acca3fce90655c2, type: 3}
+      optionText: Listening
+      isCorrect: 0
+      feedbackDialogue: Not Quite! Try again!
+      feedbackAudio: {fileID: 0}
+  - actionSprite: {fileID: 21300000, guid: 4bb3aa0066db18645a9b1651d13ae1d3, type: 3}
+    options:
+    - optionSprite: {fileID: 21300000, guid: 2ff26b451c172d84ca4e31b163463e18, type: 3}
+      optionText: Reading
+      isCorrect: 0
+      feedbackDialogue: Not Quite! Try again!
+      feedbackAudio: {fileID: 0}
+    - optionSprite: {fileID: 21300000, guid: f2788b29e66d3224f9da95ec45d0bde8, type: 3}
+      optionText: Helping
+      isCorrect: 0
+      feedbackDialogue: Not Quite! Try again!
+      feedbackAudio: {fileID: 0}
+    - optionSprite: {fileID: 21300000, guid: 316a588dfa54ff34a82476e0e546f3a5, type: 3}
+      optionText: Shouting
+      isCorrect: 1
+      feedbackDialogue: Good Job!
+      feedbackAudio: {fileID: 8300000, guid: d2e165ae054eeb04d849c2df18c9ecf5, type: 3}
+    - optionSprite: {fileID: 21300000, guid: d2cb4a9ee783ad648acca3fce90655c2, type: 3}
+      optionText: Listening
+      isCorrect: 0
+      feedbackDialogue: Not Quite! Try again!
+      feedbackAudio: {fileID: 0}
+  - actionSprite: {fileID: 21300000, guid: 80ddfd4f08f60994bbe0a83cd62c48a3, type: 3}
+    options:
+    - optionSprite: {fileID: 21300000, guid: 2ff26b451c172d84ca4e31b163463e18, type: 3}
+      optionText: Reading
+      isCorrect: 0
+      feedbackDialogue: Not Quite! Try again!
+      feedbackAudio: {fileID: 0}
+    - optionSprite: {fileID: 21300000, guid: f2788b29e66d3224f9da95ec45d0bde8, type: 3}
+      optionText: Helping
+      isCorrect: 1
+      feedbackDialogue: Good Job!
+      feedbackAudio: {fileID: 8300000, guid: 668df460cbaed8946b3563aa19f1c307, type: 3}
+    - optionSprite: {fileID: 21300000, guid: 316a588dfa54ff34a82476e0e546f3a5, type: 3}
+      optionText: Shouting
+      isCorrect: 0
+      feedbackDialogue: Not Quite! Try again!
+      feedbackAudio: {fileID: 0}
+    - optionSprite: {fileID: 21300000, guid: d2cb4a9ee783ad648acca3fce90655c2, type: 3}
+      optionText: Listening
+      isCorrect: 0
+      feedbackDialogue: Not Quite! Try again!
+      feedbackAudio: {fileID: 0}
+  - actionSprite: {fileID: 21300000, guid: 16fdca913b151334a8bc54c796a2a838, type: 3}
+    options:
+    - optionSprite: {fileID: 21300000, guid: 2ff26b451c172d84ca4e31b163463e18, type: 3}
+      optionText: Reading
+      isCorrect: 0
+      feedbackDialogue: Not Quite! Try again!
+      feedbackAudio: {fileID: 0}
+    - optionSprite: {fileID: 21300000, guid: f2788b29e66d3224f9da95ec45d0bde8, type: 3}
+      optionText: Helping
+      isCorrect: 0
+      feedbackDialogue: Not Quite! Try again!
+      feedbackAudio: {fileID: 0}
+    - optionSprite: {fileID: 21300000, guid: 316a588dfa54ff34a82476e0e546f3a5, type: 3}
+      optionText: Shouting
+      isCorrect: 0
+      feedbackDialogue: 
+      feedbackAudio: {fileID: 0}
+    - optionSprite: {fileID: 21300000, guid: d2cb4a9ee783ad648acca3fce90655c2, type: 3}
+      optionText: Listening
+      isCorrect: 1
+      feedbackDialogue: Good Job!
+      feedbackAudio: {fileID: 8300000, guid: 703911777df15d54aadf7dd811652f98, type: 3}
+  background: {fileID: 21300000, guid: 866ccd552ec922343bda9d84d56824b7, type: 3}
+  headingText: What is the boy doing?
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  questionAudio: {fileID: 8300000, guid: 9fe53d3e749d8ea4298f0b669340145a, type: 3}
+  correctAudio: {fileID: 8300000, guid: e7c3bb1ef5564e541a7989578bf7ef23, type: 3}
+  wrongAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  backGroundAudio: {fileID: 0}
+  backwardSkip: 1

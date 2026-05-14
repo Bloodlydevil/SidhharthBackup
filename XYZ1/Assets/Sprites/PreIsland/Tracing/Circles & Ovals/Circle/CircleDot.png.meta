@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: 967fedc6132eaac4e9bc4718d7d15069
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2308661415847535669
+    second: Group 16174_0
+  - first:
+      213: 275385507567110017
+    second: Group 16174_1
+  - first:
+      213: -3886851485914594654
+    second: Group 16174_2
+  - first:
+      213: -3717289719549617596
+    second: Group 16174_3
+  - first:
+      213: 3865763655230966060
+    second: Group 16174_4
+  - first:
+      213: -4831233309228175387
+    second: Group 16174_5
+  - first:
+      213: 5585165075561903877
+    second: Group 16174_6
+  - first:
+      213: 7037143661279044088
+    second: Group 16174_7
+  - first:
+      213: 9137605973180563799
+    second: Group 16174_8
+  - first:
+      213: 4762499634936263347
+    second: Group 16174_9
+  - first:
+      213: 7456773717386157944
+    second: Group 16174_10
+  - first:
+      213: 8652533119137960095
+    second: Group 16174_11
+  - first:
+      213: -5658131581176824396
+    second: Group 16174_12
+  - first:
+      213: 1500868274340925109
+    second: Group 16174_13
+  - first:
+      213: -2253349113636471851
+    second: Group 16174_14
+  - first:
+      213: -2860513673453178547
+    second: Group 16174_15
+  - first:
+      213: -5742681974698001645
+    second: Group 16174_16
+  - first:
+      213: -4796415742301130037
+    second: Group 16174_17
+  - first:
+      213: 2297042302992426742
+    second: Group 16174_18
+  - first:
+      213: -8917730904502407920
+    second: Group 16174_19
+  - first:
+      213: -7787717440355439204
+    second: Group 16174_20
+  - first:
+      213: -4395948131582958219
+    second: Group 16174_21
+  - first:
+      213: 979240020291481370
+    second: Group 16174_22
+  - first:
+      213: 4962546129307728402
+    second: Group 16174_23
+  - first:
+      213: -2750426820112273444
+    second: Group 16174_24
+  - first:
+      213: 6919954351818600915
+    second: Group 16174_25
+  - first:
+      213: -8102191620005097483
+    second: Group 16174_26
+  - first:
+      213: 442247253846948836
+    second: Group 16174_27
+  - first:
+      213: 4611657274264074348
+    second: Group 16174_28
+  - first:
+      213: -3638554474723754382
+    second: Group 16174_29
+  - first:
+      213: 1889227718086411717
+    second: Group 16174_30
+  - first:
+      213: 5486809777654313342
+    second: Group 16174_31
+  - first:
+      213: -1869212802041268686
+    second: Group 16174_32
+  - first:
+      213: -2316251026645922471
+    second: Group 16174_33
+  - first:
+      213: 592544288088362052
+    second: Group 16174_34
+  - first:
+      213: 7485918734650802957
+    second: Group 16174_35
+  - first:
+      213: 2033446200764867908
+    second: Group 16174_36
+  - first:
+      213: -6499263788098924503
+    second: Group 16174_37
+  - first:
+      213: -3892938841214853907
+    second: Group 16174_38
+  - first:
+      213: 3967034500787982948
+    second: Group 16174_39
+  - first:
+      213: 4460857209936767950
+    second: Group 16174_40
+  - first:
+      213: 6739636973918956344
+    second: Group 16174_41
+  - first:
+      213: 6468913534326891551
+    second: Group 16174_42
+  - first:
+      213: -582734857231466694
+    second: Group 16174_43
+  - first:
+      213: 4229819167990833748
+    second: Group 16174_44
+  - first:
+      213: 253473850914247242
+    second: Group 16174_45
+  - first:
+      213: 2659552756343787574
+    second: Group 16174_46
+  - first:
+      213: -5801666128644523454
+    second: Group 16174_47
+  - first:
+      213: 5117555075294503523
+    second: Group 16174_48
+  - first:
+      213: 9061070570793663083
+    second: Group 16174_49
+  - first:
+      213: 5332666373826997948
+    second: Group 16174_50
+  - first:
+      213: -1650576237894898341
+    second: Group 16174_51
+  - first:
+      213: -8531147230020900644
+    second: Group 16174_52
+  - first:
+      213: 1196327070556135994
+    second: Group 16174_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 1
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Group 16174_0
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 687
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5342e3e63530a0020800000000000000
+      internalID: 2308661415847535669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_1
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 696
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18704daf8ad52d300800000000000000
+      internalID: 275385507567110017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_2
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 696
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a28c5fba212f0ac0800000000000000
+      internalID: -3886851485914594654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_3
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 693
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a9803f1b8896cc0800000000000000
+      internalID: -3717289719549617596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_4
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 684
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2948af0093f5a530800000000000000
+      internalID: 3865763655230966060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_5
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 655
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef6b68f6e204fcb0800000000000000
+      internalID: -4831233309228175387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_6
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 673
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507f8c47b0e728d40800000000000000
+      internalID: 5585165075561903877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_7
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 669
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1ede320e4f8a160800000000000000
+      internalID: 7037143661279044088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_8
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 633
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7514ae0383c4fce70800000000000000
+      internalID: 9137605973180563799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_9
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 651
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2bd476f2cc71240800000000000000
+      internalID: 4762499634936263347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_10
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 629
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f55433038cb7760800000000000000
+      internalID: 7456773717386157944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_11
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 607
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90558d5709f31870800000000000000
+      internalID: 8652533119137960095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_12
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 603
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bd39831e474a71b0800000000000000
+      internalID: -5658131581176824396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_13
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 579
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be8eba5eb724d410800000000000000
+      internalID: 1500868274340925109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_14
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 575
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbb1ce7bee7ab0e0800000000000000
+      internalID: -2253349113636471851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_15
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 547
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41fcaa38f96d48d0800000000000000
+      internalID: -2860513673453178547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_16
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 544
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b36188b25ed40b0800000000000000
+      internalID: -5742681974698001645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_17
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 513
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2bc0d7b45bf6db0800000000000000
+      internalID: -4796415742301130037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_18
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 511
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6a8e7edcbb0ef10800000000000000
+      internalID: 2297042302992426742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_19
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 477
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d6c929dfadd3480800000000000000
+      internalID: -8917730904502407920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_20
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 475
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9def74cf387ce390800000000000000
+      internalID: -7787717440355439204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_21
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 439
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575a4fd07747ef2c0800000000000000
+      internalID: -4395948131582958219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_22
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 437
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1fe1573c95f69d00800000000000000
+      internalID: 979240020291481370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_23
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 399
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a70e279618ed440800000000000000
+      internalID: 4962546129307728402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_24
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 398
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf2086216584d9d0800000000000000
+      internalID: -2750426820112273444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 359
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1f01ac1dd980060800000000000000
+      internalID: 6919954351818600915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_26
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 358
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff037b16ab3f8f80800000000000000
+      internalID: -8102191620005097483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 318
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb7074c88d232600800000000000000
+      internalID: 442247253846948836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_28
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 317
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c683b5a7bd5efff30800000000000000
+      internalID: 4611657274264074348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_29
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 277
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ebe2eabf1418dc0800000000000000
+      internalID: -3638554474723754382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_30
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 276
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5cc5c9992e73a10800000000000000
+      internalID: 1889227718086411717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_31
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 237
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71b9332c60152c40800000000000000
+      internalID: 5486809777654313342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_32
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 237
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236b7bc2cd83f06e0800000000000000
+      internalID: -1869212802041268686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_33
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 199
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95dc22a96f50bdfd0800000000000000
+      internalID: -2316251026645922471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_34
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 199
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c813df3e3293800800000000000000
+      internalID: 592544288088362052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_35
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 162
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d038d445d6353e760800000000000000
+      internalID: 7485918734650802957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_36
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 161
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4452572cb80483c10800000000000000
+      internalID: 2033446200764867908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_37
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 132
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920ddc0f40afdc5a0800000000000000
+      internalID: -6499263788098924503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_38
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 131
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec5115efb089f9c0800000000000000
+      internalID: -3892938841214853907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_39
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 104
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 462df273cdcbd0730800000000000000
+      internalID: 3967034500787982948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_40
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 103
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb65007ff528ed30800000000000000
+      internalID: 4460857209936767950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_41
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 78
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b2781ae10088d50800000000000000
+      internalID: 6739636973918956344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_42
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 78
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f146540f59236c950800000000000000
+      internalID: 6468913534326891551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_43
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 54
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ffa7c1cb5b9e7f0800000000000000
+      internalID: -582734857231466694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_44
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 34
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4526b3c6f1653ba30800000000000000
+      internalID: 4229819167990833748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_45
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 35
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42189bdf15848300800000000000000
+      internalID: 253473850914247242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_46
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 55
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63058471421a8e420800000000000000
+      internalID: 2659552756343787574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_47
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 18
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a3ab005675c7fa0800000000000000
+      internalID: -5801666128644523454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_48
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 7
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3622d6d1a35350740800000000000000
+      internalID: 5117555075294503523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_49
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 7
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6af6e03da36fbd70800000000000000
+      internalID: 9061070570793663083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_50
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 19
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbee0a530df610a40800000000000000
+      internalID: 5332666373826997948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_51
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 0
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5de29128a9f719e0800000000000000
+      internalID: -1650576237894898341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_52
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 0
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8eb045bc64b9980800000000000000
+      internalID: -8531147230020900644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Group 16174_53
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 0
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32aeabd1253a9010800000000000000
+      internalID: 1196327070556135994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Group 16174_0: 2308661415847535669
+      Group 16174_1: 275385507567110017
+      Group 16174_10: 7456773717386157944
+      Group 16174_11: 8652533119137960095
+      Group 16174_12: -5658131581176824396
+      Group 16174_13: 1500868274340925109
+      Group 16174_14: -2253349113636471851
+      Group 16174_15: -2860513673453178547
+      Group 16174_16: -5742681974698001645
+      Group 16174_17: -4796415742301130037
+      Group 16174_18: 2297042302992426742
+      Group 16174_19: -8917730904502407920
+      Group 16174_2: -3886851485914594654
+      Group 16174_20: -7787717440355439204
+      Group 16174_21: -4395948131582958219
+      Group 16174_22: 979240020291481370
+      Group 16174_23: 4962546129307728402
+      Group 16174_24: -2750426820112273444
+      Group 16174_25: 6919954351818600915
+      Group 16174_26: -8102191620005097483
+      Group 16174_27: 442247253846948836
+      Group 16174_28: 4611657274264074348
+      Group 16174_29: -3638554474723754382
+      Group 16174_3: -3717289719549617596
+      Group 16174_30: 1889227718086411717
+      Group 16174_31: 5486809777654313342
+      Group 16174_32: -1869212802041268686
+      Group 16174_33: -2316251026645922471
+      Group 16174_34: 592544288088362052
+      Group 16174_35: 7485918734650802957
+      Group 16174_36: 2033446200764867908
+      Group 16174_37: -6499263788098924503
+      Group 16174_38: -3892938841214853907
+      Group 16174_39: 3967034500787982948
+      Group 16174_4: 3865763655230966060
+      Group 16174_40: 4460857209936767950
+      Group 16174_41: 6739636973918956344
+      Group 16174_42: 6468913534326891551
+      Group 16174_43: -582734857231466694
+      Group 16174_44: 4229819167990833748
+      Group 16174_45: 253473850914247242
+      Group 16174_46: 2659552756343787574
+      Group 16174_47: -5801666128644523454
+      Group 16174_48: 5117555075294503523
+      Group 16174_49: 9061070570793663083
+      Group 16174_5: -4831233309228175387
+      Group 16174_50: 5332666373826997948
+      Group 16174_51: -1650576237894898341
+      Group 16174_52: -8531147230020900644
+      Group 16174_53: 1196327070556135994
+      Group 16174_6: 5585165075561903877
+      Group 16174_7: 7037143661279044088
+      Group 16174_8: 9137605973180563799
+      Group 16174_9: 4762499634936263347
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

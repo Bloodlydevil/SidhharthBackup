@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 86d32ab5110a5ef4fac92d2be0e061ad
+timeCreated: 1548006978
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Uppercase/X-letter-shape.prefab
+  uploadId: 757176

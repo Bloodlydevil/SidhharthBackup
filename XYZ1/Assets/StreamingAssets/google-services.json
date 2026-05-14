@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "894425011656",
+    "project_id": "namastaabc-mobile-app",
+    "storage_bucket": "namastaabc-mobile-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894425011656:android:97b9028ccccc038a9e9cfd",
+        "android_client_info": {
+          "package_name": "com.NamasteABC"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC607llkFGV5mpud86Bl73-E1N6cclLg90"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894425011656:android:52998471c9ae6dee9e9cfd",
+        "android_client_info": {
+          "package_name": "com.Vanarlabs.NamasteABC"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC607llkFGV5mpud86Bl73-E1N6cclLg90"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

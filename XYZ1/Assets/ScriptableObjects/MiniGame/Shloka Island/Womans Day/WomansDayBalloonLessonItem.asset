@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ad2eae4728cb164b899299a696c3e39, type: 3}
+  m_Name: WomansDayBalloonLessonItem
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaIslandBalloonLessonItemSO
+  transiton: 1
+  NextLessonOffset: 1
+  balloons:
+  - balloonSprite: {fileID: 21300000, guid: c8687853848eed542a6d8ee2211133d4, type: 3}
+    isCorrect: 0
+    feedbackDialogue: No Not Quite!
+    feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 6b0ddaf24949c86449fe22f6d07133f1, type: 3}
+    isCorrect: 0
+    feedbackDialogue: No Not Quite!
+    feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: cc3791e709f39834bb6f6c029c256e17, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! She is reading.
+    feedbackAudio: {fileID: 8300000, guid: 8bd5ea77bec826048a5aaf1a296fc719, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: b83cab79948643041acfa1958b1a457d, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! She is an Astronaut
+    feedbackAudio: {fileID: 8300000, guid: a672b25021b75e746b6ff78a922d8328, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 97268ea2fcc4db649888609605297cf8, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! She is writing.
+    feedbackAudio: {fileID: 8300000, guid: 9bc0451093ae6cc468368b34b951ab85, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: b0da4d94d0d4d3945930adac7b23041f, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! She is teaching
+    feedbackAudio: {fileID: 8300000, guid: 614aad1150e5f6646a8a3549cb021453, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  background: {fileID: 21300000, guid: a226290d507c76242bd8aa3817b918c7, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotNormal: {fileID: 21300000, guid: f844a861e33fca546a22c3a07f2e3faa, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 1551a64184353714d91407850bf8278d, type: 3}
+  headingText: Pop the balloons that are matching with Woman's Day
+  dialogueText: Pop the correct Ballons.
+  headingFont: {fileID: 11400000, guid: 7065cf98243ba874ea185173cb670b8b, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 84974d8fdebf3bc4f9a343b0ee578334, type: 2}
+  QuestionAudio: {fileID: 8300000, guid: d469c78e5fd20654da9ea5ea9d90c074, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 0
+  isPlatformer: 1
+  sceneToLoad: 0

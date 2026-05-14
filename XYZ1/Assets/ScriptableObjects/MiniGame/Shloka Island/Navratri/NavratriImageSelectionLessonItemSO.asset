@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 861ed5e373bba4f448c5396f0424cb11, type: 3}
+  m_Name: NavratriImageSelectionLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaImageSelectionLessonItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  isSecondImageRequired: 1
+  questions:
+  - questionDialogue: Choose the right Quality
+    dialogueQuestionAudio: {fileID: 8300000, guid: 1213497bbd4c66242b59974c8bafc5fc, type: 3}
+    secondQuestionMascot: {fileID: 21300000, guid: a8f04637abcea0246ad6d880b30924aa, type: 3}
+    options:
+    - optionSprite: {fileID: 21300000, guid: b61e9e0d618d8094cb5a1361da6dd6e4, type: 3}
+      Imagedescription: Courage
+      isCorrect: 1
+      feedbackDialogue: Yes Courage is the right quality
+      feedbackAudio: {fileID: 8300000, guid: b02a25828d874694396dc0134c6c86ce, type: 3}
+      secondarySprite: {fileID: 21300000, guid: 89883c7906f2e4040863c935fd5b7741, type: 3}
+    - optionSprite: {fileID: 21300000, guid: 88665faf9e629a048a954dd342f1afaf, type: 3}
+      Imagedescription: Focus
+      isCorrect: 0
+      feedbackDialogue: No not right
+      feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+      secondarySprite: {fileID: 21300000, guid: a8f04637abcea0246ad6d880b30924aa, type: 3}
+    - optionSprite: {fileID: 21300000, guid: 045c47809ec74104aa72c4989eabc6a9, type: 3}
+      Imagedescription: Kindness
+      isCorrect: 0
+      feedbackDialogue: No not right
+      feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+      secondarySprite: {fileID: 21300000, guid: a8f04637abcea0246ad6d880b30924aa, type: 3}
+  background: {fileID: 21300000, guid: 0ce19b49f99641744a70c17434acdce8, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: c54b7ffa6a90b5a4984a0c2a022d9663, type: 3}
+  mascotQuestion: {fileID: 21300000, guid: d7713b91fc0c15440b2e3503c5ccad9f, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: c51540da3a73a6c42966e8e8de7f486c, type: 3}
+  headingText: Choose the right Quality.
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  headingFont: {fileID: 11400000, guid: efb366d28de871845bf52b5575943b26, type: 2}
+  dialogueFont: {fileID: 11400000, guid: b9b6c054e97022f4b86e488f93dbc4f8, type: 2}
+  backwardSkip: 0
+  isPlatformer: 1

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e2fa5ea125657c4fbc61c1843d50c14, type: 3}
+  m_Name: F
+  m_EditorClassIdentifier: 
+  TracingData:
+    letter: 0
+    attempts: 0
+    guided_time_sec: 0
+    unguided_time_sec: 0
+    events: []
+  NameID: F
+  Question:
+  - Text: F is for ?
+    Audio: {fileID: 8300000, guid: fd135f11bfa88274fb38c18fdec6a46e, type: 3}
+  - Text: Can you find the word that starts with F ?
+    Audio: {fileID: 8300000, guid: 6ae44fa54da29aa499f1be25806316e8, type: 3}
+  - Text: Tap the one that starts with letter F .
+    Audio: {fileID: 8300000, guid: 7ffafa666826fe24cbd44797fdbe92d4, type: 3}
+  Answer: Flute
+  Description: "A flute\u2019s music floats in the air, like happy thoughts in our
+    mind!"
+  PronounceSentence: F for Flute
+  showContents: 1
+  prefab: {fileID: 1921215637959330, guid: 2f9d237be5168cc448c6c163cee55d7b, type: 3}
+  picture: {fileID: 21300000, guid: 52aa8e8017176ba41b165cd7b9a3cb80, type: 3}
+  clip: {fileID: 8300000, guid: 328505a01360bf84da1c61a258b93ba1, type: 3}
+  starsTimePeriod: 15
+  starsNumber: 0
+  ID: -1
+  isLocked: 1
+  sound: {fileID: 11400000, guid: 76b942e4f8827784a85a26962b379f1d, type: 2}

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 51ceb0ca24b7ee240863c57ab409168a
+timeCreated: 1549552832
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Sentences/FIG-sentence.prefab
+  uploadId: 757176

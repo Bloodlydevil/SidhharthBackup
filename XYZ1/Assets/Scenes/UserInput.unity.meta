@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 4fb60d6858ec7234b86077b4598b3118
+timeCreated: 1586433429
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Scenes/UserInput.unity
+  uploadId: 757176

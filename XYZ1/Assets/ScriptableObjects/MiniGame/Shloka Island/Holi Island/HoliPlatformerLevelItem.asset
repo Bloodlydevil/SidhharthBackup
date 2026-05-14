@@ -1,0 +1,304 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ac0fc5480d45b64da7274ed73874aa4, type: 3}
+  m_Name: HoliPlatformerLevelItem
+  m_EditorClassIdentifier: Assembly-CSharp::PlatformerLevelItemSO
+  transiton: 3
+  NextLessonOffset: 1
+  playerSprite: {fileID: 8793639957104055765, guid: f43642fe569742b4e8c5eac2ad16f207, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: 6150b591cd6d1da4086f543fd76ce292, type: 3}
+  backgroundMusic: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  idle: {fileID: 7400000, guid: 7b85e338b63a36048826ec5aebe0da37, type: 2}
+  walk: {fileID: 7400000, guid: 1c7ca3fc7981f4343abff1a44e78e24a, type: 2}
+  jump:
+  - {fileID: 7400000, guid: 200e575ce79f4a9449ba96c7b2816af8, type: 2}
+  - {fileID: 7400000, guid: eb0e925dd6fba174eaa1190088eca364, type: 2}
+  - {fileID: 7400000, guid: 6dc2c8645acef9f4bbcf0203b8928406, type: 2}
+  - {fileID: 7400000, guid: 414f943826e6a5445a21157fa7778e6d, type: 2}
+  - {fileID: 7400000, guid: beac5ecf52635df4d819e9163a9e2916, type: 2}
+  popUpMascot: {fileID: 21300000, guid: 550a8afcda8e77249b1eb6e5cd73c18b, type: 3}
+  segments:
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 0
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: fbf080b471a90a34bb8e04e650761849, type: 3}
+    dialogueSequence:
+    - text: 'Hello children. Close your eyes for a moment and imagine a night sky.
+
+'
+      audio: {fileID: 8300000, guid: 3593cdebc39a2a14189401e74d1880eb, type: 3}
+    - text: ' It is dark. The moon is shining brightly.'
+      audio: {fileID: 8300000, guid: 1a8cd5473c5b9234f8d98c7b15a8348b, type: 3}
+    - text: 'And in the middle of a village, a large fire is glowing.This is Holika
+        Dahan.
+
+'
+      audio: {fileID: 8300000, guid: 921a7cccd348ca642a3039d2dac735e0, type: 3}
+    - text: But why do we light this fire?
+      audio: {fileID: 8300000, guid: 68ef1e16ffde60643be36428216fd00d, type: 3}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: fbf080b471a90a34bb8e04e650761849, type: 3}
+    dialogueSequence:
+    - text: 'Hello children. Close your eyes for a moment and imagine a night sky.
+
+'
+      audio: {fileID: 0}
+    - text: ' It is dark. The moon is shining brightly.'
+      audio: {fileID: 0}
+    - text: 'And in the middle of a village, a large fire is glowing.This is Holika
+        Dahan.
+
+'
+      audio: {fileID: 0}
+    - text: But why do we light this fire?
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: fb8959e13e9f1ed4b997ee74d0fdb28f, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: fbf080b471a90a34bb8e04e650761849, type: 3}
+    dialogueSequence:
+    - text: 'Children, today I will tell you a story about why we celebrate Holika
+        Dahan.
+
+'
+      audio: {fileID: 8300000, guid: 945a2280fe0e78d4486554185e67a7c0, type: 3}
+    - text: Long ago, there was a proud king named Hiranyakashyapu, who wanted everyone
+        to worship only him. But his son Prahlad loved Lord Vishnu with all his heart.
+      audio: {fileID: 8300000, guid: dd9553e6e488852488b98b82b9c042ac, type: 3}
+    - text: 'The king grew angry and made a plan with Holika, his sister who had
+        a special shawl which could save her from fire.
+
+'
+      audio: {fileID: 8300000, guid: 665dfede1aabfb749847b45dcd46f62d, type: 3}
+    - text: 'Holika made Prahlad sit with her in a fire, thinking Prahlad would be
+        burned. But the shawl flew to Prahlad and covered him up. '
+      audio: {fileID: 8300000, guid: 60fcdfcc146950f469854944a27a9640, type: 3}
+    - text: 'He remained safe and Holika burnt.
+
+'
+      audio: {fileID: 8300000, guid: 5eed1bac0b5cfd6488830249193bfc81, type: 3}
+    - text: This story teaches us that goodness and true faith are always protected
+      audio: {fileID: 8300000, guid: d9ab46a8f7ac677449448b7cc439179a, type: 3}
+    - text: That is why we light the Holika fire, to remember that pride and cruelty
+        burn away, while goodness stays safe.
+      audio: {fileID: 8300000, guid: 877c5ea2a52a76243bbe6386798e0c2f, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: 2708516cfc0151848b71caede8ff04d1, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: fbf080b471a90a34bb8e04e650761849, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 750a6eb0f5242d842928224ec013e0cf, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: fbf080b471a90a34bb8e04e650761849, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 7d9ed9dbd4965644baa528a87e469fcd, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 7e985fc950dc28a4c9267652cf205682, type: 3}
+    dialogueSequence:
+    - text: Children, now I will tell you another story about Holi and its beautiful
+        colours.
+      audio: {fileID: 8300000, guid: 68d23d929a6d1bb429649edf62af714d, type: 3}
+    - text: Long ago in Vrindavan, little Krishna once wondered why Radha looked
+        different from him.
+      audio: {fileID: 8300000, guid: 10f48c719229565459a988aec02ec52b, type: 3}
+    - text: 'His mother, Yashoda, gently told him that colours make everyone the
+        same, and playfully asked him to apply colour on Radha.
+
+'
+      audio: {fileID: 8300000, guid: 483a09be7de141f43acddf6c6e0b450b, type: 3}
+    - text: 'Krishna did, Radha laughed, and soon the whole village was covered in
+        bright shades of joy.
+
+'
+      audio: {fileID: 8300000, guid: f0a591dcdce417b43ac2ec56fb993cc8, type: 3}
+    - text: This story teaches us that when we celebrate Holi, we forget differences
+        and share happiness as equals.
+      audio: {fileID: 8300000, guid: b6e2c99816f77724da41041b715156e8, type: 3}
+    - text: And most importantly, we celebrate with kindness, making sure our joy
+        never hurts anyone.
+      audio: {fileID: 8300000, guid: 425bb5900182c6c44994c067fbf8d8eb, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: e113c5dddae124147894d7120909941b, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: fbf080b471a90a34bb8e04e650761849, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: fbf080b471a90a34bb8e04e650761849, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: dc87ca3aec5decc498848d9a38bbc327, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: fbf080b471a90a34bb8e04e650761849, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 0fcab539fd7147b45a9352320641bcfa, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 99301d719e441d348862a8db368ea0be, type: 3}
+    dialogueSequence:
+    - text: Children, Holi is not only about old stories. It is about how we choose
+        to live today.
+      audio: {fileID: 8300000, guid: a9ad65207bc25fd479dcdd1a20f8125e, type: 3}
+    - text: ' After Holi, people hug, forgive, and welcome spring as a fresh new
+        beginning, just like nature changes from winter to bloom.'
+      audio: {fileID: 8300000, guid: 5c595ca987f44dc4ca6d3370a71439f7, type: 3}
+    - text: 'Across India, this festival is celebrated in many beautiful ways. '
+      audio: {fileID: 8300000, guid: 7ee413d8384ef4c4fa6d637fdbff7e2a, type: 3}
+    - text: In Barsana and Nandgaon, people celebrate Lathmar Holi with playful traditions
+        inspired by Radha and Krishna.
+      audio: {fileID: 8300000, guid: eb0f233c6193e4f458f43c47155b4bcd, type: 3}
+    - text: 'Bengal, it is known as Dol Jatra, where devotion and colours fill the
+        air. '
+      audio: {fileID: 8300000, guid: 29460be2979da234b836b404ba9d0592, type: 3}
+    - text: In Punjab, Hola Mohalla was begun by Guru Gobind Singh to teach courage
+        and strength.
+      audio: {fileID: 8300000, guid: d255601dc15716949b1ed09bbe5b3938, type: 3}
+    - text: 'And in Mathura and Vrindavan, temples celebrate with flowers, songs,
+        and days of joy.
+
+'
+      audio: {fileID: 8300000, guid: a71218898d328424e8cbb345543c1944, type: 3}
+    - text: 'Different traditions, but one message: joy, forgiveness, and unity.
+
+'
+      audio: {fileID: 8300000, guid: 723a0d39295d7cc48870f295cc40fbe0, type: 3}
+    - text: Holi teaches us to forgive quickly, laugh freely, treat everyone equally,
+        and live in harmony with nature.
+      audio: {fileID: 8300000, guid: 99b034e4b9a9a1442bb93ae99df379fa, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: 3862603d93420464ab8e08f4a5b7fbdb, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: fbf080b471a90a34bb8e04e650761849, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 915cb2fe01c37a14dbd483e569593f3c, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: fbf080b471a90a34bb8e04e650761849, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: fbf080b471a90a34bb8e04e650761849, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 785221e82f11d7e40b229aea6d95888d, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: fbf080b471a90a34bb8e04e650761849, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 0}
+  - type: 2
+    groundSprite: {fileID: 21300000, guid: fff8902866acefe41b84900b3ea7f567, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: fbf080b471a90a34bb8e04e650761849, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 0}

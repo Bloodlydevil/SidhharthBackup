@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee55c684fd29eed43ba6ede8d2c6651b, type: 3}
+  m_Name: Women'sDayBalanceLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::BalanceBeachLessonItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  totalQuestions: 2
+  minStartObjects: 1
+  maxStartObjects: 8
+  maxPerSide: 10
+  anglePerObject: 3
+  maxAngle: 30
+  background: {fileID: 21300000, guid: a226290d507c76242bd8aa3817b918c7, type: 3}
+  answerBarBackground: {fileID: 21300000, guid: 9cb16304c9bc8c24c8986b40afde1226, type: 3}
+  mascotBubbleSprite: {fileID: 21300000, guid: 8cfab738c1fba564fba5705d17797e85, type: 3}
+  scaleStandSprite: {fileID: 21300000, guid: b4b9ea0edd0979a4da748fd5961a5d15, type: 3}
+  scaleBarSprite: {fileID: 21300000, guid: c1139f15e4bb8f84a9c13f9100a6d21d, type: 3}
+  leftPanSprite: {fileID: 21300000, guid: 5ef526d606ef471478e2ee327bd0e8f7, type: 3}
+  rightPanSprite: {fileID: 21300000, guid: 5ef526d606ef471478e2ee327bd0e8f7, type: 3}
+  leftItemSprite: {fileID: 21300000, guid: 8c41d13f0268c174dbe8ed49e9cecc8d, type: 3}
+  leftDropSFX: {fileID: 8300000, guid: 8052ead000d1b37408ce9449c6182ded, type: 3}
+  rightItemSprite: {fileID: 21300000, guid: 68c6dcbb674d88941b15c65592b73cbb, type: 3}
+  rightDropSFX: {fileID: 8300000, guid: 8052ead000d1b37408ce9449c6182ded, type: 3}
+  leftButtonSprite: {fileID: 21300000, guid: 8c41d13f0268c174dbe8ed49e9cecc8d, type: 3}
+  rightButtonSprite: {fileID: 21300000, guid: 68c6dcbb674d88941b15c65592b73cbb, type: 3}
+  mascotNormal: {fileID: 21300000, guid: f844a861e33fca546a22c3a07f2e3faa, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: f844a861e33fca546a22c3a07f2e3faa, type: 3}
+  questionAudio: {fileID: 8300000, guid: bdf47a9be3418a9498fd3d516630ba6e, type: 3}
+  correctAudio: {fileID: 8300000, guid: a62ca4dbc41792441bab9bd442a15ce9, type: 3}
+  backgroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  headingText: Women's Day
+  octoQuestion: Can you balance these Scales?
+  octoCorrectAnswer: Thats Correct!!
+  headingFont: {fileID: 11400000, guid: 7065cf98243ba874ea185173cb670b8b, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 84974d8fdebf3bc4f9a343b0ee578334, type: 2}
+  backwardSkip: 0
+  isPlatformer: 1

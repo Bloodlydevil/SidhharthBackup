@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c11c91a6387bf1e4e8ea7ee21581e580, type: 3}
+  m_Name: Women'sDayGrowPlantLessonItemSO 2
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaGrowPlantLessonItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  isGroundNeeded: 0
+  holdDuration: 3
+  toolVisuals:
+  - toolType: 1
+    toolSprite: {fileID: 21300000, guid: 716753cb8fa8c8c40bbdfc016aeeb7ce, type: 3}
+    whiteSilhouette: {fileID: 21300000, guid: 716753cb8fa8c8c40bbdfc016aeeb7ce, type: 3}
+  - toolType: 3
+    toolSprite: {fileID: 21300000, guid: 7033ea60bffc4ef42ae89bc2f471d2e0, type: 3}
+    whiteSilhouette: {fileID: 21300000, guid: 7033ea60bffc4ef42ae89bc2f471d2e0, type: 3}
+  - toolType: 7
+    toolSprite: {fileID: 21300000, guid: 69ab3e4afbd6cec41af50fca81a6ae09, type: 3}
+    whiteSilhouette: {fileID: 21300000, guid: 69ab3e4afbd6cec41af50fca81a6ae09, type: 3}
+  background: {fileID: 21300000, guid: a226290d507c76242bd8aa3817b918c7, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotQuestion: {fileID: 21300000, guid: f844a861e33fca546a22c3a07f2e3faa, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 1551a64184353714d91407850bf8278d, type: 3}
+  headingText: Grow the Book of Dream!
+  instructionText: Hold in order to help book of dream grow.
+  correctText: Yayy!! Now the book of dream is fully grown. Education, equality and
+    opportunity makes dreams come true.
+  instructionAudio: {fileID: 8300000, guid: d9d625353e9c2234094916bc2601535b, type: 3}
+  correctAudio: {fileID: 8300000, guid: 417c6d9d64d032e41a6d4435b043b147, type: 3}
+  wrongAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  backwardSkip: 1
+  steps:
+  - requiredTool: 1
+    currentSprite: {fileID: 21300000, guid: b9f899245eebf484fb69e35c8af970c7, type: 3}
+    nextSprite: {fileID: 21300000, guid: c942872d4a0b27041adcb9e90ffae127, type: 3}
+    imageSize: {x: 500, y: 500}
+    particlePrefab: {fileID: 4417560005204384691, guid: dc602414c072364468347faad72a7b4c, type: 3}
+    loopFeedbackAudio: {fileID: 8300000, guid: 6734590c6499e784daf8eac859f569a2, type: 3}
+    taskCompleteFeedbackAudio: {fileID: 8300000, guid: e7c3bb1ef5564e541a7989578bf7ef23, type: 3}
+  - requiredTool: 3
+    currentSprite: {fileID: 21300000, guid: c942872d4a0b27041adcb9e90ffae127, type: 3}
+    nextSprite: {fileID: 21300000, guid: c942872d4a0b27041adcb9e90ffae127, type: 3}
+    imageSize: {x: 600, y: 600}
+    particlePrefab: {fileID: 4417560005204384691, guid: dc602414c072364468347faad72a7b4c, type: 3}
+    loopFeedbackAudio: {fileID: 8300000, guid: 6734590c6499e784daf8eac859f569a2, type: 3}
+    taskCompleteFeedbackAudio: {fileID: 8300000, guid: e7c3bb1ef5564e541a7989578bf7ef23, type: 3}
+  - requiredTool: 7
+    currentSprite: {fileID: 21300000, guid: 4554aeacb4322634aa6c27920c437f29, type: 3}
+    nextSprite: {fileID: 21300000, guid: 4554aeacb4322634aa6c27920c437f29, type: 3}
+    imageSize: {x: 650, y: 650}
+    particlePrefab: {fileID: 4417560005204384691, guid: dc602414c072364468347faad72a7b4c, type: 3}
+    loopFeedbackAudio: {fileID: 8300000, guid: 6734590c6499e784daf8eac859f569a2, type: 3}
+    taskCompleteFeedbackAudio: {fileID: 8300000, guid: e7c3bb1ef5564e541a7989578bf7ef23, type: 3}
+  useProgressMode: 1
+  progressBarBackground: {fileID: 0}
+  totalStages: 3
+  isPlatformer: 1
+  sceneToLoad: 0

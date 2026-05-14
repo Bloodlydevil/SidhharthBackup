@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: abc31505fece13c4cb62f52dd399da0f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2401248747778858450
+    second: Curve-Dot_0
+  - first:
+      213: -8331629891693981537
+    second: Curve-Dot_1
+  - first:
+      213: -1087692757312689953
+    second: Curve-Dot_2
+  - first:
+      213: 2566771545646532447
+    second: Curve-Dot_3
+  - first:
+      213: -3896049913560319883
+    second: Curve-Dot_4
+  - first:
+      213: -1626324529921168274
+    second: Curve-Dot_5
+  - first:
+      213: 878123337604400588
+    second: Curve-Dot_6
+  - first:
+      213: 4211752875602236126
+    second: Curve-Dot_7
+  - first:
+      213: -3942969537903957789
+    second: Curve-Dot_8
+  - first:
+      213: -8586339160021507609
+    second: Curve-Dot_9
+  - first:
+      213: -4000171339467242494
+    second: Curve-Dot_10
+  - first:
+      213: 2567235473487449633
+    second: Curve-Dot_11
+  - first:
+      213: -7577973752214681000
+    second: Curve-Dot_12
+  - first:
+      213: 8237542555028414060
+    second: Curve-Dot_13
+  - first:
+      213: 6675283510734516467
+    second: Curve-Dot_14
+  - first:
+      213: 8913876416681533564
+    second: Curve-Dot_15
+  - first:
+      213: -5360986969033310752
+    second: Curve-Dot_16
+  - first:
+      213: -8548441528293598111
+    second: Curve-Dot_17
+  - first:
+      213: -4854850232611663257
+    second: Curve-Dot_18
+  - first:
+      213: 8917186558519321594
+    second: Curve-Dot_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 1
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Curve-Dot_0
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 596
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddd5b48303f25120800000000000000
+      internalID: 2401248747778858450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_1
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 556
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f90dd81a1ca106c80800000000000000
+      internalID: -8331629891693981537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_2
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 514
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8ac97333db7e0f0800000000000000
+      internalID: -1087692757312689953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_3
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 473
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5787d51f110f9320800000000000000
+      internalID: 2566771545646532447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_4
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 432
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578bb0bee337ee9c0800000000000000
+      internalID: -3896049913560319883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_5
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 392
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c6b88e4722e69e0800000000000000
+      internalID: -1626324529921168274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_6
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 352
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc504e6e588bf2c00800000000000000
+      internalID: 878123337604400588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_7
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 313
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed25000fce6237a30800000000000000
+      internalID: 4211752875602236126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_8
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 274
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e86c059812c749c0800000000000000
+      internalID: -3942969537903957789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_9
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 236
+        width: 21
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e164edb60237d880800000000000000
+      internalID: -8586339160021507609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_10
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 199
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2044b5e4c598c78c0800000000000000
+      internalID: -4000171339467242494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_11
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 164
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e4004bf07a0a320800000000000000
+      internalID: 2567235473487449633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_12
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 131
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a820ea501a5d690800000000000000
+      internalID: -7577973752214681000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_13
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 101
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ed1a63f41a15270800000000000000
+      internalID: 8237542555028414060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_14
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 73
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f07a506cfe53ac50800000000000000
+      internalID: 6675283510734516467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_15
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 29
+        width: 26
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70e80c8f5374bb70800000000000000
+      internalID: 8913876416681533564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_16
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 49
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ed754161c2f995b0800000000000000
+      internalID: -5360986969033310752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_17
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 4
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16cdcdab8b5dd5980800000000000000
+      internalID: -8548441528293598111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_18
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 14
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762957f7f6b10acb0800000000000000
+      internalID: -4854850232611663257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Curve-Dot_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3ae600ee530cb70800000000000000
+      internalID: 8917186558519321594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Curve-Dot_0: 2401248747778858450
+      Curve-Dot_1: -8331629891693981537
+      Curve-Dot_10: -4000171339467242494
+      Curve-Dot_11: 2567235473487449633
+      Curve-Dot_12: -7577973752214681000
+      Curve-Dot_13: 8237542555028414060
+      Curve-Dot_14: 6675283510734516467
+      Curve-Dot_15: 8913876416681533564
+      Curve-Dot_16: -5360986969033310752
+      Curve-Dot_17: -8548441528293598111
+      Curve-Dot_18: -4854850232611663257
+      Curve-Dot_19: 8917186558519321594
+      Curve-Dot_2: -1087692757312689953
+      Curve-Dot_3: 2566771545646532447
+      Curve-Dot_4: -3896049913560319883
+      Curve-Dot_5: -1626324529921168274
+      Curve-Dot_6: 878123337604400588
+      Curve-Dot_7: 4211752875602236126
+      Curve-Dot_8: -3942969537903957789
+      Curve-Dot_9: -8586339160021507609
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

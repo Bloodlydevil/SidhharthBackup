@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5844f822438ad5e4ca11f1d34a9354cc, type: 3}
+  m_Name: MakarSanskrantiWhatComesNextLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaWhatComesNextLessonItemSO
+  transiton: 0
+  background: {fileID: 21300000, guid: e82f550724396004c8a85db742b941a8, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotQuestion: {fileID: 21300000, guid: 961148a946c7fcf42a4e24100300d0e7, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 056c9fd52f360ce438b1da1f46aabd3c, type: 3}
+  headingText: What Comes Next?
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  questionDialogue: Pick what should come next!
+  correctDialogue: "Congrats! Let\u2019s move forward!"
+  wrongDialogue: Not Quite!
+  questionAudio: {fileID: 8300000, guid: eac88dad7ed850844b5221005d49f326, type: 3}
+  correctAnswerAudio: {fileID: 8300000, guid: e7c3bb1ef5564e541a7989578bf7ef23, type: 3}
+  wrongAnswerAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  BackGroundAudio: {fileID: 0}
+  backwardSkip: 1
+  questions:
+  - sequence:
+    - cardSprite: {fileID: 21300000, guid: 9eef3d5c4964a4d43ab3a2034d6922b0, type: 3}
+      cardName: Waking Up
+    - cardSprite: {fileID: 21300000, guid: 18be254871c92fc4b9e7093839556add, type: 3}
+      cardName: Brushing Teeth
+    - cardSprite: {fileID: 21300000, guid: 94b14b06ee8194b46a8514e4afb9c3d7, type: 3}
+      cardName: Eating Breakfast
+    missingIndex: 1
+    wrongOptions:
+    - cardSprite: {fileID: 21300000, guid: aa29d2079d950cc42bd039aff39aed08, type: 3}
+      cardName: Playing
+    - cardSprite: {fileID: 21300000, guid: b938a04fd198a0341aca03686f1331fe, type: 3}
+      cardName: Sleeping
+    headingText: What do we do after waking up?
+  - sequence:
+    - cardSprite: {fileID: 21300000, guid: 1b0e834d5e69a3c46a145992dc68cd30, type: 3}
+      cardName: Reading a Book
+    - cardSprite: {fileID: 21300000, guid: 255c944fa10f31f4e813c46e8d481d61, type: 3}
+      cardName: Studying
+    - cardSprite: {fileID: 21300000, guid: 4f548066ec59d2f4d9c37328d743a088, type: 3}
+      cardName: Playing Outside
+    missingIndex: 2
+    wrongOptions:
+    - cardSprite: {fileID: 21300000, guid: 94b14b06ee8194b46a8514e4afb9c3d7, type: 3}
+      cardName: Eating
+    - cardSprite: {fileID: 21300000, guid: b938a04fd198a0341aca03686f1331fe, type: 3}
+      cardName: Sleeping
+    headingText: What comes after studying in the day?
+  - sequence:
+    - cardSprite: {fileID: 21300000, guid: 94b14b06ee8194b46a8514e4afb9c3d7, type: 3}
+      cardName: Eating Dinner
+    - cardSprite: {fileID: 21300000, guid: 18be254871c92fc4b9e7093839556add, type: 3}
+      cardName: Brushing Teeth
+    - cardSprite: {fileID: 21300000, guid: b938a04fd198a0341aca03686f1331fe, type: 3}
+      cardName: Sleeping
+    missingIndex: 1
+    wrongOptions:
+    - cardSprite: {fileID: 21300000, guid: aa29d2079d950cc42bd039aff39aed08, type: 3}
+      cardName: Playing
+    - cardSprite: {fileID: 21300000, guid: 9eef3d5c4964a4d43ab3a2034d6922b0, type: 3}
+      cardName: Waking Up
+    headingText: What do we do just before sleeping?

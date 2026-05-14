@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: Checkerboard
+  m_EditorClassIdentifier: 
+  LessonName: Crosses
+  OnAllLessonFinisedScene: 7
+  LessonItems:
+  - {fileID: 11400000, guid: f425cdbd59d8a4a439a12b6887ba8ac8, type: 2}
+  - {fileID: 11400000, guid: 90468e370facbcb4e9ba0ce429f1898d, type: 2}
+  - {fileID: 11400000, guid: bd43894d037a237489c7cf89291bc0ca, type: 2}
+  - {fileID: 11400000, guid: 3902d9905b7938e4b95dd8dc3c2ed685, type: 2}

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: Women'sDay
+  m_EditorClassIdentifier: Assembly-CSharp::LessonSO
+  m_currentIndex: 8
+  LessonName: Womens Day
+  OnAllLessonFinisedScene: 28
+  LessonItems:
+  - {fileID: 11400000, guid: d99307004f3a5634ab6d2ce291f8492a, type: 2}
+  - {fileID: 11400000, guid: 67abe62b59e81a442bd837a7c32148f0, type: 2}
+  - {fileID: 11400000, guid: f5ced358c97fee142a76825535949ee3, type: 2}
+  - {fileID: 11400000, guid: ec064d551468f244eba4e6a23fd58886, type: 2}
+  - {fileID: 11400000, guid: e1143f8d0bc29ab44a9194a42a78f274, type: 2}
+  - {fileID: 11400000, guid: a0a7d06d6c579a64c966d9fc7007ceb3, type: 2}
+  - {fileID: 11400000, guid: 6822cbbf1c5b0654fb449928ca645356, type: 2}
+  - {fileID: 11400000, guid: 6b6e9bdc6fb67194db05d6ee99785aad, type: 2}

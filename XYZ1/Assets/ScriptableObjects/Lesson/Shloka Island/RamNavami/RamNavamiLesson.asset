@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: RamNavamiLesson
+  m_EditorClassIdentifier: Assembly-CSharp::LessonSO
+  m_currentIndex: 8
+  useFestivalLock: 0
+  festivalId: 
+  LessonName: Ram Navmi
+  OnAllLessonFinisedScene: 28
+  LessonItems:
+  - {fileID: 11400000, guid: 4ba2a6e4636adc842afc126e82a6f60b, type: 2}
+  - {fileID: 11400000, guid: 68daf5c23950e41488fa74dcaefb4d6a, type: 2}
+  - {fileID: 11400000, guid: 855d67233666b4148a14dfb1ceb3a3d1, type: 2}
+  - {fileID: 11400000, guid: 9c75e4ddb06f8384ba49967f6edb5941, type: 2}
+  - {fileID: 11400000, guid: d4fe0147274fbac44b315fd45dc86c52, type: 2}
+  - {fileID: 11400000, guid: 354904d1707a7184c981b8c1d97b0e22, type: 2}
+  - {fileID: 11400000, guid: 52d36d9b5f56657418a53eb7b722df93, type: 2}
+  - {fileID: 11400000, guid: 4bad0758fe6c5bf43a4b26ce8474606c, type: 2}

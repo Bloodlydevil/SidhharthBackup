@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 97069807210c82f4c8dfc3b7201bc51b
+timeCreated: 1548156245
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Lowercase/t-letter-shape.prefab
+  uploadId: 757176

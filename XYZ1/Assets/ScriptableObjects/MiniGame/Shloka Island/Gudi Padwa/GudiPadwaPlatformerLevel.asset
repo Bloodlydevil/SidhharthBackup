@@ -1,0 +1,276 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ac0fc5480d45b64da7274ed73874aa4, type: 3}
+  m_Name: GudiPadwaPlatformerLevel
+  m_EditorClassIdentifier: Assembly-CSharp::PlatformerLevelItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  playerSprite: {fileID: 8793639957104055765, guid: cb7435eb439729744b6d199f262e3661, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: 0d92c45e3f29aa14990c67e2eb643fac, type: 3}
+  backgroundMusic: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  idle: {fileID: 7400000, guid: 8b80b4b8d54f9b04da0ef7b765e8fc83, type: 2}
+  walk: {fileID: 7400000, guid: af83b5ce5066edb4ca159f94962ca61b, type: 2}
+  jump:
+  - {fileID: 7400000, guid: 5a8c203586bb32c43914e238144b5a68, type: 2}
+  - {fileID: 7400000, guid: b8bf5ecd2df21fe4483e6c76e6de7966, type: 2}
+  - {fileID: 7400000, guid: 4c4125e62cd5ca9458144b075e180e86, type: 2}
+  - {fileID: 7400000, guid: 6c287ded9701cfb47a8c91f5e461b3a1, type: 2}
+  - {fileID: 7400000, guid: 19e4666d2728a29419344f707498ced8, type: 2}
+  popUpMascot: {fileID: 21300000, guid: f476a39030148384696a1b59fcd47ecf, type: 3}
+  isFemale: 0
+  segments:
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5ae931633ea4c7440a2fce9f2ead80aa, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 0
+    groundSprite: {fileID: 21300000, guid: 5ae931633ea4c7440a2fce9f2ead80aa, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5ae931633ea4c7440a2fce9f2ead80aa, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: f476a39030148384696a1b59fcd47ecf, type: 3}
+    dialogueSequence:
+    - text: "Namaste! I\u2019m Octo. Today is Gudi Padwa, the start of the new year.
+        It celebrates new beginnings, hope, and victory of goodness."
+      audio: {fileID: 8300000, guid: ace4318b68b864f42ae9de764eccaa1f, type: 3}
+    - text: " Let\u2019s welcome the year with positivity and joy. Come, let\u2019s
+        celebrate Gudi Padwa!"
+      audio: {fileID: 8300000, guid: c2933618598a8e0459ad64dd097bc393, type: 3}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 5ae931633ea4c7440a2fce9f2ead80aa, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: f476a39030148384696a1b59fcd47ecf, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 2ed6e39ca8b93f3439683b84191aa765, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5ae931633ea4c7440a2fce9f2ead80aa, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: f476a39030148384696a1b59fcd47ecf, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 0}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 5ae931633ea4c7440a2fce9f2ead80aa, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: f476a39030148384696a1b59fcd47ecf, type: 3}
+    dialogueSequence:
+    - text: Children, today we are learning about a very special day called Gudi
+        Padwa, which marks the Maharashtrian New Year and reminds us of the beginning
+        of creation
+      audio: {fileID: 8300000, guid: 6a89b389ff24c8c48b58744224fe8fa8, type: 3}
+    - text: 'Ancient stories say that after a great cosmic flood, Lord Brahma began
+        creating the universe on this day. '
+      audio: {fileID: 8300000, guid: 9dff4e2dacc0e294b9db85ab073a5d97, type: 3}
+    - text: ' He created the earth, the sky, the oceans, plants, animals, and human
+        beings, and most importantly he created time so that days and seasons could
+        begin to move forward.'
+      audio: {fileID: 8300000, guid: 1270449edb227f941a2c3bfaafc0bdd5, type: 3}
+    - text: This moment is believed to mark the beginning of Satyug, the age of truth
+        and balance.
+      audio: {fileID: 8300000, guid: 01c78c0c9729afc46b58344af9e799aa, type: 3}
+    - text: Around this time every year, spring arrives and nature shows us the same
+        idea of renewal as trees grow fresh leaves and flowers bloom.
+      audio: {fileID: 8300000, guid: c30f77a357adfe54293f9a7baa63610c, type: 3}
+    - text: 'Families wake up early, clean their homes, and decorate with rangoli
+        to welcome the new year. '
+      audio: {fileID: 8300000, guid: efe39c6b76390a843ab8ecf6536cbaa4, type: 3}
+    - text: These actions remind us that every good beginning needs preparation,
+        discipline, and thoughtful habits
+      audio: {fileID: 8300000, guid: 84f066a3963a9a34b8143f08b1517f64, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: b3ac39ac5475584448e0141295a75405, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5ae931633ea4c7440a2fce9f2ead80aa, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: f476a39030148384696a1b59fcd47ecf, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 2388aa9972bdbab4190b4281e3421cb2, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 5ae931633ea4c7440a2fce9f2ead80aa, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: b7d3171f24c16404995e8db11e7c15b7, type: 3}
+    dialogueSequence:
+    - text: Children, another important story connected with Gudi Padwa is the return
+        of Lord Rama to Ayodhya
+      audio: {fileID: 8300000, guid: 7a277f33e8aa9714bbe1b865d0c0f76a, type: 3}
+    - text: ' After fourteen years of exile and after defeating the demon king Ravana,
+        Rama finally returned home victorious'
+      audio: {fileID: 8300000, guid: 4982f771f404fe4489503086f2865dd7, type: 3}
+    - text: ' The people of Ayodhya had waited for a long time and when he came back
+        they celebrated with great joy and relief.'
+      audio: {fileID: 8300000, guid: 08aab4d8de0c52f47885ac3e29e180ea, type: 3}
+    - text: 'They cleaned their homes, decorated their streets, and raised victory
+        flags outside their houses to show that goodness had won. '
+      audio: {fileID: 8300000, guid: 8f50d91ae23cd964bb9ab6d44672df56, type: 3}
+    - text: ' These victory flags are believed to be the origin of the Gudi that
+        people raise today.'
+      audio: {fileID: 8300000, guid: 3197a40ff15bdc74399aaef248374154, type: 3}
+    - text: 'A Gudi stands tall with a bright cloth, leaves, and a kalash on top,
+        symbolizing victory, hope, and prosperity. '
+      audio: {fileID: 8300000, guid: a5996c0d745b21540ab1491a4c615756, type: 3}
+    - text: This story teaches us that real victory does not come quickly. It comes
+        when we stay patient, honest, and committed to doing what is right even during
+        difficult times.
+      audio: {fileID: 8300000, guid: 6d0bd75549ccc3149933323db1cead47, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: aaf6680b072a2eb46b579a91f18a3894, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 2388aa9972bdbab4190b4281e3421cb2, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5ae931633ea4c7440a2fce9f2ead80aa, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: b7d3171f24c16404995e8db11e7c15b7, type: 3}
+    dialogueSequence: []
+    gifSprites:
+    - {fileID: 21300000, guid: aaf6680b072a2eb46b579a91f18a3894, type: 3}
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 6e4b60c77c6d2d1458a36be638b6082c, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 5ae931633ea4c7440a2fce9f2ead80aa, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 32138e8d555603f49954f8c2f889e1fc, type: 3}
+    dialogueSequence:
+    - text: 'Children, Gudi Padwa is not only connected to ancient stories but also
+        to real history and brave leaders. '
+      audio: {fileID: 8300000, guid: c2bdfc08a0261e04a984bdaea361696a, type: 3}
+    - text: ' One of the greatest leaders remembered during this time is Chhatrapati
+        Shivaji Maharaj. He lived in a period when many people faced unfair rule
+        and felt unsafe. '
+      audio: {fileID: 8300000, guid: c9c9c24a4c10592458fd3c0ea48afa8f, type: 3}
+    - text: 'Shivaji Maharaj believed that people deserved protection, dignity, and
+        freedom. '
+      audio: {fileID: 8300000, guid: 8d7c5948e0cef6f4d8333a39aff678d6, type: 3}
+    - text: From a young age he trained in warfare and strategy and carefully studied
+        the hills and forests where he built strong forts to protect his kingdom.
+      audio: {fileID: 8300000, guid: dedbc8385e7fb864f9b170af479260d5, type: 3}
+    - text: With courage and intelligent planning he led his people and gave them
+        confidence and hope.
+      audio: {fileID: 8300000, guid: 97582bbf3525d9b47b92a95bdd1578c7, type: 3}
+    - text: 'Some traditions also remember King Shalivahana, who defeated foreign
+        invaders and began a new era of stability. '
+      audio: {fileID: 8300000, guid: 920e15218b43d274b9351a40352a3e3b, type: 3}
+    - text: These leaders remind us that courage is not just about fighting battles
+        but about standing strong, protecting others, and making wise decisions during
+        difficult times.
+      audio: {fileID: 8300000, guid: f4944f32051a2bf4fb19c04627f73a31, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: 2ac1ad24a115446478631e12f352aab1, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 6e4b60c77c6d2d1458a36be638b6082c, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5ae931633ea4c7440a2fce9f2ead80aa, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 32138e8d555603f49954f8c2f889e1fc, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: bb432cbddd84b0f48b00b42c53c63bd4, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 5ae931633ea4c7440a2fce9f2ead80aa, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: f476a39030148384696a1b59fcd47ecf, type: 3}
+    dialogueSequence:
+    - text: Children, one of the most interesting traditions of Gudi Padwa is eating
+        a mixture made from neem leaves and jaggery.
+      audio: {fileID: 8300000, guid: ca9208b8a3047a0458b6faa185ef68ec, type: 3}
+    - text: ' Neem tastes bitter and represents the difficult experiences we face
+        in life, while jaggery tastes sweet and represents happiness and success.'
+      audio: {fileID: 8300000, guid: 6758ca65b4eebd145bae222e988a28b4, type: 3}
+    - text: By tasting both together at the beginning of the year, we remind ourselves
+        that life will always include both challenges and joyful moments, and we
+        should learn to accept them with balance
+      audio: {fileID: 8300000, guid: 7ed31e96b48309f4881f59c98633525c, type: 3}
+    - text: This festival also arrives during the harvest season when farmers finally
+        gather crops they have worked hard to grow for many months.
+      audio: {fileID: 8300000, guid: c050261865d8d6d47b90d8a7bde0d3f4, type: 3}
+    - text: 'Nature itself shows renewal as spring begins and new life appears everywhere. '
+      audio: {fileID: 8300000, guid: b16f35021865f2b479e7ab12a498f024, type: 3}
+    - text: When families raise the Gudi outside their homes, it stands as a symbol
+        of victory, hope, courage, and gratitude for the year ahead.
+      audio: {fileID: 8300000, guid: 7c1e42667197a6d46b471d79e79383c0, type: 3}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: bb432cbddd84b0f48b00b42c53c63bd4, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5ae931633ea4c7440a2fce9f2ead80aa, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: f476a39030148384696a1b59fcd47ecf, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: b9986cb151d78ea4aa8837e1fc559950, type: 2}
+  - type: 2
+    groundSprite: {fileID: 21300000, guid: 5ae931633ea4c7440a2fce9f2ead80aa, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: f476a39030148384696a1b59fcd47ecf, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: b9986cb151d78ea4aa8837e1fc559950, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 5ae931633ea4c7440a2fce9f2ead80aa, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: f476a39030148384696a1b59fcd47ecf, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: b9986cb151d78ea4aa8837e1fc559950, type: 2}

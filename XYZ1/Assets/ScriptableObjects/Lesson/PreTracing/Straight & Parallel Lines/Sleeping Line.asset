@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: Sleeping Line
+  m_EditorClassIdentifier: 
+  LessonName: Sleeping Line
+  OnAllLessonFinisedScene: 7
+  LessonItems:
+  - {fileID: 11400000, guid: 2f1a58bfaea5b6849891a9610a8ecdc5, type: 2}
+  - {fileID: 11400000, guid: c3bf9aa011553424d9b2fa583cf32b4f, type: 2}
+  - {fileID: 11400000, guid: 55885c044c8d6e44a8fad3fadd459cbf, type: 2}
+  - {fileID: 11400000, guid: 1db274c60d9a08f49b624085ca063290, type: 2}

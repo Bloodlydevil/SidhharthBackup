@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c0848a63f61feac44a496922bd6b5eba
+timeCreated: 1548002295
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Uppercase/Q-letter-shape.prefab
+  uploadId: 757176

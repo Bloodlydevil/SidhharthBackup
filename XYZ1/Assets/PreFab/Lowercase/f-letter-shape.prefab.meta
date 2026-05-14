@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 58eb32dc22515594b83926750b7a137e
+timeCreated: 1548071644
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Lowercase/f-letter-shape.prefab
+  uploadId: 757176

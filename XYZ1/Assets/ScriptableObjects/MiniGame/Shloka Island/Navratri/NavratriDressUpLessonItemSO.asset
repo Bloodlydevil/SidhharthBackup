@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e30e65757ab91346b599a241f1dd9d0, type: 3}
+  m_Name: NavratriDressUpLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::DressUpLessonItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  background: {fileID: 21300000, guid: 0baf35f7cdcc9c74aa5c7643cde3f8a2, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotQuestion: {fileID: 21300000, guid: d7713b91fc0c15440b2e3503c5ccad9f, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: c51540da3a73a6c42966e8e8de7f486c, type: 3}
+  headingText: Dress the boy up!
+  instructionText: Dress up the boy for Navratri
+  correctText: Keep Going!
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  instructionAudio: {fileID: 8300000, guid: 58c233a9fefea144eaec6c82be7c3cdc, type: 3}
+  correctAudio: {fileID: 8300000, guid: 56f7cb161a7b64646a21358633476d41, type: 3}
+  wrongAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  backgroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 0
+  isPlatformer: 1
+  sceneToLoad: 0
+  dressItems:
+  - itemType: 0
+    rightGridSprite: {fileID: 21300000, guid: 86720313e1a729c42b6cbd0b569d1779, type: 3}
+    characterSprite: {fileID: 21300000, guid: eb7d24db9f597574a997cc1c09f69ffb, type: 3}
+  - itemType: 1
+    rightGridSprite: {fileID: 21300000, guid: 08a0de9c86bfed7458a3a6d12ea019b4, type: 3}
+    characterSprite: {fileID: 21300000, guid: 59812f84f8d48a948a158a65bb3992e4, type: 3}
+  - itemType: 2
+    rightGridSprite: {fileID: 21300000, guid: f85de21519fc76e4f98c12365e290a7b, type: 3}
+    characterSprite: {fileID: 21300000, guid: 7efbef21585649141852f8f5eb8af97b, type: 3}
+  - itemType: 3
+    rightGridSprite: {fileID: 21300000, guid: 979ab1c83b6f5cf4a809733e9937d77d, type: 3}
+    characterSprite: {fileID: 21300000, guid: a6f641af33356754aa7300a6d8005401, type: 3}
+  - itemType: 4
+    rightGridSprite: {fileID: 21300000, guid: b324aa56dec99e34da4c082bf20b19d3, type: 3}
+    characterSprite: {fileID: 21300000, guid: 8012a1c4b2fb3e84d982f76acee4ab71, type: 3}
+  characterSprite: {fileID: 21300000, guid: 49a358879d13bfd42b338c6af7aa1f4f, type: 3}

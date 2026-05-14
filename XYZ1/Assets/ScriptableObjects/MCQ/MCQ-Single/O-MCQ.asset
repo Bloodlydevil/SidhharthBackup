@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47b65ed31d87aa641b7cfab4372fa86b, type: 3}
+  m_Name: O-MCQ
+  m_EditorClassIdentifier: 
+  NameID: O
+  Question:
+  - Text: O is for ?
+    Audio: {fileID: 8300000, guid: 9660628ac9cf8914493f3e87ef20fd72, type: 3}
+  - Text: Can you find the word that starts with O ?
+    Audio: {fileID: 8300000, guid: b82945c39055e9f409cbfe23a5bdf05f, type: 3}
+  - Text: Tap the one that starts with letter O .
+    Audio: {fileID: 8300000, guid: f780737d9278b5745923bfb41860e53f, type: 3}
+  Options:
+  - optionText: Laddo
+    optionImage: {fileID: 21300000, guid: 0b947cdd91aa1d944983c2f0beb8af31, type: 3}
+    AudioClip: {fileID: 8300000, guid: b08473a858337514f83eecbba682e1ee, type: 3}
+  - optionText: Mandir
+    optionImage: {fileID: 21300000, guid: a72b106dae6ec084090ec780795fd812, type: 3}
+    AudioClip: {fileID: 8300000, guid: 031912424a43f334d8cc47ce48d0f49c, type: 3}
+  - optionText: Namaste
+    optionImage: {fileID: 21300000, guid: 7faf7437668ee9f49a53c32242750170, type: 3}
+    AudioClip: {fileID: 8300000, guid: 4d1bebba11a47554d85aaea790afbd1d, type: 3}
+  - optionText: Om
+    optionImage: {fileID: 21300000, guid: 7e63bd1135a286b47967f6041d8997f0, type: 3}
+    AudioClip: {fileID: 8300000, guid: e1403ad90cb371246be5995f2ee18e4d, type: 3}
+  - optionText: Peacock
+    optionImage: {fileID: 21300000, guid: 07de4f2e577e8994497e2706ba023efd, type: 3}
+    AudioClip: {fileID: 8300000, guid: e82af3d1dd84ff2488addd472cd3e07b, type: 3}
+  CorrectOptionIndex: 3

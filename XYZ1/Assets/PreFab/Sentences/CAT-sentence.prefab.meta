@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: fda951fe3d47ba14a948cdecdcfaf4c4
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Sentences/CAT-sentence.prefab
+  uploadId: 757176

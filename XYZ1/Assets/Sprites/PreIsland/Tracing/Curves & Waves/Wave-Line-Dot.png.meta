@@ -1,0 +1,2353 @@
+fileFormatVersion: 2
+guid: 1a3b3bdb67a8e0440a0af703a52a79e1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7956049234688174665
+    second: Wave-Line-Dot_0
+  - first:
+      213: 5164638881914290468
+    second: Wave-Line-Dot_1
+  - first:
+      213: -5812333415151580877
+    second: Wave-Line-Dot_2
+  - first:
+      213: 1750850330402499915
+    second: Wave-Line-Dot_3
+  - first:
+      213: 8626174962122805436
+    second: Wave-Line-Dot_4
+  - first:
+      213: 2166009791167450591
+    second: Wave-Line-Dot_5
+  - first:
+      213: -5979083345407469051
+    second: Wave-Line-Dot_6
+  - first:
+      213: -7830098030930882022
+    second: Wave-Line-Dot_7
+  - first:
+      213: 4013444892056817597
+    second: Wave-Line-Dot_8
+  - first:
+      213: -6266765664656435521
+    second: Wave-Line-Dot_9
+  - first:
+      213: 2861381067968521862
+    second: Wave-Line-Dot_10
+  - first:
+      213: 4055627779520515851
+    second: Wave-Line-Dot_11
+  - first:
+      213: 467524397444448956
+    second: Wave-Line-Dot_12
+  - first:
+      213: 2528027691262134396
+    second: Wave-Line-Dot_13
+  - first:
+      213: -8326873832728548846
+    second: Wave-Line-Dot_14
+  - first:
+      213: -2653774669126744937
+    second: Wave-Line-Dot_15
+  - first:
+      213: -1900406531022726314
+    second: Wave-Line-Dot_16
+  - first:
+      213: 3433387868204563491
+    second: Wave-Line-Dot_17
+  - first:
+      213: -5981547426990416211
+    second: Wave-Line-Dot_18
+  - first:
+      213: 7174861583251173197
+    second: Wave-Line-Dot_19
+  - first:
+      213: 8496845489420773970
+    second: Wave-Line-Dot_20
+  - first:
+      213: -7176373542182714626
+    second: Wave-Line-Dot_21
+  - first:
+      213: 6104328088465813644
+    second: Wave-Line-Dot_22
+  - first:
+      213: 6167335318839404985
+    second: Wave-Line-Dot_23
+  - first:
+      213: -6223835164573024772
+    second: Wave-Line-Dot_24
+  - first:
+      213: 1689181833951184029
+    second: Wave-Line-Dot_25
+  - first:
+      213: -5678793306638993333
+    second: Wave-Line-Dot_26
+  - first:
+      213: 297192886912634042
+    second: Wave-Line-Dot_27
+  - first:
+      213: 887006851592308904
+    second: Wave-Line-Dot_28
+  - first:
+      213: 8402499042839877122
+    second: Wave-Line-Dot_29
+  - first:
+      213: 6241797911632450554
+    second: Wave-Line-Dot_30
+  - first:
+      213: 3751689644235043312
+    second: Wave-Line-Dot_31
+  - first:
+      213: 3320517228633446797
+    second: Wave-Line-Dot_32
+  - first:
+      213: 629269518281125156
+    second: Wave-Line-Dot_33
+  - first:
+      213: -1212610024944181607
+    second: Wave-Line-Dot_34
+  - first:
+      213: -5997131246169457384
+    second: Wave-Line-Dot_35
+  - first:
+      213: 5858245265573893113
+    second: Wave-Line-Dot_36
+  - first:
+      213: 5518112383056160332
+    second: Wave-Line-Dot_37
+  - first:
+      213: 7108794234700672452
+    second: Wave-Line-Dot_38
+  - first:
+      213: 7941123374266156046
+    second: Wave-Line-Dot_39
+  - first:
+      213: -285202035584898211
+    second: Wave-Line-Dot_40
+  - first:
+      213: -3530553160815044125
+    second: Wave-Line-Dot_41
+  - first:
+      213: 3829237761387456157
+    second: Wave-Line-Dot_42
+  - first:
+      213: -5747065523380968554
+    second: Wave-Line-Dot_43
+  - first:
+      213: -5291001214500172756
+    second: Wave-Line-Dot_44
+  - first:
+      213: 5936984273264740557
+    second: Wave-Line-Dot_45
+  - first:
+      213: 1253668620362534284
+    second: Wave-Line-Dot_46
+  - first:
+      213: 3154322339977799892
+    second: Wave-Line-Dot_47
+  - first:
+      213: 1075292471508718920
+    second: Wave-Line-Dot_48
+  - first:
+      213: 6512461156055534495
+    second: Wave-Line-Dot_49
+  - first:
+      213: -1281407714071993788
+    second: Wave-Line-Dot_50
+  - first:
+      213: 6293634215908701211
+    second: Wave-Line-Dot_51
+  - first:
+      213: 1839887896425418576
+    second: Wave-Line-Dot_52
+  - first:
+      213: -7473782700638800982
+    second: Wave-Line-Dot_53
+  - first:
+      213: -2295046685733734310
+    second: Wave-Line-Dot_54
+  - first:
+      213: 6523478016196292104
+    second: Wave-Line-Dot_55
+  - first:
+      213: -1250330908075411370
+    second: Wave-Line-Dot_56
+  - first:
+      213: -7997988220381771841
+    second: Wave-Line-Dot_57
+  - first:
+      213: 5253638483279709679
+    second: Wave-Line-Dot_58
+  - first:
+      213: 7430417626210324434
+    second: Wave-Line-Dot_59
+  - first:
+      213: 6329300619295512634
+    second: Wave-Line-Dot_60
+  - first:
+      213: 6289284239480480664
+    second: Wave-Line-Dot_61
+  - first:
+      213: -1039442891837594715
+    second: Wave-Line-Dot_62
+  - first:
+      213: -4846809946025418995
+    second: Wave-Line-Dot_63
+  - first:
+      213: 4325674406837632413
+    second: Wave-Line-Dot_64
+  - first:
+      213: -380504656542470678
+    second: Wave-Line-Dot_65
+  - first:
+      213: 718851310220360794
+    second: Wave-Line-Dot_66
+  - first:
+      213: -941170053151903153
+    second: Wave-Line-Dot_67
+  - first:
+      213: 8696904992672150048
+    second: Wave-Line-Dot_68
+  - first:
+      213: 2710221915291145374
+    second: Wave-Line-Dot_69
+  - first:
+      213: 3363574794903172682
+    second: Wave-Line-Dot_70
+  - first:
+      213: -5415081435954509683
+    second: Wave-Line-Dot_71
+  - first:
+      213: -3389985023767717577
+    second: Wave-Line-Dot_72
+  - first:
+      213: 6292907697748476689
+    second: Wave-Line-Dot_73
+  - first:
+      213: -270985092991208034
+    second: Wave-Line-Dot_74
+  - first:
+      213: -1506949621121771517
+    second: Wave-Line-Dot_75
+  - first:
+      213: -5124264493917866028
+    second: Wave-Line-Dot_76
+  - first:
+      213: -8828022193960215202
+    second: Wave-Line-Dot_77
+  - first:
+      213: 7136389270819335090
+    second: Wave-Line-Dot_78
+  - first:
+      213: 6020101975263912645
+    second: Wave-Line-Dot_79
+  - first:
+      213: -965927645854399591
+    second: Wave-Line-Dot_80
+  - first:
+      213: 7675766324904469290
+    second: Wave-Line-Dot_81
+  - first:
+      213: -6650556373832522170
+    second: Wave-Line-Dot_82
+  - first:
+      213: -6721265707062273120
+    second: Wave-Line-Dot_83
+  - first:
+      213: -7233583956357401191
+    second: Wave-Line-Dot_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 1
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wave-Line-Dot_0
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 736
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a6b1140a0996e60800000000000000
+      internalID: 7956049234688174665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_1
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 745
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4210cad13bb7ca740800000000000000
+      internalID: 5164638881914290468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_2
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 736
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339c1c1dd81765fa0800000000000000
+      internalID: -5812333415151580877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_3
+      rect:
+        serializedVersion: 2
+        x: 1911
+        y: 731
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d248e59154c4810800000000000000
+      internalID: 1750850330402499915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_4
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 740
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb0d2b3bc6456b770800000000000000
+      internalID: 8626174962122805436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_5
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 731
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddcd86dd663f0e10800000000000000
+      internalID: 2166009791167450591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_6
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 704
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a988a3067060da0800000000000000
+      internalID: -5979083345407469051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_7
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 722
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1211e59357e55390800000000000000
+      internalID: -7830098030930882022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_8
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 722
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbf07ac7dde92b730800000000000000
+      internalID: 4013444892056817597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_9
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 704
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6d98ba4d9f709a0800000000000000
+      internalID: -6266765664656435521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_10
+      rect:
+        serializedVersion: 2
+        x: 1874
+        y: 717
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686aa4bcbeaa5b720800000000000000
+      internalID: 2861381067968521862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_11
+      rect:
+        serializedVersion: 2
+        x: 2023
+        y: 717
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0fc6835afb784830800000000000000
+      internalID: 4055627779520515851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_12
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 682
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2418166fafc7600800000000000000
+      internalID: 467524397444448956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_13
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 683
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78c7088acb551320800000000000000
+      internalID: 2528027691262134396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_14
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 698
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a28b6ed50017c80800000000000000
+      internalID: -8326873832728548846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_15
+      rect:
+        serializedVersion: 2
+        x: 2058
+        y: 699
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79445ccaff5eb2bd0800000000000000
+      internalID: -2653774669126744937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_16
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 678
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65bde8d245660a5e0800000000000000
+      internalID: -1900406531022726314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_17
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 657
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32cf7744318d5af20800000000000000
+      internalID: 3433387868204563491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_18
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 659
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae95178e464dfca0800000000000000
+      internalID: -5981547426990416211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_19
+      rect:
+        serializedVersion: 2
+        x: 1808
+        y: 676
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f684e889a329360800000000000000
+      internalID: 7174861583251173197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_20
+      rect:
+        serializedVersion: 2
+        x: 2122
+        y: 654
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a2e4454fbdae570800000000000000
+      internalID: 8496845489420773970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_21
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 631
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef200b21946686c90800000000000000
+      internalID: -7176373542182714626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_22
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 633
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80b179ed0ee6b450800000000000000
+      internalID: 6104328088465813644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_23
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 652
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9a42aebc6c69550800000000000000
+      internalID: 6167335318839404985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_24
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 605
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfd3a03a4ee70a9a0800000000000000
+      internalID: -6223835164573024772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_25
+      rect:
+        serializedVersion: 2
+        x: 1749
+        y: 626
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9404b5aded217710800000000000000
+      internalID: 1689181833951184029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_26
+      rect:
+        serializedVersion: 2
+        x: 2151
+        y: 628
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48baec339fd031b0800000000000000
+      internalID: -5678793306638993333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_27
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 603
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc43362b57df1400800000000000000
+      internalID: 297192886912634042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_28
+      rect:
+        serializedVersion: 2
+        x: 1722
+        y: 597
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a84f7e28084f4c00800000000000000
+      internalID: 887006851592308904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_29
+      rect:
+        serializedVersion: 2
+        x: 2179
+        y: 600
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206d7027c5cab9470800000000000000
+      internalID: 8402499042839877122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_30
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 573
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af390a251225f9650800000000000000
+      internalID: 6241797911632450554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_31
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 576
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f13428aadda01430800000000000000
+      internalID: 3751689644235043312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_32
+      rect:
+        serializedVersion: 2
+        x: 1697
+        y: 568
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89d24b93d8d41e20800000000000000
+      internalID: 3320517228633446797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_33
+      rect:
+        serializedVersion: 2
+        x: 2205
+        y: 571
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42da029fa4d9bb800800000000000000
+      internalID: 629269518281125156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_34
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 543
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99edf146b91fb2fe0800000000000000
+      internalID: -1212610024944181607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_35
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 546
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d7ca0e7e8e5cca0800000000000000
+      internalID: -5997131246169457384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_36
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 538
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f355add70bac4150800000000000000
+      internalID: 5858245265573893113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_37
+      rect:
+        serializedVersion: 2
+        x: 2230
+        y: 541
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c462fb6e9f5449c40800000000000000
+      internalID: 5518112383056160332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_38
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 512
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cdada441b287a260800000000000000
+      internalID: 7108794234700672452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_39
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 515
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e048fa092a9843e60800000000000000
+      internalID: 7941123374266156046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_40
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 506
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b6ebb7242ca0cf0800000000000000
+      internalID: -285202035584898211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_41
+      rect:
+        serializedVersion: 2
+        x: 2253
+        y: 509
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e99cfc1b94f00fc0800000000000000
+      internalID: -3530553160815044125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_42
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 480
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96e200b47f242530800000000000000
+      internalID: 3829237761387456157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_43
+      rect:
+        serializedVersion: 2
+        x: 759
+        y: 483
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693abf11b525e30b0800000000000000
+      internalID: -5747065523380968554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_44
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 474
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c8e87ad669296b0800000000000000
+      internalID: -5291001214500172756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_45
+      rect:
+        serializedVersion: 2
+        x: 2276
+        y: 477
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc88605bdb7646250800000000000000
+      internalID: 5936984273264740557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_46
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 447
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d43cec7fce56110800000000000000
+      internalID: 1253668620362534284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_47
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 451
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8a475b47766cb20800000000000000
+      internalID: 3154322339977799892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_48
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 442
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845dde14ec43cee00800000000000000
+      internalID: 1075292471508718920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_49
+      rect:
+        serializedVersion: 2
+        x: 2297
+        y: 445
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b483cbae8e06a50800000000000000
+      internalID: 6512461156055534495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_50
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 414
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4422b462976873ee0800000000000000
+      internalID: -1281407714071993788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_51
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 417
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b147b7969fa775750800000000000000
+      internalID: 6293634215908701211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_52
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 384
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f4afc2b48988910800000000000000
+      internalID: 1839887896425418576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_53
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 349
+        width: 59
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3f6f74b3ac74890800000000000000
+      internalID: -7473782700638800982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_54
+      rect:
+        serializedVersion: 2
+        x: 2318
+        y: 412
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5837e1f23b5620e0800000000000000
+      internalID: -2295046685733734310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_55
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 380
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e237f51bc088a50800000000000000
+      internalID: 6523478016196292104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_56
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 358
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6583974e9aee5aee0800000000000000
+      internalID: -1250330908075411370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_57
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 378
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7c266b610710190800000000000000
+      internalID: -7997988220381771841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_58
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 355
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe585369d5ca8e840800000000000000
+      internalID: 5253638483279709679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_59
+      rect:
+        serializedVersion: 2
+        x: 2357
+        y: 353
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df411786752e1760800000000000000
+      internalID: 7430417626210324434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_60
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 326
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38d4c1116136d750800000000000000
+      internalID: 6329300619295512634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_61
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 326
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89362b991b6084750800000000000000
+      internalID: 6289284239480480664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_62
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 294
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a327b372382391f0800000000000000
+      internalID: -1039442891837594715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_63
+      rect:
+        serializedVersion: 2
+        x: 1517
+        y: 294
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f1359980cacbcb0800000000000000
+      internalID: -4846809946025418995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_64
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 262
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d3e8164f1e70c30800000000000000
+      internalID: 4325674406837632413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_65
+      rect:
+        serializedVersion: 2
+        x: 1495
+        y: 262
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed6767e70d28baf0800000000000000
+      internalID: -380504656542470678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_66
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 231
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c3200457fd9f900800000000000000
+      internalID: 718851310220360794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_67
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 231
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4235acb2da40f2f0800000000000000
+      internalID: -941170053151903153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_68
+      rect:
+        serializedVersion: 2
+        x: 943
+        y: 200
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0227b8d330d91b870800000000000000
+      internalID: 8696904992672150048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_69
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 200
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94586bf874ac9520800000000000000
+      internalID: 2710221915291145374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_70
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 171
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4639a97471ddae20800000000000000
+      internalID: 3363574794903172682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_71
+      rect:
+        serializedVersion: 2
+        x: 1422
+        y: 171
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d888e14df14c9d4b0800000000000000
+      internalID: -5415081435954509683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_72
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 143
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7395e60f49a54f0d0800000000000000
+      internalID: -3389985023767717577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_73
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 143
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1138e98b536e45750800000000000000
+      internalID: 6292907697748476689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_74
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 117
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9535d06e744d3cf0800000000000000
+      internalID: -270985092991208034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_75
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 117
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30890a2cd4d361be0800000000000000
+      internalID: -1506949621121771517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_76
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 94
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7f0e0a794f2e8b0800000000000000
+      internalID: -5124264493917866028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_77
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 73
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d9cb366909c7580800000000000000
+      internalID: -8828022193960215202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_78
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 73
+        width: 25
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb681a4b3c890360800000000000000
+      internalID: 7136389270819335090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_79
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 94
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c2ab33c9d2bb8350800000000000000
+      internalID: 6020101975263912645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_80
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 56
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9938e1e7ce55892f0800000000000000
+      internalID: -965927645854399591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_81
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 44
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2326d6fdccc58a60800000000000000
+      internalID: 7675766324904469290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_82
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 44
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646a003d63a74b3a0800000000000000
+      internalID: -6650556373832522170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_83
+      rect:
+        serializedVersion: 2
+        x: 1269
+        y: 56
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abd981437449b2a0800000000000000
+      internalID: -6721265707062273120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wave-Line-Dot_84
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 38
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9953a5487b52d9b90800000000000000
+      internalID: -7233583956357401191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wave-Line-Dot_0: 7956049234688174665
+      Wave-Line-Dot_1: 5164638881914290468
+      Wave-Line-Dot_10: 2861381067968521862
+      Wave-Line-Dot_11: 4055627779520515851
+      Wave-Line-Dot_12: 467524397444448956
+      Wave-Line-Dot_13: 2528027691262134396
+      Wave-Line-Dot_14: -8326873832728548846
+      Wave-Line-Dot_15: -2653774669126744937
+      Wave-Line-Dot_16: -1900406531022726314
+      Wave-Line-Dot_17: 3433387868204563491
+      Wave-Line-Dot_18: -5981547426990416211
+      Wave-Line-Dot_19: 7174861583251173197
+      Wave-Line-Dot_2: -5812333415151580877
+      Wave-Line-Dot_20: 8496845489420773970
+      Wave-Line-Dot_21: -7176373542182714626
+      Wave-Line-Dot_22: 6104328088465813644
+      Wave-Line-Dot_23: 6167335318839404985
+      Wave-Line-Dot_24: -6223835164573024772
+      Wave-Line-Dot_25: 1689181833951184029
+      Wave-Line-Dot_26: -5678793306638993333
+      Wave-Line-Dot_27: 297192886912634042
+      Wave-Line-Dot_28: 887006851592308904
+      Wave-Line-Dot_29: 8402499042839877122
+      Wave-Line-Dot_3: 1750850330402499915
+      Wave-Line-Dot_30: 6241797911632450554
+      Wave-Line-Dot_31: 3751689644235043312
+      Wave-Line-Dot_32: 3320517228633446797
+      Wave-Line-Dot_33: 629269518281125156
+      Wave-Line-Dot_34: -1212610024944181607
+      Wave-Line-Dot_35: -5997131246169457384
+      Wave-Line-Dot_36: 5858245265573893113
+      Wave-Line-Dot_37: 5518112383056160332
+      Wave-Line-Dot_38: 7108794234700672452
+      Wave-Line-Dot_39: 7941123374266156046
+      Wave-Line-Dot_4: 8626174962122805436
+      Wave-Line-Dot_40: -285202035584898211
+      Wave-Line-Dot_41: -3530553160815044125
+      Wave-Line-Dot_42: 3829237761387456157
+      Wave-Line-Dot_43: -5747065523380968554
+      Wave-Line-Dot_44: -5291001214500172756
+      Wave-Line-Dot_45: 5936984273264740557
+      Wave-Line-Dot_46: 1253668620362534284
+      Wave-Line-Dot_47: 3154322339977799892
+      Wave-Line-Dot_48: 1075292471508718920
+      Wave-Line-Dot_49: 6512461156055534495
+      Wave-Line-Dot_5: 2166009791167450591
+      Wave-Line-Dot_50: -1281407714071993788
+      Wave-Line-Dot_51: 6293634215908701211
+      Wave-Line-Dot_52: 1839887896425418576
+      Wave-Line-Dot_53: -7473782700638800982
+      Wave-Line-Dot_54: -2295046685733734310
+      Wave-Line-Dot_55: 6523478016196292104
+      Wave-Line-Dot_56: -1250330908075411370
+      Wave-Line-Dot_57: -7997988220381771841
+      Wave-Line-Dot_58: 5253638483279709679
+      Wave-Line-Dot_59: 7430417626210324434
+      Wave-Line-Dot_6: -5979083345407469051
+      Wave-Line-Dot_60: 6329300619295512634
+      Wave-Line-Dot_61: 6289284239480480664
+      Wave-Line-Dot_62: -1039442891837594715
+      Wave-Line-Dot_63: -4846809946025418995
+      Wave-Line-Dot_64: 4325674406837632413
+      Wave-Line-Dot_65: -380504656542470678
+      Wave-Line-Dot_66: 718851310220360794
+      Wave-Line-Dot_67: -941170053151903153
+      Wave-Line-Dot_68: 8696904992672150048
+      Wave-Line-Dot_69: 2710221915291145374
+      Wave-Line-Dot_7: -7830098030930882022
+      Wave-Line-Dot_70: 3363574794903172682
+      Wave-Line-Dot_71: -5415081435954509683
+      Wave-Line-Dot_72: -3389985023767717577
+      Wave-Line-Dot_73: 6292907697748476689
+      Wave-Line-Dot_74: -270985092991208034
+      Wave-Line-Dot_75: -1506949621121771517
+      Wave-Line-Dot_76: -5124264493917866028
+      Wave-Line-Dot_77: -8828022193960215202
+      Wave-Line-Dot_78: 7136389270819335090
+      Wave-Line-Dot_79: 6020101975263912645
+      Wave-Line-Dot_8: 4013444892056817597
+      Wave-Line-Dot_80: -965927645854399591
+      Wave-Line-Dot_81: 7675766324904469290
+      Wave-Line-Dot_82: -6650556373832522170
+      Wave-Line-Dot_83: -6721265707062273120
+      Wave-Line-Dot_84: -7233583956357401191
+      Wave-Line-Dot_9: -6266765664656435521
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

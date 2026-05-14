@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 587d7aeaaaa5e1a4f8e93fccdb61d2fb, type: 3}
+  m_Name: OmStartAudioItem
+  m_EditorClassIdentifier: Assembly-CSharp::TextAudioLessonItemSO
+  transiton: 1
+  Sprite: {fileID: 21300000, guid: a1d3f32d813bd8f4eb1f932eedbace4d, type: 3}
+  Background: {fileID: 21300000, guid: 683a947d39487014f9ad3cb7a9811612, type: 3}
+  DisplayName: Om Island
+  TextContent: "Namaste! I am Octo Shiva! Today we are going to learn a very special
+    shloka:\L \u0950 \u0928\u092E\u0903 \u0936\u093F\u0935\u093E\u092F.\nI will show
+    you what it means, how to say it, and how to chant it with confidence.\nCome,
+    let\u2019s begin our Shiva shloka adventure!"
+  AudioClip: {fileID: 8300000, guid: fd755036b97e9c441bbc5639e3a35a7f, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  isUsingBackButton: 0
+  displayFont: {fileID: 11400000, guid: 361f3c47092107343b6f8fd644387dba, type: 2}
+  backwardSkip: 0

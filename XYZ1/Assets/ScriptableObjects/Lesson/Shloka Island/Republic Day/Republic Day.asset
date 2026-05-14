@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: Republic Day
+  m_EditorClassIdentifier: Assembly-CSharp::LessonSO
+  LessonName: Republic Day
+  OnAllLessonFinisedScene: 28
+  LessonItems:
+  - {fileID: 11400000, guid: 4ca48ade1f093ef4d8921a0c59cbf433, type: 2}
+  - {fileID: 11400000, guid: 0bc1422d26631e64185309e54f05a527, type: 2}
+  - {fileID: 11400000, guid: d0c35ca9173fc534f98e4b0ba9af0810, type: 2}
+  - {fileID: 11400000, guid: 87d550fea256f7f43a37c16811901dc9, type: 2}
+  - {fileID: 11400000, guid: beaff8b472d617d49b8e2164778459f7, type: 2}
+  - {fileID: 11400000, guid: 9bff0b1b89a680e4582f47fc2ca748c6, type: 2}
+  - {fileID: 11400000, guid: fe92df7c4397a424dabfc33d1734875e, type: 2}
+  - {fileID: 11400000, guid: ec022607d55685c4188e2ad5067a1e98, type: 2}
+  - {fileID: 11400000, guid: 610ce59602204e84ebc41bf7dd3350fd, type: 2}
+  - {fileID: 11400000, guid: c1367762389114b4b89889e9b65a9f1c, type: 2}
+  - {fileID: 11400000, guid: 81a29d111d71c3c43b61e4670c5967e7, type: 2}
+  - {fileID: 11400000, guid: f0acbfff2813d064babf8554a9326a34, type: 2}
+  - {fileID: 11400000, guid: 9d655bffa90a43343914a3be30cf003e, type: 2}
+  - {fileID: 11400000, guid: c7f7438d21304214db6431748d1b39b1, type: 2}
+  - {fileID: 11400000, guid: de9f3cedd4fe2c949bfe132a33278af3, type: 2}

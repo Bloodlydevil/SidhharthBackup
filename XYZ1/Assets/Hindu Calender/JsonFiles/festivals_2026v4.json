@@ -1,0 +1,971 @@
+{
+  "year": 2026,
+  "festivals": [
+    {
+      "id":"1",
+      "name": "Pausha Purnima",
+      "date": "2026-01-03",
+      "description": "A full moon day to take a holy bath and feel fresh for the coming month.",
+      "region": "Pan India"
+    },
+    {
+      "id":"2",
+      "name": "Sakat Chauth",
+      "date": "2026-01-06",
+      "description": "A day for Lord Ganesha. Moms fast to pray that their children stay safe and happy.",
+      "region": "North India"
+    },
+    {
+      "id":"3",
+      "name": "Makara Sankranti",
+      "date": "2026-01-14",
+      "description": "The kite festival! We celebrate the sun moving North and eat yummy sesame sweets.",
+      "region": "Pan India"
+    },
+    {
+      "id":"4",
+      "name": "Pongal",
+      "date": "2026-01-14",
+      "description": "A big harvest party in South India where people cook a sweet rice dish called Pongal to thank nature.",
+      "region": "South India"
+    },
+    {
+      "id":"5",
+      "name": "Shattila Ekadashi",
+      "date": "2026-01-14",
+      "description": "A fasting day where people use sesame seeds (til) in six different ways for good luck.",
+      "region": "Pan India"
+    },
+    {
+      "id":"6",
+      "name": "Mauni Amavas",
+      "date": "2026-01-18",
+      "description": "A day of silence. People try not to speak to calm their minds and find inner peace.",
+      "region": "North India"
+    },
+    {
+      "id":"7",
+      "name": "Vasant Panchami",
+      "date": "2026-01-23",
+      "description": "The birthday of Goddess Saraswati (books and music). We wear yellow because it’s the color of spring!",
+      "region": "Pan India"
+    },
+    {
+      "id":"8",
+      "name": "Ratha Saptami",
+      "date": "2026-01-25",
+      "description": "The Sun God's birthday! We imagine him riding a golden chariot pulled by seven horses.",
+      "region": "Pan India"
+    },
+    {
+      "id":"9",
+      "name": "Bhishma Ashtami",
+      "date": "2026-01-26",
+      "description": "A day remembering Bhishma Pitamah from the Mahabharata story, a great warrior.",
+      "region": "Pan India"
+    },
+    {
+      "id":"10",
+      "name": "Jaya Ekadashi",
+      "date": "2026-01-29",
+      "description": "A holy fasting day that is believed to wash away past mistakes.",
+      "region": "Pan India"
+    },
+    {
+      "id":"11",
+      "name": "Magha Purnima",
+      "date": "2026-02-01",
+      "description": "A very special full moon for bathing in holy rivers and giving gifts to the poor.",
+      "region": "Pan India"
+    },
+    {
+      "id":"12",
+      "name": "Kumbha Sankranti",
+      "date": "2026-02-13",
+      "description": "The moment the Sun moves into the Aquarius sign. It’s a time for prayer.",
+      "region": "Pan India"
+    },
+    {
+      "id":"13",
+      "name": "Vijaya Ekadashi",
+      "date": "2026-02-13",
+      "description": "'Vijaya' means victory. People fast on this day to succeed in difficult tasks.",
+      "region": "Pan India"
+    },
+    {
+      "id":"14",
+      "name": "Maha Shivaratri",
+      "date": "2026-02-15",
+      "description": "Lord Shiva's biggest night! We stay awake, chant 'Om Namah Shivaya,' and offer milk to him.",
+      "region": "Pan India"
+    },
+    {
+      "id":"15",
+      "name": "Surya Grahan *Valayakara",
+      "date": "2026-02-17",
+      "description": "An Annular Solar Eclipse. This is when the moon covers the center of the sun, leaving a 'ring of fire' visible.",
+      "region": "Pan India"
+    },
+    {
+      "id":"16",
+      "name": "Amalaki Ekadashi",
+      "date": "2026-02-27",
+      "description": "We worship the Amla tree (Indian Gooseberry) because it is considered very healthy and sacred.",
+      "region": "Pan India"
+    },
+    {
+      "id":"17",
+      "name": "Chhoti Holi",
+      "date": "2026-03-03",
+      "description": "The night before the color festival where a bonfire is lit to burn away evil energy.",
+      "region": "North India"
+    },
+    {
+      "id":"18",
+      "name": "Holika Dahan",
+      "date": "2026-03-03",
+      "description": "The celebration of the boy Prahlada being saved from the fire while the demoness Holika burned.",
+      "region": "North India"
+    },
+    {
+      "id":"19",
+      "name": "Chandra Grahan *Purna",
+      "date": "2026-03-03",
+      "description": "A Total Lunar Eclipse. The moon passes through Earth's shadow and might look reddish!",
+      "region": "Pan India"
+    },
+    {
+      "id":"20",
+      "name": "Phalguna Purnima",
+      "date": "2026-03-03",
+      "description": "The last full moon of the Hindu year, coinciding with Holi celebrations.",
+      "region": "Pan India"
+    },
+    {
+      "id":"21",
+      "name": "Holi",
+      "date": "2026-03-04",
+      "description": "The festival of colors! We throw powder and water at friends to say hello to Spring.",
+      "region": "Pan India"
+    },
+    {
+      "id":"22",
+      "name": "Sheetala Ashtami",
+      "date": "2026-03-11",
+      "description": "A day to worship Goddess Sheetala to protect us from diseases like chickenpox. We eat cold food today.",
+      "region": "North India"
+    },
+    {
+      "id":"23",
+      "name": "Basoda",
+      "date": "2026-03-11",
+      "description": "Another name for Sheetala Ashtami. 'Basoda' means stale food, which is traditionally eaten on this day.",
+      "region": "North India"
+    },
+    {
+      "id":"24",
+      "name": "Meena Sankranti",
+      "date": "2026-03-15",
+      "description": "The Sun moves into the Pisces sign. It is the last month of the solar year.",
+      "region": "Pan India"
+    },
+    {
+      "id":"25",
+      "name": "Papamochani Ekadashi",
+      "date": "2026-03-15",
+      "description": "A fasting day believed to save people from sins and bad deeds.",
+      "region": "Pan India"
+    },
+    {
+      "id":"26",
+      "name": "Ugadi",
+      "date": "2026-03-19",
+      "description": "The New Year for people in South India (Karnataka, Andhra, Telangana). They eat a special mix of sweet and bitter flavors.",
+      "region": "South India"
+    },
+    {
+      "id":"27",
+      "name": "Gudi Padwa",
+      "date": "2026-03-19",
+      "description": "The Marathi New Year! People hoist a 'Gudi' flag outside their windows for victory and luck.",
+      "region": "Maharashtra"
+    },
+    {
+      "id":"28",
+      "name": "Chaitra Navratri",
+      "date": "2026-03-19",
+      "description": "The start of 9 days dedicated to Goddess Durga.",
+      "region": "Pan India"
+    },
+    {
+      "id":"29",
+      "name": "Gauri Puja",
+      "date": "2026-03-21",
+      "description": "A worship day for Goddess Gauri (another form of Parvati) for a happy family life.",
+      "region": "Pan India"
+    },
+    {
+      "id":"30",
+      "name": "Gangaur",
+      "date": "2026-03-21",
+      "description": "A colorful festival in Rajasthan where women worship Gauri and carry statues in a parade.",
+      "region": "Rajasthan"
+    },
+    {
+      "id":"31",
+      "name": "Yamuna Chhath",
+      "date": "2026-03-24",
+      "description": "The birthday of the Yamuna river goddess.",
+      "region": "North India"
+    },
+    {
+      "id":"32",
+      "name": "Rama Navami *Smarta",
+      "date": "2026-03-26",
+      "description": "The birthday of Lord Rama.",
+      "region": "Pan India"
+    },
+    {
+      "id":"33",
+      "name": "Rama Navami *ISKCON",
+      "date": "2026-03-27",
+      "description": "The Vaishnava sect celebration of Lord Rama's birthday.",
+      "region": "Pan India"
+    },
+    {
+      "id":"34",
+      "name": "Swaminarayan Jayanti",
+      "date": "2026-03-27",
+      "description": "The birthday of Lord Swaminarayan.",
+      "region": "Gujarat"
+    },
+    {
+      "id":"35",
+      "name": "Kamada Ekadashi",
+      "date": "2026-03-29",
+      "description": "A fast kept to fulfill wishes ('Kamada' means wish-granting).",
+      "region": "Pan India"
+    },
+    {
+      "id":"36",
+      "name": "Hanuman Jayanti",
+      "date": "2026-04-02",
+      "description": "Lord Hanuman's birthday! We remember his strength and devotion to Rama.",
+      "region": "Pan India"
+    },
+    {
+      "id":"37",
+      "name": "Hanuman Janmotsava",
+      "date": "2026-04-02",
+      "description": "Another name for the celebration of Hanuman's birth.",
+      "region": "Pan India"
+    },
+    {
+      "id":"38",
+      "name": "Chaitra Purnima",
+      "date": "2026-04-02",
+      "description": "The full moon of the Chaitra month.",
+      "region": "Pan India"
+    },
+    {
+      "id":"39",
+      "name": "Varuthini Ekadashi",
+      "date": "2026-04-13",
+      "description": "A holy day where people fast and give charity.",
+      "region": "Pan India"
+    },
+    {
+      "id":"40",
+      "name": "Mesha Sankranti",
+      "date": "2026-04-14",
+      "description": "The Sun enters Aries. This is a very important astrological change.",
+      "region": "Pan India"
+    },
+    {
+      "id":"41",
+      "name": "Solar New Year",
+      "date": "2026-04-14",
+      "description": "The New Year based on the Sun's movement! Celebrated as Baisakhi, Puthandu, and Vishu in different places.",
+      "region": "Pan India"
+    },
+    {
+      "id":"42",
+      "name": "Parashurama Jayanti",
+      "date": "2026-04-19",
+      "description": "The birthday of Parashurama, the warrior avatar of Lord Vishnu who carried an axe.",
+      "region": "Pan India"
+    },
+    {
+      "id":"43",
+      "name": "Akshaya Tritiya",
+      "date": "2026-04-19",
+      "description": "A lucky day that never diminishes. It's the best day to start something new or buy gold.",
+      "region": "Pan India"
+    },
+    {
+      "id":"44",
+      "name": "Ganga Saptami",
+      "date": "2026-04-23",
+      "description": "The day the river Ganga was reborn.",
+      "region": "North India"
+    },
+    {
+      "id":"45",
+      "name": "Sita Navami",
+      "date": "2026-04-25",
+      "description": "The birthday of Goddess Sita, Lord Rama's wife.",
+      "region": "Pan India"
+    },
+    {
+      "id":"46",
+      "name": "Mohini Ekadashi",
+      "date": "2026-04-27",
+      "description": "Celebrating the Mohini form (female avatar) of Lord Vishnu.",
+      "region": "Pan India"
+    },
+    {
+      "id":"47",
+      "name": "Narasimha Jayanti",
+      "date": "2026-04-30",
+      "description": "The birthday of the half-lion, half-man avatar of Vishnu who protected Prahlada.",
+      "region": "Pan India"
+    },
+    {
+      "id":"48",
+      "name": "Buddha Purnima",
+      "date": "2026-05-01",
+      "description": "Lord Buddha's birthday. A day for peace and kindness.",
+      "region": "Pan India"
+    },
+    {
+      "id":"49",
+      "name": "Vaishakha Purnima",
+      "date": "2026-05-01",
+      "description": "The full moon of the Vaishakha month.",
+      "region": "Pan India"
+    },
+    {
+      "id":"50",
+      "name": "Narada Jayanti",
+      "date": "2026-05-02",
+      "description": "The birthday of Narada Muni, the divine messenger and musician of the gods.",
+      "region": "Pan India"
+    },
+    {
+      "id":"51",
+      "name": "Apara Ekadashi",
+      "date": "2026-05-13",
+      "description": "A fast believed to give people limitless merit and fame.",
+      "region": "Pan India"
+    },
+    {
+      "id":"52",
+      "name": "Vrishabha Sankranti",
+      "date": "2026-05-15",
+      "description": "The Sun moves into the Taurus sign.",
+      "region": "Pan India"
+    },
+    {
+      "id":"53",
+      "name": "Vat Savitri Vrat",
+      "date": "2026-05-16",
+      "description": "Married women tie threads around a Banyan tree praying for their husband's long life.",
+      "region": "North India"
+    },
+    {
+      "id":"54",
+      "name": "Shani Jayanti",
+      "date": "2026-05-16",
+      "description": "The birthday of Shani Dev (Saturn), the god of justice.",
+      "region": "Pan India"
+    },
+    {
+      "id":"55",
+      "name": "Ganga Dussehra",
+      "date": "2026-05-25",
+      "description": "The day the holy Ganga river descended from heaven to earth.",
+      "region": "North India"
+    },
+    {
+      "id":"56",
+      "name": "Padmini Ekadashi",
+      "date": "2026-05-27",
+      "description": "A special extra fasting day that happens only during a leap year month (Adhik Maas).",
+      "region": "Pan India"
+    },
+    {
+      "id":"57",
+      "name": "Jyeshtha Adhika Purnima",
+      "date": "2026-05-31",
+      "description": "The full moon of the extra 'Adhik' month.",
+      "region": "Pan India"
+    },
+    {
+      "id":"58",
+      "name": "Parama Ekadashi",
+      "date": "2026-06-11",
+      "description": "Another special fast during the extra leap month.",
+      "region": "Pan India"
+    },
+    {
+      "id":"59",
+      "name": "Mithuna Sankranti",
+      "date": "2026-06-15",
+      "description": "The Sun moves into the Gemini sign.",
+      "region": "Pan India"
+    },
+    {
+      "id":"60",
+      "name": "Nirjala Ekadashi",
+      "date": "2026-06-25",
+      "description": "The 'No Water' fast. It is the toughest fast of the year and brings great blessings.",
+      "region": "Pan India"
+    },
+    {
+      "id":"61",
+      "name": "Vat Purnima Vrat",
+      "date": "2026-06-29",
+      "description": "Similar to Vat Savitri, but celebrated on the full moon in places like Maharashtra.",
+      "region": "Maharashtra"
+    },
+    {
+      "id":"62",
+      "name": "Jyeshtha Purnima",
+      "date": "2026-06-29",
+      "description": "The full moon of the Jyeshtha month.",
+      "region": "Pan India"
+    },
+    {
+      "id":"63",
+      "name": "Yogini Ekadashi",
+      "date": "2026-07-10",
+      "description": "A fast believed to heal skin diseases and wipe away bad karma.",
+      "region": "Pan India"
+    },
+    {
+      "id":"64",
+      "name": "Gauna Yogini Ekadashi",
+      "date": "2026-07-11",
+      "description": "The second day of the Yogini Ekadashi observance for some communities.",
+      "region": "Pan India"
+    },
+    {
+      "id":"65",
+      "name": "Jagannath Rathyatra",
+      "date": "2026-07-16",
+      "description": "The Chariot Festival! Huge wooden carts carry Lord Jagannath through the streets.",
+      "region": "Odisha"
+    },
+    {
+      "id":"66",
+      "name": "Karka Sankranti",
+      "date": "2026-07-16",
+      "description": "The Sun moves into Cancer. This starts the darker half of the year (Dakshinayana).",
+      "region": "Pan India"
+    },
+    {
+      "id":"67",
+      "name": "Devshayani Ekadashi",
+      "date": "2026-07-25",
+      "description": "The day Lord Vishnu goes to sleep for four months. Weddings usually stop after this day.",
+      "region": "Pan India"
+    },
+    {
+      "id":"68",
+      "name": "Guru Purnima",
+      "date": "2026-07-29",
+      "description": "Teacher's Day! We honor our gurus and teachers who give us wisdom.",
+      "region": "Pan India"
+    },
+    {
+      "id":"69",
+      "name": "Ashadha Purnima",
+      "date": "2026-07-29",
+      "description": "The full moon of the Ashadha month.",
+      "region": "Pan India"
+    },
+    {
+      "id":"70",
+      "name": "Kamika Ekadashi",
+      "date": "2026-08-09",
+      "description": "A fast during the holy month of Shravana dedicated to Lord Vishnu.",
+      "region": "Pan India"
+    },
+    {
+      "id":"71",
+      "name": "Surya Grahan *Purna",
+      "date": "2026-08-12",
+      "description": "A Total Solar Eclipse. The moon completely blocks the sun, making day look like night for a few minutes!",
+      "region": "Pan India"
+    },
+    {
+      "id":"72",
+      "name": "Hariyali Teej",
+      "date": "2026-08-15",
+      "description": "A green festival for women to celebrate the monsoon rains and nature.",
+      "region": "North India"
+    },
+    {
+      "id":"73",
+      "name": "Nag Panchami",
+      "date": "2026-08-17",
+      "description": "Snake Festival! People offer milk to snakes and respect them.",
+      "region": "Pan India"
+    },
+    {
+      "id":"74",
+      "name": "Simha Sankranti",
+      "date": "2026-08-17",
+      "description": "The Sun moves into the Leo sign.",
+      "region": "Pan India"
+    },
+    {
+      "id":"75",
+      "name": "Shravana Putrada Ekadashi",
+      "date": "2026-08-23",
+      "description": "A fast kept by parents praying for the happiness and well-being of their children (sons).",
+      "region": "Pan India"
+    },
+    {
+      "id":"76",
+      "name": "Onam",
+      "date": "2026-08-26",
+      "description": "Kerala's biggest festival with flower decorations, boat races, and a huge feast.",
+      "region": "Kerala"
+    },
+    {
+      "id":"77",
+      "name": "Varalakshmi Vrat",
+      "date": "2026-08-28",
+      "description": "A worship of Goddess Lakshmi by married women for wealth and family prosperity.",
+      "region": "South India"
+    },
+    {
+      "id":"78",
+      "name": "Raksha Bandhan",
+      "date": "2026-08-28",
+      "description": "Sisters tie a Rakhi thread on their brother's wrist, and brothers promise to protect them.",
+      "region": "Pan India"
+    },
+    {
+      "id":"79",
+      "name": "Rakhi",
+      "date": "2026-08-28",
+      "description": "Short for Raksha Bandhan, celebrating the bond between siblings.",
+      "region": "Pan India"
+    },
+    {
+      "id":"80",
+      "name": "Gayatri Jayanti",
+      "date": "2026-08-28",
+      "description": "The birthday of Goddess Gayatri, the mother of the Vedas.",
+      "region": "Pan India"
+    },
+    {
+      "id":"81",
+      "name": "Chandra Grahan *Anshika",
+      "date": "2026-08-28",
+      "description": "A Partial Lunar Eclipse. A small part of the moon will be covered by Earth's shadow.",
+      "region": "Pan India"
+    },
+    {
+      "id":"82",
+      "name": "Shravana Purnima",
+      "date": "2026-08-28",
+      "description": "The full moon of the holy Shravana month.",
+      "region": "Pan India"
+    },
+    {
+      "id":"83",
+      "name": "Kajari Teej",
+      "date": "2026-08-31",
+      "description": "A festival for women, similar to Hariyali Teej, celebrated in North India.",
+      "region": "North India"
+    },
+    {
+      "id":"84",
+      "name": "Krishna Janmashtami",
+      "date": "2026-09-04",
+      "description": "Happy Birthday Lord Krishna! We rock his cradle at midnight and eat butter and sweets because he loved them.",
+      "region": "Pan India"
+    },
+    {
+      "id":"85",
+      "name": "Agastya Arghya",
+      "date": "2026-09-04",
+      "description": "A day to offer water and respect to Sage Agastya, a very wise teacher from ancient stories.",
+      "region": "Pan India"
+    },
+    {
+      "id":"86",
+      "name": "Aja Ekadashi",
+      "date": "2026-09-07",
+      "description": "A fasting day dedicated to Lord Vishnu that helps wash away our past mistakes.",
+      "region": "Pan India"
+    },
+    {
+      "id":"87",
+      "name": "Hartalika Teej",
+      "date": "2026-09-14",
+      "description": "A festival where women fast and pray to Goddess Parvati to have a happy family life like hers with Lord Shiva.",
+      "region": "Pan India"
+    },
+    {
+      "id":"88",
+      "name": "Ganesh Chaturthi",
+      "date": "2026-09-14",
+      "description": "Ganpati Bappa arrives! We bring idols of Lord Ganesha home, eat Modaks, and celebrate his birthday.",
+      "region": "Maharashtra"
+    },
+    {
+      "id":"89",
+      "name": "Rishi Panchami",
+      "date": "2026-09-15",
+      "description": "A day to thank the Seven Great Sages (Saptarishi) who gave us knowledge and wisdom.",
+      "region": "Pan India"
+    },
+    {
+      "id":"90",
+      "name": "Balarama Jayanti",
+      "date": "2026-09-16",
+      "description": "The birthday of Balarama, Lord Krishna’s strong elder brother who carries a plow.",
+      "region": "Pan India"
+    },
+    {
+      "id":"91",
+      "name": "Vishwakarma Puja",
+      "date": "2026-09-17",
+      "description": "We worship Lord Vishwakarma, the divine architect. People worship their tools, machines, and computers on this day.",
+      "region": "Pan India"
+    },
+    {
+      "id":"92",
+      "name": "Kanya Sankranti",
+      "date": "2026-09-17",
+      "description": "The Sun moves into the Virgo sign.",
+      "region": "Pan India"
+    },
+    {
+      "id":"93",
+      "name": "Radha Ashtami",
+      "date": "2026-09-19",
+      "description": "The birthday of Radha Rani, Lord Krishna’s dearest friend and devotee.",
+      "region": "Pan India"
+    },
+    {
+      "id":"94",
+      "name": "Parsva Ekadashi",
+      "date": "2026-09-22",
+      "description": "It is believed that Lord Vishnu, who is sleeping, turns over to his other side on this day.",
+      "region": "Pan India"
+    },
+    {
+      "id":"95",
+      "name": "Ganesh Visarjan",
+      "date": "2026-09-25",
+      "description": "The day we say goodbye to Ganesha idols by immersing them in water, asking him to come back soon next year.",
+      "region": "Maharashtra"
+    },
+    {
+      "id":"96",
+      "name": "Anant Chaturdashi",
+      "date": "2026-09-25",
+      "description": "Worship of Lord Vishnu in his 'infinite' form. People tie a sacred thread on their arm for protection.",
+      "region": "Pan India"
+    },
+    {
+      "id":"97",
+      "name": "Bhadrapada Purnima",
+      "date": "2026-09-26",
+      "description": "The full moon day that marks the end of the Bhadrapada month.",
+      "region": "Pan India"
+    },
+    {
+      "id":"98",
+      "name": "Pitrupaksha Begins",
+      "date": "2026-09-27",
+      "description": "The start of a 16-day period where we remember and pray for our ancestors (grandparents and great-grandparents who have passed away).",
+      "region": "Pan India"
+    },
+    {
+      "id":"99",
+      "name": "Indira Ekadashi",
+      "date": "2026-10-06",
+      "description": "A fast kept to give peace and happiness to our ancestors.",
+      "region": "Pan India"
+    },
+    {
+      "id":"100",
+      "name": "Sarva Pitru Amavasya",
+      "date": "2026-10-10",
+      "description": "The last day of remembering ancestors. We offer food to them and feed crows and cows.",
+      "region": "Pan India"
+    },
+    {
+      "id":"101",
+      "name": "Navratri Begins",
+      "date": "2026-10-11",
+      "description": "The start of 9 colorful nights where we worship Goddess Durga and dance Garba and Dandiya!",
+      "region": "Pan India"
+    },
+    {
+      "id":"102",
+      "name": "Saraswati Avahan",
+      "date": "2026-10-16",
+      "description": "Inviting Goddess Saraswati (knowledge) to join the Navratri celebrations.",
+      "region": "South India"
+    },
+    {
+      "id":"103",
+      "name": "Saraswati Puja",
+      "date": "2026-10-17",
+      "description": "The main day to worship books, musical instruments, and knowledge.",
+      "region": "Pan India"
+    },
+    {
+      "id":"104",
+      "name": "Tula Sankranti",
+      "date": "2026-10-17",
+      "description": "The Sun moves into the Libra sign.",
+      "region": "Pan India"
+    },
+    {
+      "id":"105",
+      "name": "Durga Ashtami",
+      "date": "2026-10-19",
+      "description": "The 8th day of Navratri, a very powerful day for worshiping Goddess Durga. Many people feed young girls (Kanya Pujan) on this day.",
+      "region": "West Bengal"
+    },
+    {
+      "id":"106",
+      "name": "Maha Navami",
+      "date": "2026-10-19",
+      "description": "The 9th and final day of the Navratri battle between Goddess Durga and the demon.",
+      "region": "Pan India"
+    },
+    {
+      "id":"107",
+      "name": "Vijayadashami",
+      "date": "2026-10-20",
+      "description": "Victory Day! It celebrates Goddess Durga's victory over the buffalo demon.",
+      "region": "Pan India"
+    },
+    {
+      "id":"108",
+      "name": "Dussehra",
+      "date": "2026-10-20",
+      "description": "The day Lord Rama defeated the ten-headed demon Ravana. We burn effigies of Ravana to show good winning over evil.",
+      "region": "North India"
+    },
+    {
+      "id":"109",
+      "name": "Papankusha Ekadashi",
+      "date": "2026-10-22",
+      "description": "A fast believed to save a person from their sins and grant them heaven.",
+      "region": "Pan India"
+    },
+    {
+      "id":"110",
+      "name": "Kojagara Puja",
+      "date": "2026-10-25",
+      "description": "A night festival where people stay awake ('Ko Jagarti' means 'Who is awake?') because it is believed Goddess Lakshmi visits homes at night.",
+      "region": "East India"
+    },
+    {
+      "id":"111",
+      "name": "Sharad Purnima",
+      "date": "2026-10-25",
+      "description": "The brightest full moon of the year! It is said that moonlight on this night has special healing powers.",
+      "region": "Pan India"
+    },
+    {
+      "id":"112",
+      "name": "Ashwina Purnima",
+      "date": "2026-10-26",
+      "description": "The full moon day marking the end of the Ashwina month.",
+      "region": "Pan India"
+    },
+    {
+      "id":"113",
+      "name": "Karwa Chauth",
+      "date": "2026-10-29",
+      "description": "A famous festival where wives fast all day for their husbands' long lives and only eat after seeing the moon through a sieve.",
+      "region": "North India"
+    },
+    {
+      "id":"114",
+      "name": "Ahoi Ashtami",
+      "date": "2026-11-01",
+      "description": "Mothers fast on this day to pray for the safety and long life of their children.",
+      "region": "North India"
+    },
+    {
+      "id":"115",
+      "name": "Govatsa Dwadashi",
+      "date": "2026-11-05",
+      "description": "'Vatsa' means calf. On this day, people worship cows and their calves and feed them wheat products.",
+      "region": "Maharashtra"
+    },
+    {
+      "id":"116",
+      "name": "Rama Ekadashi",
+      "date": "2026-11-05",
+      "description": "A fasting day named after goddess Lakshmi (Rama) to wash away sins.",
+      "region": "Pan India"
+    },
+    {
+      "id":"117",
+      "name": "Dhanteras",
+      "date": "2026-11-06",
+      "description": "The first day of Diwali celebrations. It is considered very lucky to buy new utensils, gold, or silver on this day.",
+      "region": "Pan India"
+    },
+    {
+      "id":"118",
+      "name": "Kali Chaudas",
+      "date": "2026-11-07",
+      "description": "The day to worship Goddess Mahakali and remove darkness and laziness from our lives.",
+      "region": "Gujarat"
+    },
+    {
+      "id":"119",
+      "name": "Narak Chaturdashi",
+      "date": "2026-11-08",
+      "description": "Also called Chhoti Diwali. It celebrates Krishna defeating the demon Narakasura. We wake up early and take a special scented bath.",
+      "region": "Pan India"
+    },
+    {
+      "id":"120",
+      "name": "Lakshmi Puja",
+      "date": "2026-11-08",
+      "description": "The main evening of Diwali! We light lamps (Diyas) everywhere and pray to Goddess Lakshmi for wealth and prosperity.",
+      "region": "Pan India"
+    },
+    {
+      "id":"121",
+      "name": "Diwali",
+      "date": "2026-11-08",
+      "description": "The Festival of Lights! It celebrates Lord Rama returning home. We burst crackers, eat sweets, and wear new clothes.",
+      "region": "Pan India"
+    },
+    {
+      "id":"122",
+      "name": "Govardhan Puja",
+      "date": "2026-11-10",
+      "description": "We make a mountain of food to offer to God, remembering how Krishna lifted the Govardhan hill to protect his village from rain.",
+      "region": "North India"
+    },
+    {
+      "id":"123",
+      "name": "Bhaiya Dooj",
+      "date": "2026-11-11",
+      "description": "Similar to Raksha Bandhan, sisters put a holy mark (tilak) on their brothers' foreheads and pray for their long life.",
+      "region": "Pan India"
+    },
+    {
+      "id":"124",
+      "name": "Chhath Puja",
+      "date": "2026-11-15",
+      "description": "A major festival where people stand in the river and offer prayers to the setting and rising Sun God.",
+      "region": "Bihar"
+    },
+    {
+      "id":"125",
+      "name": "Vrishchika Sankranti",
+      "date": "2026-11-16",
+      "description": "The Sun moves into the Scorpio sign.",
+      "region": "Pan India"
+    },
+    {
+      "id":"126",
+      "name": "Kansa Vadh",
+      "date": "2026-11-20",
+      "description": "The day Lord Krishna defeated the evil King Kansa.",
+      "region": "North India"
+    },
+    {
+      "id":"127",
+      "name": "Devutthana Ekadashi",
+      "date": "2026-11-20",
+      "description": "'Dev Uthana' means God Waking Up. Lord Vishnu wakes up from his 4-month sleep. Wedding season begins now!",
+      "region": "Pan India"
+    },
+    {
+      "id":"128",
+      "name": "Tulasi Vivah",
+      "date": "2026-11-21",
+      "description": "The ceremonial marriage of the sacred Tulsi plant (Holy Basil) to Lord Vishnu (in the form of a stone called Shaligram).",
+      "region": "Pan India"
+    },
+    {
+      "id":"129",
+      "name": "Gauna Devutthana Ekadashi",
+      "date": "2026-11-21",
+      "description": "A continuation of the waking-up festival celebrations for certain communities.",
+      "region": "Pan India"
+    },
+    {
+      "id":"130",
+      "name": "Kartika Purnima",
+      "date": "2026-11-24",
+      "description": "The full moon of Diwali month. It is also celebrated as 'Dev Diwali' (Diwali of the Gods).",
+      "region": "Pan India"
+    },
+    {
+      "id":"131",
+      "name": "Kalabhairav Jayanti",
+      "date": "2026-12-01",
+      "description": "The birthday of Kalabhairav, a fierce and powerful form of Lord Shiva who protects his devotees.",
+      "region": "Pan India"
+    },
+    {
+      "id":"132",
+      "name": "Utpanna Ekadashi",
+      "date": "2026-12-04",
+      "description": "The day the goddess 'Ekadashi' was born to help Lord Vishnu fight a demon.",
+      "region": "Pan India"
+    },
+    {
+      "id":"133",
+      "name": "Vivah Panchami",
+      "date": "2026-12-14",
+      "description": "The marriage anniversary of Lord Rama and Goddess Sita.",
+      "region": "North India"
+    },
+    {
+      "id":"134",
+      "name": "Dhanu Sankranti",
+      "date": "2026-12-16",
+      "description": "The Sun moves into the Sagittarius sign.",
+      "region": "Pan India"
+    },
+    {
+      "id":"135",
+      "name": "Gita Jayanti",
+      "date": "2026-12-20",
+      "description": "The birthday of the Bhagavad Gita! It marks the day Krishna gave his holy message to Arjuna on the battlefield.",
+      "region": "Pan India"
+    },
+    {
+      "id":"136",
+      "name": "Mokshada Ekadashi",
+      "date": "2026-12-20",
+      "description": "A fasting day that falls on the same day as Gita Jayanti, believed to grant liberation (Moksha).",
+      "region": "Pan India"
+    },
+    {
+      "id":"137",
+      "name": "Dattatreya Jayanti",
+      "date": "2026-12-23",
+      "description": "The birthday of Lord Dattatreya, who is a combined form of the three main gods: Brahma, Vishnu, and Shiva.",
+      "region": "Maharashtra"
+    },
+    {
+      "id":"138",
+      "name": "Margashirsha Purnima",
+      "date": "2026-12-23",
+      "description": "The full moon day of the Margashirsha month.",
+      "region": "Pan India"
+    }
+  ]
+}

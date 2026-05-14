@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43e749cafaba06544bbf4e54ce8040aa, type: 3}
+  m_Name: LMNOP-MCQ
+  m_EditorClassIdentifier: 
+  ThemePreFab: {fileID: 2941677983356640283, guid: cef74ca394a3cea4983fa9cd11b9f8b0, type: 3}
+  MCQData:
+  - {fileID: 11400000, guid: 9da036e49e6e86340a6c936c0cdf3243, type: 2}
+  - {fileID: 11400000, guid: 10ec124d313ee4c45b95d0ee170d7078, type: 2}
+  - {fileID: 11400000, guid: 3ce6d7a219c577d498c16810cbcd2eae, type: 2}
+  - {fileID: 11400000, guid: 116d178ee2be3184d90e243da51fadb7, type: 2}
+  - {fileID: 11400000, guid: 6544e214607ace84d84f9be17f2751a0, type: 2}

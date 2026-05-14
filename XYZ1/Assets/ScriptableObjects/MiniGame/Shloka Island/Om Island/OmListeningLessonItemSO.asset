@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afa91aa122c099c4894270dc6b5db05f, type: 3}
+  m_Name: OmListeningLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaListeningLessonItemSO
+  transiton: 1
+  sentenceWords:
+  - wordSprite: {fileID: 21300000, guid: 2e0b42e3b82a8244a8e45bcb3c616cbb, type: 3}
+    wordVoice: {fileID: 8300000, guid: c7414f7d330b9534ebf65037d6e9e260, type: 3}
+  - wordSprite: {fileID: 21300000, guid: 16b7ec6b55e47bf4e858922685c2532f, type: 3}
+    wordVoice: {fileID: 8300000, guid: 2f15c0f756598234bb168871c4b8b64f, type: 3}
+  - wordSprite: {fileID: 21300000, guid: 1718449cab929504d965c1c5d2bb2912, type: 3}
+    wordVoice: {fileID: 8300000, guid: 171f0811dc75e7540b030cb449fbf61f, type: 3}
+  background: {fileID: 21300000, guid: 683a947d39487014f9ad3cb7a9811612, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: ec9a143f65a301641905cae4b6fdbcf6, type: 3}
+  mascotQuestion: {fileID: 21300000, guid: a1d3f32d813bd8f4eb1f932eedbace4d, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 39c3eccf893c596468b6c0fb71fe9000, type: 3}
+  headingText: Om Island
+  questionDialogue: Which Word did you hear? Tap It
+  correctDialogue: Yes thats correct
+  wrongDialogue: Try again
+  dialogueQuestionAudio: {fileID: 8300000, guid: 039af19a9a1cf504eb73eb06b17072d2, type: 3}
+  correctAudio: {fileID: 8300000, guid: e7c3bb1ef5564e541a7989578bf7ef23, type: 3}
+  wrongAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  BackGroundAudio: {fileID: 0}
+  headingFont: {fileID: 11400000, guid: 361f3c47092107343b6f8fd644387dba, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 888b25f3fef373b4a90eb2695f88bbdf, type: 2}
+  backwardSkip: 1
+  isPlatformer: 1

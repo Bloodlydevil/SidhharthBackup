@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ad2eae4728cb164b899299a696c3e39, type: 3}
+  m_Name: MahashivratriBalloonLessonItem
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaIslandBalloonLessonItemSO
+  transiton: 1
+  balloons:
+  - balloonSprite: {fileID: 21300000, guid: e0483f6c047c21b4ab4a1106b3473403, type: 3}
+    isCorrect: 0
+    feedbackDialogue: No Not Quite!
+    feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: ca86042647e111041a59461e9e23a8b5, type: 3}
+    isCorrect: 0
+    feedbackDialogue: No Not Quite!
+    feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: c6df735718d1e284f9cd710ea089a2eb, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great those are bell leaves
+    feedbackAudio: {fileID: 8300000, guid: 557b27a7b43eb274fb0ca5e8ddd9d395, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: c8122a952f1450145a1bcae2a1abcf5b, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! That is Shivling
+    feedbackAudio: {fileID: 8300000, guid: 2fa819eff100954449847f58e4554ce2, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 0ac4b959e05e81940a97ca9ebc21e632, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! That is a milk bowl.
+    feedbackAudio: {fileID: 8300000, guid: 7e2e1971834b4be4cb466e60f4d5c1f9, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 99b0161af74179140b53005fe2ed1a38, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! That's a water matka.
+    feedbackAudio: {fileID: 8300000, guid: 601334ee3a9f0ee4fb4ba19eab6db5cd, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  background: {fileID: 21300000, guid: 262a520fa54fc4b46879814e4f0f5d0e, type: 3}
+  dialogueBoxBackground: {fileID: 5289875275608979052, guid: 1336b91c5de5a9147884051f9c9f8bcc, type: 3}
+  mascotNormal: {fileID: 21300000, guid: 0151dc8fb3b577a499d7b0f90f2ce3ab, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 01d40bf72926f0f48a232006fdf93a47, type: 3}
+  headingText: Pop the balloons that are matching with Mahashivratri
+  dialogueText: Pop the correct Ballons.
+  headingFont: {fileID: 11400000, guid: 361f3c47092107343b6f8fd644387dba, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 888b25f3fef373b4a90eb2695f88bbdf, type: 2}
+  QuestionAudio: {fileID: 8300000, guid: 3279ea7058cdceb42a2a2bad3f6f2dfe, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 0
+  isPlatformer: 1
+  sceneToLoad: 0

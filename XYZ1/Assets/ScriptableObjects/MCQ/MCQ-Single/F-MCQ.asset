@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47b65ed31d87aa641b7cfab4372fa86b, type: 3}
+  m_Name: F-MCQ
+  m_EditorClassIdentifier: 
+  NameID: F
+  Question:
+  - Text: F is for ?
+    Audio: {fileID: 8300000, guid: fd135f11bfa88274fb38c18fdec6a46e, type: 3}
+  - Text: Can you find the word that starts with F ?
+    Audio: {fileID: 8300000, guid: 6ae44fa54da29aa499f1be25806316e8, type: 3}
+  - Text: Tap the one that starts with letter F .
+    Audio: {fileID: 8300000, guid: 7ffafa666826fe24cbd44797fdbe92d4, type: 3}
+  Options:
+  - optionText: Diya
+    optionImage: {fileID: 21300000, guid: 0f4c78a4a45c41d4180156b4f1f1993a, type: 3}
+    AudioClip: {fileID: 8300000, guid: 3a84d652e71602d45aea5905e6d99b45, type: 3}
+  - optionText: Elephant
+    optionImage: {fileID: 21300000, guid: 12f008750fb35ad40bed221a00435692, type: 3}
+    AudioClip: {fileID: 8300000, guid: 4855cf49428ea684fa87c04a98b96014, type: 3}
+  - optionText: Flute
+    optionImage: {fileID: 21300000, guid: 52aa8e8017176ba41b165cd7b9a3cb80, type: 3}
+    AudioClip: {fileID: 8300000, guid: 541e743d5334e38409abc2a6a6fa85f7, type: 3}
+  - optionText: Ganesha
+    optionImage: {fileID: 21300000, guid: 93d2623123c5ad640b86451e064f4f49, type: 3}
+    AudioClip: {fileID: 8300000, guid: ec5d6967bb635da41a7eeed9d274e8c4, type: 3}
+  CorrectOptionIndex: 2

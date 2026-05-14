@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e2fa5ea125657c4fbc61c1843d50c14, type: 3}
+  m_Name: Q
+  m_EditorClassIdentifier: 
+  TracingData:
+    letter: 0
+    attempts: 0
+    guided_time_sec: 0
+    unguided_time_sec: 0
+    events: []
+  NameID: Q
+  Question:
+  - Text: Q is for ?
+    Audio: {fileID: 8300000, guid: 4ca34268e39e14b40a3d217f8480ed57, type: 3}
+  - Text: Can you find the word that starts with Q ?
+    Audio: {fileID: 8300000, guid: db7493c2dc0cb534da0de42ee07ebf68, type: 3}
+  - Text: Tap the one that starts with letter Q .
+    Audio: {fileID: 8300000, guid: 6ee4589086a2754449fc1a77baea7cdc, type: 3}
+  Answer: Qutub Minar
+  Description: Qutub Minar is a tall stone tower built hundreds of years ago!
+  PronounceSentence: Q for Qutub Minar
+  showContents: 1
+  prefab: {fileID: 1619676807156780, guid: c0848a63f61feac44a496922bd6b5eba, type: 3}
+  picture: {fileID: 21300000, guid: 4011bcafece723e458e54e137cb008c3, type: 3}
+  clip: {fileID: 8300000, guid: 576c8c04680862148902ab780f344508, type: 3}
+  starsTimePeriod: 15
+  starsNumber: 0
+  ID: -1
+  isLocked: 1
+  sound: {fileID: 11400000, guid: 3d021e7c5994d6344905dde235c23890, type: 2}

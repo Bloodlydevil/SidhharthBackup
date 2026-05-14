@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 861ed5e373bba4f448c5396f0424cb11, type: 3}
+  m_Name: RepublicImageSelectionLessonItemSo
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaImageSelectionLessonItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  isSecondImageRequired: 1
+  questions:
+  - questionDialogue: Which rule can help here
+    dialogueQuestionAudio: {fileID: 8300000, guid: fbb818683622b5a4597ebff333bb53f1, type: 3}
+    secondQuestionMascot: {fileID: 21300000, guid: 33d1e370f47966c489f4dbccc5ca8dea, type: 3}
+    options:
+    - optionSprite: {fileID: 21300000, guid: 1c8ab371527a1714997e48bf3fbbd85e, type: 3}
+      Imagedescription: Help
+      isCorrect: 0
+      feedbackDialogue: No, not right.
+      feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+      secondarySprite: {fileID: 21300000, guid: 33d1e370f47966c489f4dbccc5ca8dea, type: 3}
+    - optionSprite: {fileID: 21300000, guid: 286d943649aba454b9aeadf86258ac56, type: 3}
+      Imagedescription: Share
+      isCorrect: 1
+      feedbackDialogue: Yes that is right
+      feedbackAudio: {fileID: 8300000, guid: a62ca4dbc41792441bab9bd442a15ce9, type: 3}
+      secondarySprite: {fileID: 21300000, guid: 1cef81bde32de2e4bbcf8225afa39e39, type: 3}
+    - optionSprite: {fileID: 21300000, guid: d6178d536c82e3347a3b19d944fbe53b, type: 3}
+      Imagedescription: Wait
+      isCorrect: 0
+      feedbackDialogue: No that is worng.
+      feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+      secondarySprite: {fileID: 21300000, guid: 33d1e370f47966c489f4dbccc5ca8dea, type: 3}
+  background: {fileID: 21300000, guid: b990acd4c200d9d4188fcf81accfd616, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: c54b7ffa6a90b5a4984a0c2a022d9663, type: 3}
+  mascotQuestion: {fileID: 21300000, guid: 313a285ed3fc31c448d26c89d0356591, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 7264a5e42700e1e4187271ac98513171, type: 3}
+  headingText: Which rule can help here?
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  backwardSkip: 1
+  isPlatformer: 1

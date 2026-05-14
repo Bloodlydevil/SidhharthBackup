@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d1ac71e29edfd84bb6215a65024ab92, type: 3}
+  m_Name: MemoryItem
+  m_EditorClassIdentifier: 
+  transiton: 0
+  sprites:
+  - {fileID: 21300000, guid: 9064e2beea4e6b34bb07eb318f96d2b6, type: 3}
+  - {fileID: 21300000, guid: efc52af00972423418541e925b5197d4, type: 3}
+  - {fileID: 21300000, guid: 17c7b14c5100594499ed3bc1b25a6db2, type: 3}
+  backSprite: {fileID: 21300000, guid: 711bab82a503b084492d26e56eddae54, type: 3}

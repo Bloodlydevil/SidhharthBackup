@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d68ab91cd7dc004ea4977fe2591a100, type: 3}
+  m_Name: NavratriSelectInOrderLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::SelectInOrderLessonItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  options:
+  - optionSprite: {fileID: 21300000, guid: cb1d9e2426853f94d81409999f25dbcf, type: 3}
+    isActive: 1
+    feedbackDialogue: 1
+    feedbackAudio: {fileID: 0}
+    optionTapAudio: {fileID: 8300000, guid: 7de6fc5b74186764e8da010919f891a6, type: 3}
+  - optionSprite: {fileID: 21300000, guid: 73c138fef14e54146990c41b2f6cf7fe, type: 3}
+    isActive: 1
+    feedbackDialogue: 2
+    feedbackAudio: {fileID: 0}
+    optionTapAudio: {fileID: 8300000, guid: 7de6fc5b74186764e8da010919f891a6, type: 3}
+  - optionSprite: {fileID: 21300000, guid: c6f2572f0dbbb404f976a8628c1ed0fe, type: 3}
+    isActive: 1
+    feedbackDialogue: 3
+    feedbackAudio: {fileID: 0}
+    optionTapAudio: {fileID: 8300000, guid: 7de6fc5b74186764e8da010919f891a6, type: 3}
+  - optionSprite: {fileID: 21300000, guid: 6526740a246cde445bcbfd37f1c6d373, type: 3}
+    isActive: 1
+    feedbackDialogue: 4
+    feedbackAudio: {fileID: 0}
+    optionTapAudio: {fileID: 8300000, guid: 7de6fc5b74186764e8da010919f891a6, type: 3}
+  - optionSprite: {fileID: -4030692701270406362, guid: c3f501e769fe3c94989d4e2dedb90150, type: 3}
+    isActive: 1
+    feedbackDialogue: 5
+    feedbackAudio: {fileID: 0}
+    optionTapAudio: {fileID: 8300000, guid: 7de6fc5b74186764e8da010919f891a6, type: 3}
+  - optionSprite: {fileID: 6279907083378193809, guid: 8b71b254d0fa8c548936ff07b921f1fc, type: 3}
+    isActive: 1
+    feedbackDialogue: 6
+    feedbackAudio: {fileID: 0}
+    optionTapAudio: {fileID: 8300000, guid: 7de6fc5b74186764e8da010919f891a6, type: 3}
+  - optionSprite: {fileID: 400575551040735596, guid: 5552aeeb07b43be4c8962941a26c0227, type: 3}
+    isActive: 1
+    feedbackDialogue: 7
+    feedbackAudio: {fileID: 0}
+    optionTapAudio: {fileID: 8300000, guid: 7de6fc5b74186764e8da010919f891a6, type: 3}
+  background: {fileID: 21300000, guid: fca0fc6b8daef204e9cf2563b59d427e, type: 3}
+  mascotInitial: {fileID: 21300000, guid: e4cde73e6747e674cbf25cf00391053a, type: 3}
+  mascotFinal: {fileID: 21300000, guid: a03229caa8ae1284ba7c18da055d9bd7, type: 3}
+  headingText: Build The Energy Light
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  QuestionAudio: {fileID: 8300000, guid: d0ba058fd99e93348a2d9701c046400b, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  flashAudio: {fileID: 8300000, guid: 6734590c6499e784daf8eac859f569a2, type: 3}
+  backwardSkip: 0
+  isPlatformer: 1
+  sceneToLoad: 1

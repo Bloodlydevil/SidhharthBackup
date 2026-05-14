@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f01019cb9673d98479707b67d11cabe2
+timeCreated: 1467529247
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Animator/Button.controller
+  uploadId: 757176

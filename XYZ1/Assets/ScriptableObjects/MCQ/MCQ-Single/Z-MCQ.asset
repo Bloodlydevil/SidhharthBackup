@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47b65ed31d87aa641b7cfab4372fa86b, type: 3}
+  m_Name: Z-MCQ
+  m_EditorClassIdentifier: 
+  NameID: Z
+  Question:
+  - Text: Z is for ?
+    Audio: {fileID: 8300000, guid: 75a2a9fd79b776d49be4d40fb3b34970, type: 3}
+  - Text: Can you find the word that starts with Z ?
+    Audio: {fileID: 8300000, guid: a98d846eca0dfc547b767158ba0b591d, type: 3}
+  - Text: Tap the one that starts with letter Z .
+    Audio: {fileID: 8300000, guid: c4f42b0c138eaea4788ab570862ca1ae, type: 3}
+  Options:
+  - optionText: Well
+    optionImage: {fileID: 21300000, guid: cef88c4b4b74d664697f550884344bac, type: 3}
+    AudioClip: {fileID: 8300000, guid: 6444db0a1f939ef4984433a555c59d4d, type: 3}
+  - optionText: X-Ray
+    optionImage: {fileID: 21300000, guid: 739edfff3ad9d6f47a53624fc0512096, type: 3}
+    AudioClip: {fileID: 8300000, guid: 49123464f8333c448a8a933551e0e2d6, type: 3}
+  - optionText: Yamuna
+    optionImage: {fileID: 21300000, guid: f33214e0e2600ed46915dcd82fa83b9e, type: 3}
+    AudioClip: {fileID: 8300000, guid: 3d2e559392df2ea4bbcae83d7ad994e6, type: 3}
+  - optionText: Zebra Crossing
+    optionImage: {fileID: 21300000, guid: 44b961307daca2f4f948c23ce899a0ca, type: 3}
+    AudioClip: {fileID: 8300000, guid: d7c27e8d110500840804bd080e9152d7, type: 3}
+  CorrectOptionIndex: 3

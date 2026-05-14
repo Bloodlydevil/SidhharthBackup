@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: da0485c60cb61eb4295778331b030b38
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8538076506005610250
+    second: nabc-holi-friend-corect 1_0
+  - first:
+      213: 8678533711744157502
+    second: nabc-holi-friend-corect 1_1
+  - first:
+      213: 8778709584055032448
+    second: nabc-holi-friend-corect 1_2
+  - first:
+      213: -6949558953733519446
+    second: nabc-holi-friend-corect 1_3
+  - first:
+      213: 6783617198779382710
+    second: nabc-holi-friend-corect 1_4
+  - first:
+      213: -3275640986260552301
+    second: nabc-holi-friend-corect 1_5
+  - first:
+      213: -1831835583463233330
+    second: nabc-holi-friend-corect 1_6
+  - first:
+      213: -163390132477126975
+    second: nabc-holi-friend-corect 1_7
+  - first:
+      213: 8500461591358558554
+    second: nabc-holi-friend-corect 1_8
+  - first:
+      213: 7137320556999087761
+    second: nabc-holi-friend-corect 1_9
+  - first:
+      213: -8009431753084083556
+    second: nabc-holi-friend-corect 1_10
+  - first:
+      213: -2509239659728793250
+    second: nabc-holi-friend-corect 1_11
+  - first:
+      213: -2776410547792206622
+    second: nabc-holi-friend-corect 1_12
+  - first:
+      213: 2583913595976779170
+    second: nabc-holi-friend-corect 1_13
+  - first:
+      213: 1397041017520970629
+    second: nabc-holi-friend-corect 1_14
+  - first:
+      213: 6131771552646714032
+    second: nabc-holi-friend-corect 1_15
+  - first:
+      213: -4452294526929283402
+    second: nabc-holi-friend-corect 1_16
+  - first:
+      213: -8085725334871627788
+    second: nabc-holi-friend-corect 1_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 1
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 508
+        width: 18
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f929578575d7670800000000000000
+      internalID: 8538076506005610250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 21
+        width: 791
+        height: 759
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3743c31e68507870800000000000000
+      internalID: 8678533711744157502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_2
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 582
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08adae7eadd34d970800000000000000
+      internalID: 8778709584055032448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_3
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 542
+        width: 15
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa70411b3f43e8f90800000000000000
+      internalID: -6949558953733519446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_4
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 424
+        width: 96
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbb971b6ef342e50800000000000000
+      internalID: 6783617198779382710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_5
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 432
+        width: 107
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395ca3ac0e59a82d0800000000000000
+      internalID: -3275640986260552301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_6
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 400
+        width: 54
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec8e0c80e330496e0800000000000000
+      internalID: -1831835583463233330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_7
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 450
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c695e94a858bbdf0800000000000000
+      internalID: -163390132477126975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_8
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 431
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5157cba7c4b7f570800000000000000
+      internalID: 8500461591358558554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_9
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 380
+        width: 68
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19616004b3bdc0360800000000000000
+      internalID: 7137320556999087761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 116
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9260b0a148c8d090800000000000000
+      internalID: -8009431753084083556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_11
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 0
+        width: 159
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e511b81f2d36d2dd0800000000000000
+      internalID: -2509239659728793250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_12
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 6
+        width: 75
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4a23c11553879d0800000000000000
+      internalID: -2776410547792206622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_13
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 7
+        width: 84
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a58f72b9b7ebd320800000000000000
+      internalID: 2583913595976779170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_14
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 0
+        width: 89
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58bdcf15769436310800000000000000
+      internalID: 1397041017520970629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_15
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 0
+        width: 125
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b25a575dbd681550800000000000000
+      internalID: 6131771552646714032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_16
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 6
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6d6fe87b54632c0800000000000000
+      internalID: -4452294526929283402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nabc-holi-friend-corect 1_17
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 8
+        width: 59
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7a99fd5abb9cf80800000000000000
+      internalID: -8085725334871627788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      nabc-holi-friend-corect 1_0: 8538076506005610250
+      nabc-holi-friend-corect 1_1: 8678533711744157502
+      nabc-holi-friend-corect 1_10: -8009431753084083556
+      nabc-holi-friend-corect 1_11: -2509239659728793250
+      nabc-holi-friend-corect 1_12: -2776410547792206622
+      nabc-holi-friend-corect 1_13: 2583913595976779170
+      nabc-holi-friend-corect 1_14: 1397041017520970629
+      nabc-holi-friend-corect 1_15: 6131771552646714032
+      nabc-holi-friend-corect 1_16: -4452294526929283402
+      nabc-holi-friend-corect 1_17: -8085725334871627788
+      nabc-holi-friend-corect 1_2: 8778709584055032448
+      nabc-holi-friend-corect 1_3: -6949558953733519446
+      nabc-holi-friend-corect 1_4: 6783617198779382710
+      nabc-holi-friend-corect 1_5: -3275640986260552301
+      nabc-holi-friend-corect 1_6: -1831835583463233330
+      nabc-holi-friend-corect 1_7: -163390132477126975
+      nabc-holi-friend-corect 1_8: 8500461591358558554
+      nabc-holi-friend-corect 1_9: 7137320556999087761
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

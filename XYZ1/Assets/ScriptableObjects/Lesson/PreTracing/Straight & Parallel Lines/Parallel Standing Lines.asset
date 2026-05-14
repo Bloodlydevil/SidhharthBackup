@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: Parallel Standing Lines
+  m_EditorClassIdentifier: 
+  LessonName: 'Parallel Standing Lines '
+  OnAllLessonFinisedScene: 7
+  LessonItems:
+  - {fileID: 11400000, guid: aef17df5bea75774bbf13f819f04ea77, type: 2}
+  - {fileID: 11400000, guid: 4c06fc7f1f4cc534bb9cc88ddbc881de, type: 2}
+  - {fileID: 11400000, guid: fdc56fae8f2ed0743aa15e0cb730d9bf, type: 2}
+  - {fileID: 11400000, guid: 9a26d6f057418ee4fb574e7a77159438, type: 2}

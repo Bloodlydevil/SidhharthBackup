@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e6b77212571fd541a3919b4bf8ff20c, type: 3}
+  m_Name: HoliBurnFeelingLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::BurnFeelingLessonItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  feelings:
+  - bubbleSprite: {fileID: 21300000, guid: ee3d05f7919b09c4ba5ac90b298a8453, type: 3}
+    isCorrect: 1
+    feedbackAudio: {fileID: 8300000, guid: a62ca4dbc41792441bab9bd442a15ce9, type: 3}
+  - bubbleSprite: {fileID: 21300000, guid: 2c2c58991b7585141a64a4def6857bd4, type: 3}
+    isCorrect: 1
+    feedbackAudio: {fileID: 8300000, guid: a62ca4dbc41792441bab9bd442a15ce9, type: 3}
+  - bubbleSprite: {fileID: 21300000, guid: 5430485debcc89842a2147d548ef7ffd, type: 3}
+    isCorrect: 1
+    feedbackAudio: {fileID: 8300000, guid: a62ca4dbc41792441bab9bd442a15ce9, type: 3}
+  - bubbleSprite: {fileID: 21300000, guid: 0de3acb29132e954e95e2ccf63260635, type: 3}
+    isCorrect: 0
+    feedbackAudio: {fileID: 0}
+  - bubbleSprite: {fileID: 21300000, guid: 7f0afb9f25af8dc41b80f93144f34160, type: 3}
+    isCorrect: 0
+    feedbackAudio: {fileID: 0}
+  - bubbleSprite: {fileID: 21300000, guid: 99dba74c250af1343802202672bf4e70, type: 3}
+    isCorrect: 0
+    feedbackAudio: {fileID: 0}
+  background: {fileID: 21300000, guid: aaf00686244d1f34ea2b25f492f371b2, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotIdle: {fileID: 21300000, guid: 550a8afcda8e77249b1eb6e5cd73c18b, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 54ac8c313bebb7641ba1fd96887bd1fb, type: 3}
+  headingText: Burn the Bad Feeling
+  questionDialogueText: Drag the bad feelings in the fire!
+  correctDialogue: Thats correct
+  wrongDialogue: Thats wrong
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  questionDialogueAudio: {fileID: 8300000, guid: 58ba4beb34675e44387e6861a84a43b2, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 0
+  isPlatformer: 1
+  sceneToLoad: 1

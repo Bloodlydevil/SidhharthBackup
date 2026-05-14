@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 587d7aeaaaa5e1a4f8e93fccdb61d2fb, type: 3}
+  m_Name: MakarSanskrantiMiniScreenAudioItem 3
+  m_EditorClassIdentifier: Assembly-CSharp::TextAudioLessonItemSO
+  transiton: 0
+  Sprite: {fileID: 21300000, guid: 961148a946c7fcf42a4e24100300d0e7, type: 3}
+  Background: {fileID: 21300000, guid: b45e9817fbb702d40834a4b94ae0bb0e, type: 3}
+  DisplayName: "Follow the Sun\u2019s Path"
+  TextContent: "Winter is saying goodbye, and the Sun is waking up! It is starting
+    a new journey to bring us warm and sunny days. When the Sun moves this way, flowers
+    grow and birds sing. Let\u2019s wave hello to the Sun on its happy trip!"
+  AudioClip: {fileID: 8300000, guid: fde3626ec9e3adf41a7803aa8de7287f, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  isUsingBackButton: 1
+  displayFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  backwardSkip: 2

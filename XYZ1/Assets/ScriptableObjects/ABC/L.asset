@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e2fa5ea125657c4fbc61c1843d50c14, type: 3}
+  m_Name: L
+  m_EditorClassIdentifier: 
+  TracingData:
+    letter: 0
+    attempts: 0
+    guided_time_sec: 0
+    unguided_time_sec: 0
+    events: []
+  NameID: L
+  Question:
+  - Text: L is for ?
+    Audio: {fileID: 8300000, guid: 30b37eb15df585f42b5504f784fe3141, type: 3}
+  - Text: Can you find the word that starts with L ?
+    Audio: {fileID: 8300000, guid: 051440675ab185946a9ad3f6c2064984, type: 3}
+  - Text: Tap the one that starts with letter L .
+    Audio: {fileID: 8300000, guid: b37764d7a16633747ade3a6daa4c6034, type: 3}
+  Answer: Ladoo
+  Description: Share Ladoos, share smiles!
+  PronounceSentence: L for Ladoo
+  showContents: 1
+  prefab: {fileID: 1166591147057166, guid: 53e5015b1c667074b9c466a6d329367b, type: 3}
+  picture: {fileID: 21300000, guid: 0b947cdd91aa1d944983c2f0beb8af31, type: 3}
+  clip: {fileID: 8300000, guid: 6e6b529a5cc6b0944bed462a3b8ab3a6, type: 3}
+  starsTimePeriod: 15
+  starsNumber: 0
+  ID: -1
+  isLocked: 1
+  sound: {fileID: 11400000, guid: 9dd115b45f35b9a4eba3ebfc6507eddd, type: 2}

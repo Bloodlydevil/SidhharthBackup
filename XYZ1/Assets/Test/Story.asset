@@ -1,0 +1,157 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 322a9a793877e2049b72531f13d0fd83, type: 3}
+  m_Name: Story
+  m_EditorClassIdentifier: 
+  Pages:
+  - Image: {fileID: 21300000, guid: 1f4c45fb93f5aed4c88ac2c311f2008b, type: 3}
+    SyncAudio:
+      AudioClip: {fileID: 8300000, guid: c8edecc41c850a344889e64485dbeb01, type: 3}
+      SyncTexts:
+      - Text: Once,
+        TimeStamp: 0.2
+      - Text: in
+        TimeStamp: 0.4
+      - Text: a
+        TimeStamp: 0.7
+      - Text: little
+        TimeStamp: 0.8
+      - Text: town
+        TimeStamp: 1
+      - Text: by
+        TimeStamp: 1.3
+      - Text: the
+        TimeStamp: 1.5
+      - Text: sea,
+        TimeStamp: 1.7
+      - Text: lived
+        TimeStamp: 2
+      - Text: a
+        TimeStamp: 2.4
+      - Text: boy
+        TimeStamp: 2.48
+      - Text: named
+        TimeStamp: 2.68
+      - Text: Callum.
+        TimeStamp: 2.9
+      - Text: More
+        TimeStamp: 3.7
+      - Text: than
+        TimeStamp: 4.2
+      - Text: anything,
+        TimeStamp: 4.4
+      - Text: he
+        TimeStamp: 4.8
+      - Text: loved
+        TimeStamp: 5.1
+      - Text: to
+        TimeStamp: 5.4
+      - Text: watch
+        TimeStamp: 5.5
+      - Text: the
+        TimeStamp: 5.7
+      - Text: birds.
+        TimeStamp: 5.9
+      - Text: He
+        TimeStamp: 6.4
+      - Text: watched
+        TimeStamp: 6.9
+      - Text: them
+        TimeStamp: 7.2
+      - Text: dip
+        TimeStamp: 7.4
+      - Text: and
+        TimeStamp: 7.7
+      - Text: soar
+        TimeStamp: 7.9
+      - Text: and
+        TimeStamp: 8.3
+      - Text: glide
+        TimeStamp: 8.6
+      - Text: in
+        TimeStamp: 8.9
+      - Text: the
+        TimeStamp: 9.08
+      - Text: big,
+        TimeStamp: 9.2
+      - Text: wide
+        TimeStamp: 9.4
+      - Text: sky.
+        TimeStamp: 9.6
+  - Image: {fileID: 21300000, guid: d3fef084365fa3241ba9c2b3dc318465, type: 3}
+    SyncAudio:
+      AudioClip: {fileID: 8300000, guid: 9e587aa586b00a849b797834fd3ec2b2, type: 3}
+      SyncTexts:
+      - Text: Kalam's
+        TimeStamp: 0.8
+      - Text: father
+        TimeStamp: 0.6
+      - Text: would
+        TimeStamp: 0.8
+      - Text: often
+        TimeStamp: 1
+      - Text: find
+        TimeStamp: 1.2
+      - Text: him
+        TimeStamp: 1.4
+      - Text: there.
+        TimeStamp: 1.6
+      - Text: He
+        TimeStamp: 2.08
+      - Text: would
+        TimeStamp: 2.5
+      - Text: sit
+        TimeStamp: 2.6
+      - Text: with
+        TimeStamp: 2.7
+      - Text: Kalam
+        TimeStamp: 2.9
+      - Text: and
+        TimeStamp: 3.4
+      - Text: say
+        TimeStamp: 3.6
+      - Text: with
+        TimeStamp: 3.8
+      - Text: a
+        TimeStamp: 3.9
+      - Text: warm
+        TimeStamp: 4.04
+      - Text: smile,
+        TimeStamp: 4.3
+      - Text: if
+        TimeStamp: 4.9
+      - Text: you
+        TimeStamp: 5.3
+      - Text: dream
+        TimeStamp: 5.4
+      - Text: of
+        TimeStamp: 5.7
+      - Text: flying,
+        TimeStamp: 5.8
+      - Text: son,
+        TimeStamp: 6.2
+      - Text: you
+        TimeStamp: 6.7
+      - Text: must
+        TimeStamp: 7.08
+      - Text: first
+        TimeStamp: 7.3
+      - Text: learn
+        TimeStamp: 7.6
+      - Text: everything
+        TimeStamp: 7.9
+      - Text: about
+        TimeStamp: 8.2
+      - Text: the
+        TimeStamp: 8.5
+      - Text: birds.
+        TimeStamp: 8.6

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: ABC-Lesson
+  m_EditorClassIdentifier: 
+  LessonName: ABC
+  OnAllLessonFinisedScene: 3
+  LessonItems:
+  - {fileID: 11400000, guid: 89df02b9975d4264ab2b14bb46020525, type: 2}
+  - {fileID: 11400000, guid: 298138c10bf493a4daa8c56648e69b9f, type: 2}
+  - {fileID: 11400000, guid: a1d699823eedfd54bbac4eed9ae41695, type: 2}
+  - {fileID: 11400000, guid: f06ced843beff3e43879db19467e0101, type: 2}
+  - {fileID: 11400000, guid: 65bc0ff6108f94f478df612b0c792cda, type: 2}
+  - {fileID: 11400000, guid: d963c96bd33beb2438f3f32a88ed7032, type: 2}
+  - {fileID: 11400000, guid: 96f9964b74327944499b86f2cc386737, type: 2}

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: Circles
+  m_EditorClassIdentifier: 
+  LessonName: Circles
+  OnAllLessonFinisedScene: 7
+  LessonItems:
+  - {fileID: 11400000, guid: 256b56efb57195b40bc8149b4a37e504, type: 2}
+  - {fileID: 11400000, guid: ff4e23f20d40d0943807df7344f4464c, type: 2}
+  - {fileID: 11400000, guid: 2a3643431e591194a9e42fd977beba55, type: 2}
+  - {fileID: 11400000, guid: ccba21d812e82c44d8f085a6066fe528, type: 2}

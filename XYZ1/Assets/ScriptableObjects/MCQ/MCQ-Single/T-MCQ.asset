@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47b65ed31d87aa641b7cfab4372fa86b, type: 3}
+  m_Name: T-MCQ
+  m_EditorClassIdentifier: 
+  NameID: T
+  Question:
+  - Text: T is for ?
+    Audio: {fileID: 8300000, guid: 7ce5e5c9dce582349afb934c3553aa56, type: 3}
+  - Text: Can you find the word that starts with T ?
+    Audio: {fileID: 8300000, guid: 1a39f29dd49d1384ca4f225e34a1a985, type: 3}
+  - Text: Tap the one that starts with letter T .
+    Audio: {fileID: 8300000, guid: 23b34b809db70494a999f16007b606ce, type: 3}
+  Options:
+  - optionText: Qutub Minar
+    optionImage: {fileID: 21300000, guid: 4011bcafece723e458e54e137cb008c3, type: 3}
+    AudioClip: {fileID: 8300000, guid: 35a2c684244277c41aefa85f9798fe87, type: 3}
+  - optionText: Rangoli
+    optionImage: {fileID: 21300000, guid: 5d822c6ee49b9f34ba482bcb74adc3ca, type: 3}
+    AudioClip: {fileID: 8300000, guid: 53bef650002227e469036426972fa5fd, type: 3}
+  - optionText: Saree
+    optionImage: {fileID: 21300000, guid: 98846cc39d523f74083764d06e21098a, type: 3}
+    AudioClip: {fileID: 8300000, guid: 6cfc1629df904834f835c62efbe094e5, type: 3}
+  - optionText: Tabla
+    optionImage: {fileID: 21300000, guid: e24ca0fa1495c3542b250d0457ec050b, type: 3}
+    AudioClip: {fileID: 8300000, guid: fe744716906c65045a048a39dd810f94, type: 3}
+  - optionText: Utsav
+    optionImage: {fileID: 21300000, guid: 9a7257b9cd7e63241985b51b81ceb766, type: 3}
+    AudioClip: {fileID: 8300000, guid: 2f7c107b5f3b717468a80309045f3d31, type: 3}
+  - optionText: Volcano
+    optionImage: {fileID: 21300000, guid: 479dca7dba9131c43840d86c4cdb105f, type: 3}
+    AudioClip: {fileID: 8300000, guid: 732fe34edc48fcc4bbcab1f9f0ad6cf4, type: 3}
+  CorrectOptionIndex: 3

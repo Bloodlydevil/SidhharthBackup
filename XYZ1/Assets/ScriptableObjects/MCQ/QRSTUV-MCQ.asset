@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43e749cafaba06544bbf4e54ce8040aa, type: 3}
+  m_Name: QRSTUV-MCQ
+  m_EditorClassIdentifier: 
+  ThemePreFab: {fileID: 2941677983356640283, guid: 79d3e0524f7e02941a3ec52ebdbbd21b, type: 3}
+  MCQData:
+  - {fileID: 11400000, guid: 21fb9a9b1d913aa41ab4e1308dcef325, type: 2}
+  - {fileID: 11400000, guid: 0e7d7d686f82155448942560c23359c2, type: 2}
+  - {fileID: 11400000, guid: d19f068aa6afb65448d1803f21073569, type: 2}
+  - {fileID: 11400000, guid: 0b8867e1333e47f46be8c7d77a6841e3, type: 2}
+  - {fileID: 11400000, guid: 5f73430a2cd18b94cb49d332ebf349b7, type: 2}
+  - {fileID: 11400000, guid: f6bc98af28dfeaa43ab5bfbf610e9626, type: 2}

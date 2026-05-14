@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: QRSTUV-Lesson
+  m_EditorClassIdentifier: 
+  LessonName: QRSTUV
+  OnAllLessonFinisedScene: 3
+  LessonItems:
+  - {fileID: 11400000, guid: 112731df1698ddf418ee08ed122537a7, type: 2}
+  - {fileID: 11400000, guid: ed5b8a677a46c4a44add012cc08d5045, type: 2}
+  - {fileID: 11400000, guid: 54a39123e887eed46b4dbc94895c5a79, type: 2}
+  - {fileID: 11400000, guid: 51fb5e9523f17a945a9e645bf0e92fd7, type: 2}
+  - {fileID: 11400000, guid: 676ed3369c88cb1449c5993dc027dc39, type: 2}
+  - {fileID: 11400000, guid: ee7f77e67c531d645af94c4cc4f362a6, type: 2}
+  - {fileID: 11400000, guid: 41e2667bb069e5345b24620cf2a05f3d, type: 2}
+  - {fileID: 11400000, guid: 66567d3f7e680ac4f9ace20c8c336d96, type: 2}
+  - {fileID: 11400000, guid: b002ef731b15b1045ae09c4a8cdb380c, type: 2}
+  - {fileID: 11400000, guid: 97accb28cc43f524eaac409d92a5ddf2, type: 2}
+  - {fileID: 11400000, guid: 98c9f05424638eb4ba6e5ae078ccfa49, type: 2}
+  - {fileID: 11400000, guid: 906d1d936d6a1a846bf925ef03ab0810, type: 2}
+  - {fileID: 11400000, guid: 80948df837040294c99404acf018d2a0, type: 2}

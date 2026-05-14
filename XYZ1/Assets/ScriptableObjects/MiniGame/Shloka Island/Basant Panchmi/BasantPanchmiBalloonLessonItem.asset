@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3ad2eae4728cb164b899299a696c3e39, type: 3}
+  m_Name: BasantPanchmiBalloonLessonItem
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaIslandBalloonLessonItemSO
+  transiton: 0
+  balloons:
+  - balloonSprite: {fileID: 21300000, guid: 010e34ec950e8694cbb9a892e98ff86b, type: 3}
+    isCorrect: 0
+    feedbackDialogue: No Not Quite!
+    feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 58214f4b03cf75747a42d1fafad6b276, type: 3}
+    isCorrect: 0
+    feedbackDialogue: No Not Quite!
+    feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 79709a7e54c240249ab3cde99f244af2, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! that's a book!
+    feedbackAudio: {fileID: 8300000, guid: 3f2eb287ddf5c25418340b9fd8e0f5b1, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: f0fd4380ca0a7d24699ffbf5048dc885, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! That is Kurta!
+    feedbackAudio: {fileID: 8300000, guid: 5fb649bbc78f43a4baa56ae9392a27fe, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: 4c25bc612b6fb9e449e30099d12c2315, type: 3}
+    isCorrect: 1
+    feedbackDialogue: Great! That's a Veena!
+    feedbackAudio: {fileID: 8300000, guid: e6354c50bebdbfb489f20c9f3d01e835, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  - balloonSprite: {fileID: 21300000, guid: c399faf4a4269f242b544143bbf53e2e, type: 3}
+    isCorrect: 0
+    feedbackDialogue: No Not Quite!
+    feedbackAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+    balloonPop: {fileID: 8300000, guid: ecfb80a63f882cd4482b3b9ffd679ccf, type: 3}
+  background: {fileID: 21300000, guid: 9631cb4e2c3949e41ae129675627cbe0, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotNormal: {fileID: 21300000, guid: a2a460468526c36439fc3159001ec77f, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 282c68b81a5b9224eb0005280dde336b, type: 3}
+  headingText: Pop the balloons that are matching with Basant Panchami
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  QuestionAudio: {fileID: 8300000, guid: 353fdf6e3b65eeb478a0edb61c2da1e7, type: 3}
+  BackGroundAudio: {fileID: 0}
+  backwardSkip: 1

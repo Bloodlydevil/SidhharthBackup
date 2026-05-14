@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: 8743be4be21298f45910890780b80b48
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2749301831788239350
+    second: nABC-fireworks 3_0
+  - first:
+      213: -3565933051162313968
+    second: nABC-fireworks 3_1
+  - first:
+      213: -3778119446943503028
+    second: nABC-fireworks 3_2
+  - first:
+      213: 1306913610917998356
+    second: nABC-fireworks 3_3
+  - first:
+      213: 7146520119825731821
+    second: nABC-fireworks 3_4
+  - first:
+      213: 3504675755957547670
+    second: nABC-fireworks 3_5
+  - first:
+      213: 3885018429682950103
+    second: nABC-fireworks 3_6
+  - first:
+      213: -6331777946816426325
+    second: nABC-fireworks 3_7
+  - first:
+      213: -6397490638828816597
+    second: nABC-fireworks 3_8
+  - first:
+      213: 5084792914387666332
+    second: nABC-fireworks 3_9
+  - first:
+      213: -4321504947971348393
+    second: nABC-fireworks 3_10
+  - first:
+      213: -6095328581717858377
+    second: nABC-fireworks 3_11
+  - first:
+      213: -1307000684761065830
+    second: nABC-fireworks 3_12
+  - first:
+      213: 9045229102148341306
+    second: nABC-fireworks 3_13
+  - first:
+      213: -4086562295481347749
+    second: nABC-fireworks 3_14
+  - first:
+      213: 2043943553639207448
+    second: nABC-fireworks 3_15
+  - first:
+      213: 8586185427402523193
+    second: nABC-fireworks 3_16
+  - first:
+      213: 3066072549488874199
+    second: nABC-fireworks 3_17
+  - first:
+      213: 809168451363708465
+    second: nABC-fireworks 3_18
+  - first:
+      213: 2715141511068711025
+    second: nABC-fireworks 3_19
+  - first:
+      213: -5298578534252969742
+    second: nABC-fireworks 3_20
+  - first:
+      213: 188850689969004974
+    second: nABC-fireworks 3_21
+  - first:
+      213: -5383457699071137610
+    second: nABC-fireworks 3_22
+  - first:
+      213: -7386964337484428791
+    second: nABC-fireworks 3_23
+  - first:
+      213: 3924463755070739045
+    second: nABC-fireworks 3_24
+  - first:
+      213: 6274054163494258182
+    second: nABC-fireworks 3_25
+  - first:
+      213: 2954532171212068651
+    second: nABC-fireworks 3_26
+  - first:
+      213: -1149883328165983124
+    second: nABC-fireworks 3_27
+  - first:
+      213: -7520217017939157785
+    second: nABC-fireworks 3_28
+  - first:
+      213: -4105286269591313057
+    second: nABC-fireworks 3_29
+  - first:
+      213: 2686210378353168234
+    second: nABC-fireworks 3_30
+  - first:
+      213: -6270635600291792507
+    second: nABC-fireworks 3_31
+  - first:
+      213: 442304157751791302
+    second: nABC-fireworks 3_32
+  - first:
+      213: 5147622443564703099
+    second: nABC-fireworks 3_33
+  - first:
+      213: 6286828975526617455
+    second: nABC-fireworks 3_34
+  - first:
+      213: -130976990276590430
+    second: nABC-fireworks 3_35
+  - first:
+      213: -8377742579637470522
+    second: nABC-fireworks 3_36
+  - first:
+      213: 2432777172187607984
+    second: nABC-fireworks 3_37
+  - first:
+      213: 180432690563536628
+    second: nABC-fireworks 3_38
+  - first:
+      213: 5961243977729520383
+    second: nABC-fireworks 3_39
+  - first:
+      213: 823036904447733605
+    second: nABC-fireworks 3_40
+  - first:
+      213: -4215591624421669812
+    second: nABC-fireworks 3_41
+  - first:
+      213: 4814030037452837728
+    second: nABC-fireworks 3_42
+  - first:
+      213: 3510900444345349772
+    second: nABC-fireworks 3_43
+  - first:
+      213: 4404665224695051084
+    second: nABC-fireworks 3_44
+  - first:
+      213: -8317412735463933302
+    second: nABC-fireworks 3_45
+  - first:
+      213: 8303972698058278353
+    second: nABC-fireworks 3_46
+  - first:
+      213: -7727941303371560821
+    second: nABC-fireworks 3_47
+  - first:
+      213: 5396933993492643035
+    second: nABC-fireworks 3_48
+  - first:
+      213: -4612114521932245707
+    second: nABC-fireworks 3_49
+  - first:
+      213: 3452260454275357011
+    second: nABC-fireworks 3_50
+  - first:
+      213: -762009334905085831
+    second: nABC-fireworks 3_51
+  - first:
+      213: 3849981747713736147
+    second: nABC-fireworks 3_52
+  - first:
+      213: -2218860436662982779
+    second: nABC-fireworks 3_53
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 1
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: nABC-fireworks 3_0
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 361
+        width: 223
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f99118137b772620800000000000000
+      internalID: 2749301831788239350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_1
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 366
+        width: 75
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b35a878c2438ec0800000000000000
+      internalID: -3565933051162313968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_2
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 401
+        width: 33
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4defed516c619bc0800000000000000
+      internalID: -3778119446943503028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_3
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 392
+        width: 23
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41fe3ea3107132210800000000000000
+      internalID: 1306913610917998356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_4
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 450
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de015626f2a8d2360800000000000000
+      internalID: 7146520119825731821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_5
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 434
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692f5ce080c13a030800000000000000
+      internalID: 3504675755957547670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_6
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 382
+        width: 49
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df19179dab5ae530800000000000000
+      internalID: 3885018429682950103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_7
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 381
+        width: 66
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baeca5b21810128a0800000000000000
+      internalID: -6331777946816426325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_8
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 355
+        width: 175
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27b8bac82c8737a0800000000000000
+      internalID: -6397490638828816597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_9
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 449
+        width: 19
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95008a1730d09640800000000000000
+      internalID: 5084792914387666332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_10
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 452
+        width: 24
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7582319652ee604c0800000000000000
+      internalID: -4321504947971348393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_11
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 443
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7eb6903fa096ba0800000000000000
+      internalID: -6095328581717858377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 88
+        width: 318
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96df9f4dc99cdde0800000000000000
+      internalID: -1307000684761065830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_13
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 380
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ec399d1fb178d70800000000000000
+      internalID: 9045229102148341306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 382
+        width: 74
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5154596e3d9947c0800000000000000
+      internalID: -4086562295481347749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_15
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 290
+        width: 21
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8125d9f25db8d5c10800000000000000
+      internalID: 2043943553639207448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_16
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 331
+        width: 37
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93286f79722482770800000000000000
+      internalID: 8586185427402523193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_17
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 373
+        width: 185
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d25cdf2db0ec8a20800000000000000
+      internalID: 3066072549488874199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_18
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 354
+        width: 127
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e9cfa5b6eba3b00800000000000000
+      internalID: 809168451363708465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_19
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 375
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178fa22a1de1ea520800000000000000
+      internalID: 2715141511068711025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_20
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 325
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0875b65eaa776b0800000000000000
+      internalID: -5298578534252969742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_21
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 328
+        width: 24
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1a033b3beee9200800000000000000
+      internalID: 188850689969004974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_22
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 321
+        width: 70
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8e587debd1a45b0800000000000000
+      internalID: -5383457699071137610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_23
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 283
+        width: 215
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a03c7a21b3c7990800000000000000
+      internalID: -7386964337484428791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_24
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56213e61efe767630800000000000000
+      internalID: 3924463755070739045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_25
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 351
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 606c2a4350be11750800000000000000
+      internalID: 6274054163494258182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_26
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 335
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b271f8e1b5b900920800000000000000
+      internalID: 2954532171212068651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_27
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 224
+        width: 230
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6cc583943bca00f0800000000000000
+      internalID: -1149883328165983124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_28
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 301
+        width: 45
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec93eb4772d2a790800000000000000
+      internalID: -7520217017939157785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_29
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 316
+        width: 89
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f55a8b773e71707c0800000000000000
+      internalID: -4105286269591313057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_30
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 307
+        width: 52
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f45b16b16574520800000000000000
+      internalID: 2686210378353168234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_31
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 306
+        width: 52
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58970b0152a3af8a0800000000000000
+      internalID: -6270635600291792507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_32
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 286
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce497db941632600800000000000000
+      internalID: 442304157751791302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_33
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 268
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d9082d657007740800000000000000
+      internalID: 5147622443564703099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_34
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 187
+        width: 183
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61a5e9e4ad4f3750800000000000000
+      internalID: 6286828975526617455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_35
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 111
+        width: 150
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a460dc0f1dae2ef0800000000000000
+      internalID: -130976990276590430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_36
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 278
+        width: 51
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca3b01d2874cbb80800000000000000
+      internalID: -8377742579637470522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_37
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 254
+        width: 34
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3fbedd2f5f2c120800000000000000
+      internalID: 2432777172187607984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_38
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 166
+        width: 22
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f658ea7396018200800000000000000
+      internalID: 180432690563536628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_39
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 264
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2310050d79ab250800000000000000
+      internalID: 5961243977729520383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_40
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 277
+        width: 53
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fe4a634b30c6b00800000000000000
+      internalID: 823036904447733605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_41
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 8
+        width: 215
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c440c34b0c53f75c0800000000000000
+      internalID: -4215591624421669812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_42
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 62
+        width: 90
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063df6030dedec240800000000000000
+      internalID: 4814030037452837728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_43
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 42
+        width: 31
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8637f24a5939b030800000000000000
+      internalID: 3510900444345349772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_44
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 25
+        width: 75
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43f6785fa3802d30800000000000000
+      internalID: 4404665224695051084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_45
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 77
+        width: 104
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8abc544f2d929c80800000000000000
+      internalID: -8317412735463933302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_46
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 113
+        width: 152
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d54e4c2c23ad3370800000000000000
+      internalID: 8303972698058278353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_47
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 249
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8808773456d0c490800000000000000
+      internalID: -7727941303371560821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_48
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 172
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcfb567fd2c5ea40800000000000000
+      internalID: 5396933993492643035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_49
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 187
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535dec0474a7effb0800000000000000
+      internalID: -4612114521932245707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_50
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 0
+        width: 35
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3591631a794e8ef20800000000000000
+      internalID: 3452260454275357011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_51
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 169
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97063751c8ccc65f0800000000000000
+      internalID: -762009334905085831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_52
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 86
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddf6306002ed6530800000000000000
+      internalID: 3849981747713736147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nABC-fireworks 3_53
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 66
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587e88a50360531e0800000000000000
+      internalID: -2218860436662982779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      nABC-fireworks 3_0: 2749301831788239350
+      nABC-fireworks 3_1: -3565933051162313968
+      nABC-fireworks 3_10: -4321504947971348393
+      nABC-fireworks 3_11: -6095328581717858377
+      nABC-fireworks 3_12: -1307000684761065830
+      nABC-fireworks 3_13: 9045229102148341306
+      nABC-fireworks 3_14: -4086562295481347749
+      nABC-fireworks 3_15: 2043943553639207448
+      nABC-fireworks 3_16: 8586185427402523193
+      nABC-fireworks 3_17: 3066072549488874199
+      nABC-fireworks 3_18: 809168451363708465
+      nABC-fireworks 3_19: 2715141511068711025
+      nABC-fireworks 3_2: -3778119446943503028
+      nABC-fireworks 3_20: -5298578534252969742
+      nABC-fireworks 3_21: 188850689969004974
+      nABC-fireworks 3_22: -5383457699071137610
+      nABC-fireworks 3_23: -7386964337484428791
+      nABC-fireworks 3_24: 3924463755070739045
+      nABC-fireworks 3_25: 6274054163494258182
+      nABC-fireworks 3_26: 2954532171212068651
+      nABC-fireworks 3_27: -1149883328165983124
+      nABC-fireworks 3_28: -7520217017939157785
+      nABC-fireworks 3_29: -4105286269591313057
+      nABC-fireworks 3_3: 1306913610917998356
+      nABC-fireworks 3_30: 2686210378353168234
+      nABC-fireworks 3_31: -6270635600291792507
+      nABC-fireworks 3_32: 442304157751791302
+      nABC-fireworks 3_33: 5147622443564703099
+      nABC-fireworks 3_34: 6286828975526617455
+      nABC-fireworks 3_35: -130976990276590430
+      nABC-fireworks 3_36: -8377742579637470522
+      nABC-fireworks 3_37: 2432777172187607984
+      nABC-fireworks 3_38: 180432690563536628
+      nABC-fireworks 3_39: 5961243977729520383
+      nABC-fireworks 3_4: 7146520119825731821
+      nABC-fireworks 3_40: 823036904447733605
+      nABC-fireworks 3_41: -4215591624421669812
+      nABC-fireworks 3_42: 4814030037452837728
+      nABC-fireworks 3_43: 3510900444345349772
+      nABC-fireworks 3_44: 4404665224695051084
+      nABC-fireworks 3_45: -8317412735463933302
+      nABC-fireworks 3_46: 8303972698058278353
+      nABC-fireworks 3_47: -7727941303371560821
+      nABC-fireworks 3_48: 5396933993492643035
+      nABC-fireworks 3_49: -4612114521932245707
+      nABC-fireworks 3_5: 3504675755957547670
+      nABC-fireworks 3_50: 3452260454275357011
+      nABC-fireworks 3_51: -762009334905085831
+      nABC-fireworks 3_52: 3849981747713736147
+      nABC-fireworks 3_53: -2218860436662982779
+      nABC-fireworks 3_6: 3885018429682950103
+      nABC-fireworks 3_7: -6331777946816426325
+      nABC-fireworks 3_8: -6397490638828816597
+      nABC-fireworks 3_9: 5084792914387666332
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

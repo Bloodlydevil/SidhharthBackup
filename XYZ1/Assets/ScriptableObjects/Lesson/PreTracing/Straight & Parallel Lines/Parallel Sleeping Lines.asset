@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: Parallel Sleeping Lines
+  m_EditorClassIdentifier: 
+  LessonName: Parallel Sleeping Lines
+  OnAllLessonFinisedScene: 7
+  LessonItems:
+  - {fileID: 11400000, guid: 6a3aedceb1ff0fd41801961f1f1ef30c, type: 2}
+  - {fileID: 11400000, guid: 9fce5c7880b697048b4ab6bd523aee56, type: 2}
+  - {fileID: 11400000, guid: 612f7feee8592214a955da3df41a0235, type: 2}
+  - {fileID: 11400000, guid: 2033eef2e7a8bea44a44f99d0a63fd9b, type: 2}
+  - {fileID: 11400000, guid: 0f9623fbd44edca42906a2c463917f34, type: 2}

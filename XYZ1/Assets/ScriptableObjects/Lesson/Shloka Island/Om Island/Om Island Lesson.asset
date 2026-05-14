@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: Om Island Lesson
+  m_EditorClassIdentifier: Assembly-CSharp::LessonSO
+  LessonName: Om Island
+  OnAllLessonFinisedScene: 3
+  LessonItems:
+  - {fileID: 11400000, guid: ae8859ffa7fd900408ef814be03de34f, type: 2}
+  - {fileID: 11400000, guid: bbe72af541ffbb547bde72b68e34b21e, type: 2}
+  - {fileID: 11400000, guid: c931ee378d7f8324eb2f6a792466b170, type: 2}
+  - {fileID: 11400000, guid: 58a41dfa6f7034848813d5d523ca2251, type: 2}
+  - {fileID: 11400000, guid: 73107d75668f5104f8d60fc0f0b621be, type: 2}
+  - {fileID: 11400000, guid: 00e6b155f1e2789429417b107c4a1cac, type: 2}
+  - {fileID: 11400000, guid: 49b0939e0dd40114c9cdc74afcae68ed, type: 2}
+  - {fileID: 11400000, guid: 34ef77925fbbf8f4c8972486d54466bd, type: 2}
+  - {fileID: 11400000, guid: e676895cb08b50944971fe1eb109c640, type: 2}

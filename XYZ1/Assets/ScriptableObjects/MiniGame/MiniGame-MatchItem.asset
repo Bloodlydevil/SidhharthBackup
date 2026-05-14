@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51c676a7a4093f54399f4000ccba9012, type: 3}
+  m_Name: MiniGame-MatchItem
+  m_EditorClassIdentifier: 
+  transiton: 0
+  Background: {fileID: -2188297081393006799, guid: a5d7e7c6b461d814aace37d6c9059741, type: 3}
+  PairImages:
+  - LeftImage: {fileID: 21300000, guid: cef8279eabf416544b056c871bd8a2a1, type: 3}
+    RightImage: {fileID: 21300000, guid: cef8279eabf416544b056c871bd8a2a1, type: 3}
+  - LeftImage: {fileID: 21300000, guid: 0196dcbbe4f672143af93e4606c101b5, type: 3}
+    RightImage: {fileID: 21300000, guid: 0196dcbbe4f672143af93e4606c101b5, type: 3}
+  - LeftImage: {fileID: 21300000, guid: 9f945e5d94273244a8b22d30dd9f5969, type: 3}
+    RightImage: {fileID: 21300000, guid: 9f945e5d94273244a8b22d30dd9f5969, type: 3}

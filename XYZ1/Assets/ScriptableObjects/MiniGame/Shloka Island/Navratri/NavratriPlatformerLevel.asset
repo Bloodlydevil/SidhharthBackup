@@ -1,0 +1,309 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ac0fc5480d45b64da7274ed73874aa4, type: 3}
+  m_Name: NavratriPlatformerLevel
+  m_EditorClassIdentifier: Assembly-CSharp::PlatformerLevelItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  playerSprite: {fileID: 21300000, guid: 02f12690bfc7d7b43a400e5d915dec31, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: 0ce19b49f99641744a70c17434acdce8, type: 3}
+  backgroundMusic: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  idle: {fileID: 7400000, guid: ab91b2d8fef193642b638af64757ca92, type: 2}
+  walk: {fileID: 7400000, guid: 1beb7c21c8a7d484d832c8eca27409d0, type: 2}
+  jump:
+  - {fileID: 7400000, guid: 0f41f0005dcc8384a87d1703e20c64fd, type: 2}
+  - {fileID: 7400000, guid: d2e8a816169dd5848a94a3267fc780cf, type: 2}
+  - {fileID: 7400000, guid: 7809e171b08e3924a93e76997af23f14, type: 2}
+  - {fileID: 7400000, guid: 076c6a88f3a9d5f4db033d8bc391a515, type: 2}
+  - {fileID: 7400000, guid: b2e6903e3f8e90c468009ca2d2d52a0e, type: 2}
+  popUpMascot: {fileID: 21300000, guid: da777310343a3284195faa6c82cd7da9, type: 3}
+  isFemale: 0
+  segments:
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 0
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: da777310343a3284195faa6c82cd7da9, type: 3}
+    dialogueSequence:
+    - text: "Namaste! I\u2019m Octo. Today is Navratri, the festival of nine nights
+        of strength and devotion."
+      audio: {fileID: 8300000, guid: e40e085a8d84d51448774d57c83ad167, type: 3}
+    - text: We celebrate Goddess Durga and the power of courage, kindness, and faith.
+      audio: {fileID: 8300000, guid: 0b12be36cf5f06a43bb01fbd14b29db0, type: 3}
+    - text: "Let\u2019s dance with joy, stay calm and brave, and fill our hearts
+        with light. Come, let\u2019s celebrate Navratri!"
+      audio: {fileID: 8300000, guid: 962f8ee4b04c2524985ddbaa32bf6978, type: 3}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: da777310343a3284195faa6c82cd7da9, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: da777310343a3284195faa6c82cd7da9, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 9d0ee4ac5297b8342a67ce6f6fd98510, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: da777310343a3284195faa6c82cd7da9, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 9d0ee4ac5297b8342a67ce6f6fd98510, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: da777310343a3284195faa6c82cd7da9, type: 3}
+    dialogueSequence:
+    - text: 'Hello children, today we are learning about Chaitra Navratri, a festival
+        of nine sacred nights dedicated to Goddess Durga.
+
+'
+      audio: {fileID: 8300000, guid: 47fcee82e0310ff42a0f0572e7c58196, type: 3}
+    - text: 'It marks the beginning of the Hindu New Year, Vikram Samvat, and is
+        celebrated in spring with nine days of fasting and prayer.
+
+'
+      audio: {fileID: 8300000, guid: 8f55715ae96d5de4f93e3989abb1b008, type: 3}
+    - text: 'Long ago, a demon named Mahishasura received a boon from Brahma that
+        no man or god could defeat him.
+
+'
+      audio: {fileID: 8300000, guid: 1e0cf344c21584d40801033dd697b06f, type: 3}
+    - text: When he spread fear everywhere, the divine energies of Vishnu and Shiva
+        joined to create Goddess Durga.
+      audio: {fileID: 8300000, guid: 1cad004a4192f034f92d8924334b856c, type: 3}
+    - text: 'With ten arms and calm strength, she fought him for nine days and defeated
+        him on the tenth.
+
+        That is why she is called Mahishasura Mardini.'
+      audio: {fileID: 8300000, guid: 465bb745d1ad3b04481960f2c51d99f9, type: 3}
+    - text: 'This story reminds us that when goodness unites, it is stronger than
+        any evil, and that strength lives inside all of us. '
+      audio: {fileID: 8300000, guid: d33ba172b851a3a499a99b0f83fd630c, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: a364a9dfe807a3e43a70d1d1418799cd, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 9d0ee4ac5297b8342a67ce6f6fd98510, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: da777310343a3284195faa6c82cd7da9, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: ddf9f03694268224183c1e2884af24a1, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 9ccdd004edbd60f44a1374cdcb34f38a, type: 3}
+    dialogueSequence:
+    - text: Children, during Chaitra Navratri, each of the nine days is dedicated
+        to a different form of Goddess Durga, and each day has a special colour and
+        life lesson.
+      audio: {fileID: 8300000, guid: 89df5e395c02a474d8d0193abbc32699, type: 3}
+    - text: ' We worship Shailaputri for strength, Brahmacharini for focus, Chandraghanta
+        for bravery, and Kushmanda for positivity.'
+      audio: {fileID: 8300000, guid: d7938509a88c4d042995feb1f698678c, type: 3}
+    - text: We pray to Skandamata for love, Katyayani for courage, Kalaratri for
+        fearlessness, Mahagauri for kindness, and Siddhidatri for wisdom.
+      audio: {fileID: 8300000, guid: 4ad780624af794d45a691a366355839d, type: 3}
+    - text: 'Families fast, pray, light an Akhand Jyot, place a kalash, and sow barley
+        seeds that slowly grow, reminding us that faith and patience bring new beginnings. '
+      audio: {fileID: 8300000, guid: 33f5dfe7bba101c42bf49ce85b48c93d, type: 3}
+    - text: On the eighth or ninth day, Kanya Pujan is performed to honor young girls
+        with love and respect.
+      audio: {fileID: 8300000, guid: b3de12e3ea505b243933d72862be99ac, type: 3}
+    - text: Navratri is not only about rituals. It is a journey from strength to
+        devotion, from courage to wisdom, teaching us to remove negativity and grow
+        into better versions of ourselves.
+      audio: {fileID: 8300000, guid: 554d44c2d74dc3c489ebe71340b62f0f, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: 59b34054cb5bd6b49adfa0a24b3a7147, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: ddf9f03694268224183c1e2884af24a1, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 9ccdd004edbd60f44a1374cdcb34f38a, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 4f9c2f7037aa26341979045b1cb0319e, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 8a97e1ba77a81a84c84f50600114f53c, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: e2d750123d1ead849a7c46a58a318aef, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 8a97e1ba77a81a84c84f50600114f53c, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 4f9c2f7037aa26341979045b1cb0319e, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 8a97e1ba77a81a84c84f50600114f53c, type: 3}
+    dialogueSequence:
+    - text: Let me tell you a short story. There was a boy named Aarav who became
+        angry very quickly.
+      audio: {fileID: 8300000, guid: b36f88a823cfa654ca76ea0078c8b3ec, type: 3}
+    - text: "During Navratri, his grandmother told him, \u201CJust as Durga defeated
+        a demon outside, you must defeat the demon inside.\u201D That demon was anger."
+      audio: {fileID: 8300000, guid: e1f8d97d1b54d0043a41398e92e20b57, type: 3}
+    - text: For nine days, Aarav practiced pausing when he felt angry and choosing
+        gratitude over jealousy. Slowly, he began to change.
+      audio: {fileID: 8300000, guid: ef2fdc5384e123342afe2ff56c520514, type: 3}
+    - text: Navratri teaches us that our real battles are inside us. Mahishasura
+        can be pride, fear, or laziness, and Durga is the courage, patience, focus,
+        and faith within us.
+      audio: {fileID: 8300000, guid: 20accd3586f1cc04da6725b489447521, type: 3}
+    - text: That is why Navratri comes at the beginning of the year, to remind us
+        to start fresh, grow kinder and braver, and master ourselves.
+      audio: {fileID: 8300000, guid: d410300ebd95190418cf15ad20100741, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: 134c9c8d899c226468a0464aa22c715a, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 4f9c2f7037aa26341979045b1cb0319e, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 8a97e1ba77a81a84c84f50600114f53c, type: 3}
+    dialogueSequence:
+    - text: Let me tell you a short story. There was a boy named Aarav who became
+        angry very quickly.
+      audio: {fileID: 0}
+    - text: "During Navratri, his grandmother told him, \u201CJust as Durga defeated
+        a demon outside, you must defeat the demon inside.\u201D That demon was anger."
+      audio: {fileID: 0}
+    - text: For nine days, Aarav practiced pausing when he felt angry and choosing
+        gratitude over jealousy. Slowly, he began to change.
+      audio: {fileID: 0}
+    - text: Navratri teaches us that our real battles are inside us. Mahishasura
+        can be pride, fear, or laziness, and Durga is the courage, patience, focus,
+        and faith within us.
+      audio: {fileID: 0}
+    - text: That is why Navratri comes at the beginning of the year, to remind us
+        to start fresh, grow kinder and braver, and master ourselves.
+      audio: {fileID: 0}
+    gifSprites:
+    - {fileID: 21300000, guid: 134c9c8d899c226468a0464aa22c715a, type: 3}
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 179b4bd07d7b7ad4596c387365d0fede, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 8a97e1ba77a81a84c84f50600114f53c, type: 3}
+    dialogueSequence:
+    - text: Let me tell you a short story. There was a boy named Aarav who became
+        angry very quickly.
+      audio: {fileID: 0}
+    - text: "During Navratri, his grandmother told him, \u201CJust as Durga defeated
+        a demon outside, you must defeat the demon inside.\u201D That demon was anger."
+      audio: {fileID: 0}
+    - text: For nine days, Aarav practiced pausing when he felt angry and choosing
+        gratitude over jealousy. Slowly, he began to change.
+      audio: {fileID: 0}
+    - text: Navratri teaches us that our real battles are inside us. Mahishasura
+        can be pride, fear, or laziness, and Durga is the courage, patience, focus,
+        and faith within us.
+      audio: {fileID: 0}
+    - text: That is why Navratri comes at the beginning of the year, to remind us
+        to start fresh, grow kinder and braver, and master ourselves.
+      audio: {fileID: 0}
+    gifSprites:
+    - {fileID: 21300000, guid: 134c9c8d899c226468a0464aa22c715a, type: 3}
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: b91a3bcb1c08b2246a074bc7c04cf254, type: 2}
+  - type: 2
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 8a97e1ba77a81a84c84f50600114f53c, type: 3}
+    dialogueSequence: []
+    gifSprites:
+    - {fileID: 21300000, guid: 134c9c8d899c226468a0464aa22c715a, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: b91a3bcb1c08b2246a074bc7c04cf254, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 8dd113084f05d2445bd47ec4db00b3e0, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 8a97e1ba77a81a84c84f50600114f53c, type: 3}
+    dialogueSequence: []
+    gifSprites:
+    - {fileID: 21300000, guid: 134c9c8d899c226468a0464aa22c715a, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: b91a3bcb1c08b2246a074bc7c04cf254, type: 2}

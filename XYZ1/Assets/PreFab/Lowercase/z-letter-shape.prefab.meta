@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f1caa56c3f809a64695c5a486f4417ab
+timeCreated: 1548169828
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Lowercase/z-letter-shape.prefab
+  uploadId: 757176

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e30e65757ab91346b599a241f1dd9d0, type: 3}
+  m_Name: WomansDayDressUpLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::DressUpLessonItemSO
+  transiton: 1
+  NextLessonOffset: 1
+  background: {fileID: 21300000, guid: a226290d507c76242bd8aa3817b918c7, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotQuestion: {fileID: 21300000, guid: f844a861e33fca546a22c3a07f2e3faa, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 1551a64184353714d91407850bf8278d, type: 3}
+  headingText: Dress the girl up!
+  instructionText: Dress up the girl for Woman's Day
+  correctText: Keep Going!
+  headingFont: {fileID: 11400000, guid: 7065cf98243ba874ea185173cb670b8b, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 84974d8fdebf3bc4f9a343b0ee578334, type: 2}
+  instructionAudio: {fileID: 8300000, guid: e37e82cb8a7079f43b3cefefdf24d47c, type: 3}
+  correctAudio: {fileID: 8300000, guid: 56f7cb161a7b64646a21358633476d41, type: 3}
+  wrongAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  backgroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 0
+  isPlatformer: 1
+  sceneToLoad: 0
+  dressItems:
+  - itemType: 0
+    rightGridSprite: {fileID: 21300000, guid: 69ab3e4afbd6cec41af50fca81a6ae09, type: 3}
+    characterSprite: {fileID: 21300000, guid: c637507ca51bad34baa66735097dd005, type: 3}
+  - itemType: 2
+    rightGridSprite: {fileID: 21300000, guid: 47c1bdbc57bbfe4488d65a3e660ab3f6, type: 3}
+    characterSprite: {fileID: 21300000, guid: f58921d2683a7f748a7c26b864986219, type: 3}
+  - itemType: 4
+    rightGridSprite: {fileID: 21300000, guid: db810937c87ebee418c40cb6b6842857, type: 3}
+    characterSprite: {fileID: 21300000, guid: 2dcb6727571006543b6790032ec62ae4, type: 3}
+  characterSprite: {fileID: 21300000, guid: b3ee10bcc04b3f04086881ce8ce688b2, type: 3}

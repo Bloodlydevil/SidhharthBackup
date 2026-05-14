@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e2fa5ea125657c4fbc61c1843d50c14, type: 3}
+  m_Name: S
+  m_EditorClassIdentifier: 
+  TracingData:
+    letter: 0
+    attempts: 0
+    guided_time_sec: 0
+    unguided_time_sec: 0
+    events: []
+  NameID: S
+  Question:
+  - Text: S is for ?
+    Audio: {fileID: 8300000, guid: 1096b59cdac13094ea161d7fa8253fa1, type: 3}
+  - Text: Can you find the word that starts with S ?
+    Audio: {fileID: 8300000, guid: 9857f11ee175d194fa8369d0a7286595, type: 3}
+  - Text: Tap the one that starts with letter S .
+    Audio: {fileID: 8300000, guid: 4b9cbe3be318c6b4fb13696ef9f8132f, type: 3}
+  Answer: Saree
+  Description: Sarees are long, colourful clothes!
+  PronounceSentence: S for Saree
+  showContents: 1
+  prefab: {fileID: 1450393075153584, guid: 8e867de63284215439775fffff88e1ca, type: 3}
+  picture: {fileID: 21300000, guid: 98846cc39d523f74083764d06e21098a, type: 3}
+  clip: {fileID: 8300000, guid: 9abde5347b5e833488a9be7bbdd55569, type: 3}
+  starsTimePeriod: 15
+  starsNumber: 0
+  ID: -1
+  isLocked: 1
+  sound: {fileID: 11400000, guid: d4918985ef203394ab1921953807ed1e, type: 2}

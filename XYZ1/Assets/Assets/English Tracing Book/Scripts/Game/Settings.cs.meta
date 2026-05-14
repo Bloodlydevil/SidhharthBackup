@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 80c1e3fcf2d69d440a359492e302faa4
+timeCreated: 1527969543
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 600
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Scripts/Game/Settings.cs
+  uploadId: 757176

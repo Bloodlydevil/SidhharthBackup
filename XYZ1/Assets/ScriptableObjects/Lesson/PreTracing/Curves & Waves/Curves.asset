@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: Curves
+  m_EditorClassIdentifier: 
+  LessonName: Curves
+  OnAllLessonFinisedScene: 7
+  LessonItems:
+  - {fileID: 11400000, guid: ee86aab377e643b42a4252db72d76c3c, type: 2}
+  - {fileID: 11400000, guid: d7bc0637b18371e44a550e775047eeb1, type: 2}
+  - {fileID: 11400000, guid: b6e4c78128feefd488688a8ac9fed9c7, type: 2}
+  - {fileID: 11400000, guid: fee2961d325590f4b96adec2c98ca6bb, type: 2}

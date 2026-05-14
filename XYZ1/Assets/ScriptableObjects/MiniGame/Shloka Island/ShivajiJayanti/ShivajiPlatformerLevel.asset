@@ -1,0 +1,360 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ac0fc5480d45b64da7274ed73874aa4, type: 3}
+  m_Name: ShivajiPlatformerLevel
+  m_EditorClassIdentifier: Assembly-CSharp::PlatformerLevelItemSO
+  transiton: 1
+  NextLessonOffset: 1
+  playerSprite: {fileID: 8793639957104055765, guid: aaa1ea2415beb66438dcfd3619116643, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: 949b40f1279d02541bbc75098c83160e, type: 3}
+  backgroundMusic: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  idle: {fileID: 7400000, guid: 264421dedbc2bb6499e17607ec89b677, type: 2}
+  walk: {fileID: 7400000, guid: c24b7931461ff9b44ba03132f72cf20f, type: 2}
+  jump:
+  - {fileID: 7400000, guid: 6c0f0515c923a624e8567e62461f4b7c, type: 2}
+  - {fileID: 7400000, guid: d997b3541c3aae848ad814e7ebc84178, type: 2}
+  - {fileID: 7400000, guid: 3601e5cf5e05f594f8a84f33c82bc09d, type: 2}
+  - {fileID: 7400000, guid: 2e0575d0c2416334ebc781b4942adc07, type: 2}
+  - {fileID: 7400000, guid: ea5b2e4aa4be5914bb08ef132f5aa22e, type: 2}
+  popUpMascot: {fileID: 21300000, guid: 5d762290f453e3f4f9781d7214d4d1ef, type: 3}
+  segments:
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 0
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: f5b4fe39d5a9df34aba96f861f782c66, type: 3}
+    dialogueSequence:
+    - text: 'Hello children. Today we are learning about a brave and kind king, Chhatrapati
+        Shivaji Maharaj, '
+      audio: {fileID: 8300000, guid: eacf0cdc9c30f2240a81c5f45eaf6aff, type: 3}
+    - text: whose birthday we celebrate as Shivaji Jayanti on 19th February 1627.
+      audio: {fileID: 8300000, guid: f6f7ebc0a176f7642994bd056dffbd7a, type: 3}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: f5b4fe39d5a9df34aba96f861f782c66, type: 3}
+    dialogueSequence:
+    - text: 'Hello children. Today we are learning about a brave and kind king, Chhatrapati
+        Shivaji Maharaj, '
+      audio: {fileID: 0}
+    - text: whose birthday we celebrate as Shivaji Jayanti on 19th February 1627.
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: f5b4fe39d5a9df34aba96f861f782c66, type: 3}
+    dialogueSequence:
+    - text: 'Hello children. Today we are learning about a brave and kind king, Chhatrapati
+        Shivaji Maharaj, '
+      audio: {fileID: 8300000, guid: eacf0cdc9c30f2240a81c5f45eaf6aff, type: 3}
+    - text: whose birthday we celebrate as Shivaji Jayanti on 19th February 1627.
+      audio: {fileID: 8300000, guid: f6f7ebc0a176f7642994bd056dffbd7a, type: 3}
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 7206f43042d6c274e85028febf13225c, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 4db2633d059a4c54baa865cb933f576f, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 5d762290f453e3f4f9781d7214d4d1ef, type: 3}
+    dialogueSequence:
+    - text: 'He was born in a land of hills and strong forts, and he dreamed of Hindavi
+        Swarajya.
+
+'
+      audio: {fileID: 8300000, guid: 31666a94df2e7ef46bc078e945080d0d, type: 3}
+    - text: 'which means people ruling themselves with fairness and freedom.
+
+
+
+'
+      audio: {fileID: 8300000, guid: 748ca334554afcd48a7f204feb911e01, type: 3}
+    - text: As a child, he saw that people were afraid of powerful rulers and wondered
+        why they could not live freely.
+      audio: {fileID: 8300000, guid: bac236bf89391af4598c6960444b637f, type: 3}
+    - text: 'His mother, Jijabai, taught him stories from the Ramayana and Mahabharata
+        and showed him that true power must protect and serve others.
+
+'
+      audio: {fileID: 8300000, guid: 9c4a0fa6f56e2b741a636e6bd158d0a4, type: 3}
+    - text: 'At just sixteen, Shivaji captured Torna Fort, taking his first step
+        toward self rule.
+
+
+
+'
+      audio: {fileID: 8300000, guid: fb7418f60949c3a4eb9720bc19f37db3, type: 3}
+    - text: 'This teaches us that strong values and brave dreams can help us become
+        great leaders.
+
+
+
+'
+      audio: {fileID: 8300000, guid: e2a9d4e4e095d04409f1b06185a89e8a, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: 4817276b4f6c9c1468aa15c288faf2c3, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: f5b4fe39d5a9df34aba96f861f782c66, type: 3}
+    dialogueSequence:
+    - text: 'Hello children. Today we are learning about a brave and kind king, Chhatrapati
+        Shivaji Maharaj, '
+      audio: {fileID: 0}
+    - text: whose birthday we celebrate as Shivaji Jayanti on 19th February 1627.
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: b537735940d1bcb4c82cb662ec02f5e8, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: f6388706be0ef154384647d86eaccaf2, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: f5b4fe39d5a9df34aba96f861f782c66, type: 3}
+    dialogueSequence:
+    - text: 'Hello children. Today we are learning about a brave and kind king, Chhatrapati
+        Shivaji Maharaj, '
+      audio: {fileID: 0}
+    - text: whose birthday we celebrate as Shivaji Jayanti on 19th February 1627.
+      audio: {fileID: 0}
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: e4b404ab8aacbf240aa8c5f225d93216, type: 3}
+    dialogueSequence:
+    - text: Children, Chhatrapati Shivaji Maharaj grew into a wise and brave king,
+        but he never forgot his values.
+      audio: {fileID: 8300000, guid: e492ad95bc2986844a2ebe07df0be706, type: 3}
+    - text: He respected all religions, protected women and children, and believed
+        a ruler must serve with fairness, not fear.
+      audio: {fileID: 8300000, guid: 3704eb30f5770284b8fffda46c21ee54, type: 3}
+    - text: He built strong forts like Raigad Fort and created a powerful navy to
+        keep his land and seas safe.
+      audio: {fileID: 8300000, guid: 371c834fd534d82438fc894cb48627a4, type: 3}
+    - text: We celebrate Shivaji Jayanti to remember his courage, intelligence, and
+        love for Swarajya.
+      audio: {fileID: 8300000, guid: 4b9536b10cb214249b271d2cba715cf1, type: 3}
+    - text: He teaches us to think wisely, stand for what is right, protect others,
+        and love our land.
+      audio: {fileID: 8300000, guid: abd2e91dff1c17f48ba471c4c5affd5a, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: 83bb525a139d3b649a535c7155a8aa41, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: e4b404ab8aacbf240aa8c5f225d93216, type: 3}
+    dialogueSequence:
+    - text: Children, Chhatrapati Shivaji Maharaj grew into a wise and brave king,
+        but he never forgot his values.
+      audio: {fileID: 0}
+    gifSprites:
+    - {fileID: 21300000, guid: 83bb525a139d3b649a535c7155a8aa41, type: 3}
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 12251b195a177a945bb1236e3aabc868, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 83f02c8954bbcad45b8b1d79b457fa88, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: e4b404ab8aacbf240aa8c5f225d93216, type: 3}
+    dialogueSequence:
+    - text: Children, Chhatrapati Shivaji Maharaj grew into a wise and brave king,
+        but he never forgot his values.
+      audio: {fileID: 0}
+    gifSprites:
+    - {fileID: 21300000, guid: 83bb525a139d3b649a535c7155a8aa41, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: f5b4fe39d5a9df34aba96f861f782c66, type: 3}
+    dialogueSequence: []
+    gifSprites:
+    - {fileID: 21300000, guid: 4817276b4f6c9c1468aa15c288faf2c3, type: 3}
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 5ec2dee59e544cc46aaea9312031e90d, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 874056e7f1cbd2d4c8fc329fc1df2126, type: 2}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 1013f7fa0a007fd4e8046b6d276ebfdb, type: 3}
+    dialogueSequence:
+    - text: Children, now let us hear a story of bravery from the life of Chhatrapati
+        Shivaji Maharaj.
+      audio: {fileID: 8300000, guid: d59d0daab92b989478d5040e746ada5e, type: 3}
+    - text: "A powerful enemy, Afzal Khan, invited him for a meeting. \n"
+      audio: {fileID: 8300000, guid: b31fc7163d26a2f469fc6aec69ff1cdb, type: 3}
+    - text: Shivaji agreed because he wanted peace, but he stayed careful and prepared.
+      audio: {fileID: 8300000, guid: f33893eb964c29045a6209a870db0e52, type: 3}
+    - text: "When Afzal Khan tried to attack him during a hug, \n"
+      audio: {fileID: 8300000, guid: c80ad98f73479ca4da3bd542dbcb41c9, type: 3}
+    - text: Shivaji protected himself using a small weapon called the Wagh Nakh,
+        shaped like tiger claws.
+      audio: {fileID: 8300000, guid: ed9ecba4f7bb417438521b57f83590b4, type: 3}
+    - text: This teaches us that true bravery is not rushing blindly, but staying
+        calm, thinking clearly, and acting wisely.
+      audio: {fileID: 8300000, guid: 237789a3b7c81dc4c9b374980bd09437, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: c35ae737573434c418e009288ad8dee5, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 1013f7fa0a007fd4e8046b6d276ebfdb, type: 3}
+    dialogueSequence:
+    - text: A powerful enemy, Afzal Khan, invited him for a meeting.
+      audio: {fileID: 0}
+    - text: Shivaji agreed because he wanted peace, but he stayed careful and prepared.
+      audio: {fileID: 0}
+    gifSprites:
+    - {fileID: 21300000, guid: c35ae737573434c418e009288ad8dee5, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 1013f7fa0a007fd4e8046b6d276ebfdb, type: 3}
+    dialogueSequence:
+    - text: A powerful enemy, Afzal Khan, invited him for a meeting.
+      audio: {fileID: 0}
+    - text: Shivaji agreed because he wanted peace, but he stayed careful and prepared.
+      audio: {fileID: 0}
+    gifSprites:
+    - {fileID: 21300000, guid: c35ae737573434c418e009288ad8dee5, type: 3}
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: f109e2f5278a1d94b9b7b1a548a42f11, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: ecc3e63c67cf5ad4b99333ede4d4adb8, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 1013f7fa0a007fd4e8046b6d276ebfdb, type: 3}
+    dialogueSequence:
+    - text: A powerful enemy, Afzal Khan, invited him for a meeting.
+      audio: {fileID: 0}
+    - text: Shivaji agreed because he wanted peace, but he stayed careful and prepared.
+      audio: {fileID: 0}
+    gifSprites:
+    - {fileID: 21300000, guid: c35ae737573434c418e009288ad8dee5, type: 3}
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: c902827134c52b04bb6cd6c389757c65, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 6a734dd019b1e1341b7510fdcd67dd7a, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 1013f7fa0a007fd4e8046b6d276ebfdb, type: 3}
+    dialogueSequence:
+    - text: A powerful enemy, Afzal Khan, invited him for a meeting.
+      audio: {fileID: 0}
+    - text: Shivaji agreed because he wanted peace, but he stayed careful and prepared.
+      audio: {fileID: 0}
+    gifSprites:
+    - {fileID: 21300000, guid: c35ae737573434c418e009288ad8dee5, type: 3}
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 360112bf6e63975479b60ae872c672a3, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 1223998bee19326459931313cf3c08cb, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    dialogueSequence:
+    - text: A powerful enemy, Afzal Khan, invited him for a meeting.
+      audio: {fileID: 0}
+    - text: Shivaji agreed because he wanted peace, but he stayed careful and prepared.
+      audio: {fileID: 0}
+    gifSprites:
+    - {fileID: 21300000, guid: c35ae737573434c418e009288ad8dee5, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 2
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    dialogueSequence:
+    - text: A powerful enemy, Afzal Khan, invited him for a meeting.
+      audio: {fileID: 0}
+    - text: Shivaji agreed because he wanted peace, but he stayed careful and prepared.
+      audio: {fileID: 0}
+    gifSprites:
+    - {fileID: 21300000, guid: c35ae737573434c418e009288ad8dee5, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: e8cad79f9d88c7d4fbda755c8312e57f, type: 3}
+    dialogueSequence: []
+    gifSprites:
+    - {fileID: 21300000, guid: c35ae737573434c418e009288ad8dee5, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}

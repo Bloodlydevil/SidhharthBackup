@@ -1,0 +1,323 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ac0fc5480d45b64da7274ed73874aa4, type: 3}
+  m_Name: RamNavmiPlatfroemer
+  m_EditorClassIdentifier: Assembly-CSharp::PlatformerLevelItemSO
+  transiton: 0
+  NextLessonOffset: 1
+  playerSprite: {fileID: 21300000, guid: 9159031c10177a6438f088433baea3d5, type: 3}
+  backgroundSprite: {fileID: 21300000, guid: 99354beb1977eaa40bc42223fd526082, type: 3}
+  backgroundMusic: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  idle: {fileID: 7400000, guid: 8d73515ff11d0484f9a3fd82ab9b8f8e, type: 2}
+  walk: {fileID: 7400000, guid: ec7e713cf41d84440bac4c957ea75c0d, type: 2}
+  jump:
+  - {fileID: 7400000, guid: 25bb5ba3d120a754a8aff0d245799ee2, type: 2}
+  - {fileID: 7400000, guid: c401eff518e0e544fa06d377d0d6ee62, type: 2}
+  - {fileID: 7400000, guid: 114da18e2d740c84dbbb31adb9703699, type: 2}
+  - {fileID: 7400000, guid: 65087c3fcd7bc704e97be6d80f91f3f4, type: 2}
+  - {fileID: 7400000, guid: 3d21b83a5609bb546b9d3eec3221a432, type: 2}
+  popUpMascot: {fileID: 21300000, guid: 253c309b7a1ab594281b56f20e9190bc, type: 3}
+  isFemale: 0
+  segments:
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 0
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 0}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: b6ecc51b16f8d724b927471ab4f7208c, type: 3}
+    dialogueSequence:
+    - text: 'Hello there, young explorer. Today I want to tell you why Ram Navami
+        is such a special day. '
+      audio: {fileID: 8300000, guid: 5bae568b8ef605d4b9b448d47e430794, type: 3}
+    - text: This festival celebrates the birth of Lord Rama, the seventh avatar of
+        Lord Vishnu.
+      audio: {fileID: 8300000, guid: 5a63df4e0c4e2264cb1293c4efd945b7, type: 3}
+    - text: ' Long ago in the city of Ayodhya, King Dasharatha ruled a peaceful and
+        prosperous kingdom, but he felt sad because he had no children to continue
+        his legacy.'
+      audio: {fileID: 8300000, guid: a0264a9d0f9a44145ae13543468a3b20, type: 3}
+    - text: ' On the advice of the wise Sage Vashishtha, the king performed a sacred
+        ritual called the Putrakameshti Yagna to pray for children.'
+      audio: {fileID: 8300000, guid: deb685eab4b2a494fb8356280b9c7bbf, type: 3}
+    - text: ' At the end of the ceremony, a divine being appeared from the sacred
+        fire with a golden bowl of sweet payasam for the queens. '
+      audio: {fileID: 8300000, guid: 383e4056ddb185447b6e60cafa2dc683, type: 3}
+    - text: 'Soon after, Queen Kausalya gave birth to Rama exactly at midday, when
+        the sun shines brightest in the sky. '
+      audio: {fileID: 8300000, guid: d427c1d5b06f09b479eb1031b79c783e, type: 3}
+    - text: This timing symbolized truth and clarity, because when the sun is at
+        its highest point, no shadows can hide anything.
+      audio: {fileID: 8300000, guid: e434346487fcc504bb6c2b3d34672515, type: 3}
+    - text: 'The people of Ayodhya celebrated with great joy because they believed
+        hope had arrived. '
+      audio: {fileID: 8300000, guid: 6978d05561ade5d47ab8d7f2cda06e79, type: 3}
+    - text: Ram Navami reminds us that patience, faith, and sincere effort can bring
+        light even after a long wait.
+      audio: {fileID: 8300000, guid: 638f9fd586270ba4ea1753ff5490b7d8, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: 7481780b707b93b4a8af294c5e83415b, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 253c309b7a1ab594281b56f20e9190bc, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 253c309b7a1ab594281b56f20e9190bc, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 68daf5c23950e41488fa74dcaefb4d6a, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 058454a27e2dad04db7f057ea7cce0d5, type: 3}
+    dialogueSequence:
+    - text: 'Listen carefully, young friend, because now we will learn why Lord Rama
+        came into this world. '
+      audio: {fileID: 8300000, guid: 4c0379a3491e7fe4d818fe4a49708eae, type: 3}
+    - text: 'At that time a powerful demon king named Ravana was spreading fear everywhere.
+        He had received a magical boon that protected him from gods, demons, and
+        many celestial beings. '
+      audio: {fileID: 8300000, guid: d2eb36fefeaa7aa4abcef8b5576311b4, type: 3}
+    - text: But Ravana believed humans were too weak to harm him, so he never asked
+        protection from humans
+      audio: {fileID: 8300000, guid: 443219752a97a714ab27a7070dae813d, type: 3}
+    - text: Because of this mistake, the gods prayed to Lord Vishnu for help. Vishnu
+        chose to take birth as a human prince named Rama so he could defeat Ravana
+        and restore balance to the world.
+      audio: {fileID: 8300000, guid: 37b2aa230ac87a64ab75cd858e1a56a7, type: 3}
+    - text: ' Even as a young prince, Rama showed that real strength comes from character.
+        He respected elders, protected the weak, and followed dharma even when it
+        was difficult.'
+      audio: {fileID: 8300000, guid: a72485d4b4c85304192bf53dded89c56, type: 3}
+    - text: 'That is why he is called Maryada Purushottam, the ideal person who lives
+        by values and discipline. '
+      audio: {fileID: 8300000, guid: 6c4c13d54a2b9ea489a5f0392af9a769, type: 3}
+    - text: This story teaches us something important, young one. Pride can make
+        someone careless, but goodness and honesty always create true strength.
+      audio: {fileID: 8300000, guid: a4dcff2285e74b44ab60e7a52c7a5ddb, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: 0e2c06b198e547146adc6ed3798525a1, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 253c309b7a1ab594281b56f20e9190bc, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 253c309b7a1ab594281b56f20e9190bc, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 855d67233666b4148a14dfb1ceb3a3d1, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 2203fe3fdab049c43adffea20af795b6, type: 3}
+    dialogueSequence:
+    - text: Now let me tell you about the life of Rama, because his actions teach
+        powerful lessons.
+      audio: {fileID: 8300000, guid: f68305f8bc0c0974f99a7b42408a059b, type: 3}
+    - text: "Rama showed obedience when he accepted fourteen years of exile to keep
+        his father\u2019s promise, even though he had done nothing wrong."
+      audio: {fileID: 8300000, guid: 9a185bcdef4276844a92e7588a517af4, type: 3}
+    - text: "His brother Lakshmana followed him into the forest with great loyalty,
+        while Bharat refused to take the throne and instead ruled in Rama\u2019s
+        name as a sign of respect."
+      audio: {fileID: 8300000, guid: 57777613ea9238e4990452c4bf689738, type: 3}
+    - text: Rama also showed deep love and responsibility toward Sita, and when she
+        was taken by Ravana he stood firmly against injustice.
+      audio: {fileID: 8300000, guid: 15578d96d4619d0469e6f1a17e29c751, type: 3}
+    - text: With the help of devoted allies like Hanuman, he built a bridge across
+        the ocean and defeated Ravana
+      audio: {fileID: 8300000, guid: f166e1a54a1f741429d0dcecd5014499, type: 3}
+    - text: "Hanuman\u2019s loyalty is remembered because he served Rama with courage
+        and dedication without asking for any reward. "
+      audio: {fileID: 8300000, guid: 809f1e7f1a2f6424cb4ca5775e174518, type: 3}
+    - text: ' In many places, people celebrate the bond of Rama and Sita through
+        a ceremony called Sita Kalyanam. These stories remind us that a true hero
+        leads with discipline, compassion, loyalty, and fairness.'
+      audio: {fileID: 8300000, guid: b6622462d2bece14db77434e0851fc60, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: d2875d716ac8c164a911ffc744659098, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 253c309b7a1ab594281b56f20e9190bc, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 253c309b7a1ab594281b56f20e9190bc, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: d4fe0147274fbac44b315fd45dc86c52, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 253c309b7a1ab594281b56f20e9190bc, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 9c75e4ddb06f8384ba49967f6edb5941, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 62ed9fb8d3a44cc429560a801d1dd713, type: 3}
+    dialogueSequence:
+    - text: 'Hear hear, little learner, this is how people celebrate Ram Navami today. '
+      audio: {fileID: 8300000, guid: f477a129ac40ab74ebb938e826094849, type: 3}
+    - text: 'Many devotees observe a fast from sunrise until noon, the sacred moment
+        when Rama is believed to have been born. '
+      audio: {fileID: 8300000, guid: 500001cafc6ac744f934c62cda70c9e8, type: 3}
+    - text: At midday, special prayers are performed and a small idol of baby Rama
+        is placed in a decorated cradle called a Jhula.
+      audio: {fileID: 8300000, guid: f32a0e8dc6c0c0f40a7e3e70b42c834b, type: 3}
+    - text: ' Devotees gently rock the cradle while singing devotional songs, symbolizing
+        the welcome of the divine child into their homes and hearts'
+      audio: {fileID: 8300000, guid: 790a7c4763cf8f740943c572ab0ac774, type: 3}
+    - text: ' After the prayers, people drink a refreshing drink called panakam made
+        with jaggery, pepper, and cardamom, which represents sweetness balanced with
+        strength. '
+      audio: {fileID: 8300000, guid: 184dcc694bbb7d445aa6529360508580, type: 3}
+    - text: ' Ram Navami also marks the end of the nine days of Chaitra Navratri,
+        connecting the festival with the power of goodness and courage. '
+      audio: {fileID: 8300000, guid: 397cbdde65933ca438891e06d4befc48, type: 3}
+    - text: The message of this day is simple but powerful. When we choose honesty,
+        keep our promises,
+      audio: {fileID: 8300000, guid: 5113f2e7ba1d36841b31d7e1cd24ff0c, type: 3}
+    - text: 'show courage in difficult moments, and treat others with kindness, we
+        carry the spirit of Rama within us. '
+      audio: {fileID: 8300000, guid: 8a2a9aa5bf21ef048b9b5bd2bfbb32f4, type: 3}
+    gifSprites:
+    - {fileID: 21300000, guid: 79e2a26b5016128498d3f0402f307998, type: 3}
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 3
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 253c309b7a1ab594281b56f20e9190bc, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 253c309b7a1ab594281b56f20e9190bc, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 354904d1707a7184c981b8c1d97b0e22, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 253c309b7a1ab594281b56f20e9190bc, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 1
+    gatewaySprite: {fileID: 21300000, guid: 460191637e3c69f489fcb64f02dfba13, type: 3}
+    checkpointLesson: {fileID: 11400000, guid: 354904d1707a7184c981b8c1d97b0e22, type: 2}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 1
+    npcSprite: {fileID: 21300000, guid: 253c309b7a1ab594281b56f20e9190bc, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 2
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 253c309b7a1ab594281b56f20e9190bc, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}
+  - type: 1
+    groundSprite: {fileID: 21300000, guid: 4b495c164a376044c973c717daefbbf8, type: 3}
+    treeSprite: {fileID: 21300000, guid: 3a5ef40f87f8ca44a8952fa648ace10a, type: 3}
+    hasNPC: 0
+    npcSprite: {fileID: 21300000, guid: 253c309b7a1ab594281b56f20e9190bc, type: 3}
+    dialogueSequence: []
+    gifSprites: []
+    hasGateway: 0
+    gatewaySprite: {fileID: 0}
+    checkpointLesson: {fileID: 0}

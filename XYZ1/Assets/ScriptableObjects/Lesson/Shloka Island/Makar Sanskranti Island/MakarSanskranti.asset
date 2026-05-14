@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: MakarSanskranti
+  m_EditorClassIdentifier: Assembly-CSharp::LessonSO
+  LessonName: Makar Sanskranti
+  OnAllLessonFinisedScene: 28
+  LessonItems:
+  - {fileID: 11400000, guid: d740fb235ee526242a6b4a3a59b2ae12, type: 2}
+  - {fileID: 11400000, guid: 33faaba51aa785a4cbdd8d15da8b421f, type: 2}
+  - {fileID: 11400000, guid: 4904d4726af7f8d498aaee470aa4afc5, type: 2}
+  - {fileID: 11400000, guid: 0d0e768b5be0c214588ba6a4dba4c50c, type: 2}
+  - {fileID: 11400000, guid: 6ddcb7100b759b649ae625ecff30f91b, type: 2}
+  - {fileID: 11400000, guid: 9d1f629977071c44bb618c869815b152, type: 2}
+  - {fileID: 11400000, guid: 3f6eabd18269d1d47bca57aa7664bfa5, type: 2}
+  - {fileID: 11400000, guid: d3ddb8d9276b9354a8fe881fa2431c2c, type: 2}
+  - {fileID: 11400000, guid: f884eda5c3655c94cb67125e51477ab5, type: 2}
+  - {fileID: 11400000, guid: 34dae5a1c727ab941adaf89e6670c6ad, type: 2}
+  - {fileID: 11400000, guid: 650dafda8f656b641a81b5181f5ddaec, type: 2}
+  - {fileID: 11400000, guid: f2ca57a90e4b1944d97ed202e649431b, type: 2}
+  - {fileID: 11400000, guid: 4b79726f60838734a8b3d2ce6321035f, type: 2}
+  - {fileID: 11400000, guid: e919f838138c29e42b047177d15d9f9b, type: 2}
+  - {fileID: 11400000, guid: ff5a79b834e4a3b479e1479a0486b3f6, type: 2}
+  - {fileID: 11400000, guid: 2ee08809e14c81840839064af5e49eb2, type: 2}
+  - {fileID: 11400000, guid: 0ab0a1dcb93f70048806c53cd4ccf8c5, type: 2}
+  - {fileID: 11400000, guid: 871b372a3f67a854cb94c21e5ad0ea35, type: 2}
+  - {fileID: 11400000, guid: c2bcd70570e8be04fb5f9c5a64cf2b3e, type: 2}
+  - {fileID: 11400000, guid: 10822c32004deb3438e937b08dbcf3ec, type: 2}

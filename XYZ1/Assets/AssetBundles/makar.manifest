@@ -1,0 +1,23 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.2.13f1
+CRC: 2638196185
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 669b3db974fa7fa75bdc692b9092c7ca
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 767148d2cba1a92a15442f2b767884c0
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 74ac8131014948fc121aae53d3fe51b1
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Online Download/Online.prefab
+Dependencies: []

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 80723c592508d9d4fbaddfe144411b71
+timeCreated: 1467549920
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Effects/StarsEffect.prefab
+  uploadId: 757176

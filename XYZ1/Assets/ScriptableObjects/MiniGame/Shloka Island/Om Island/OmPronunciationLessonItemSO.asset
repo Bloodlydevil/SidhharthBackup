@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f373cc39d8981046b8874d9a8c80778, type: 3}
+  m_Name: OmPronunciationLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaPronunciationLessonItemSO
+  transiton: 1
+  words:
+  - wordSprite: {fileID: 21300000, guid: 129843c1b075b5b4ab628999b4c73076, type: 3}
+    wordAudio: {fileID: 8300000, guid: c7414f7d330b9534ebf65037d6e9e260, type: 3}
+  - wordSprite: {fileID: 21300000, guid: 75ace15b76e0ef9479dc9dd24660f4f5, type: 3}
+    wordAudio: {fileID: 8300000, guid: 2f15c0f756598234bb168871c4b8b64f, type: 3}
+  - wordSprite: {fileID: 21300000, guid: 3333c16b4a6be3542927b6a1c7870d54, type: 3}
+    wordAudio: {fileID: 8300000, guid: 171f0811dc75e7540b030cb449fbf61f, type: 3}
+  background: {fileID: 21300000, guid: 683a947d39487014f9ad3cb7a9811612, type: 3}
+  shlokaPanelBackground: {fileID: 21300000, guid: 6a355c4061828b94e8b739694a9dd697, type: 3}
+  mascotQuestion: {fileID: 21300000, guid: a1d3f32d813bd8f4eb1f932eedbace4d, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 39c3eccf893c596468b6c0fb71fe9000, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 80851a7497250a2418ae48b38840fb84, type: 3}
+  headingText: Om Island
+  mascotDialogue: Learn How to Pronounce
+  mascotCorrectDialogue: Hurray! Now you know the correct order of the Shloka.
+  dialogueQuestionAudio: {fileID: 8300000, guid: dfaef88d18bae0b4fa69d8bbfd3ea5dd, type: 3}
+  correctAudio: {fileID: 8300000, guid: e7c3bb1ef5564e541a7989578bf7ef23, type: 3}
+  wrongAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  headingFont: {fileID: 11400000, guid: 361f3c47092107343b6f8fd644387dba, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 888b25f3fef373b4a90eb2695f88bbdf, type: 2}
+  isPlatformer: 1

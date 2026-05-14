@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e2fa5ea125657c4fbc61c1843d50c14, type: 3}
+  m_Name: Grid Squares-UnGuided
+  m_EditorClassIdentifier: 
+  TracingData:
+    letter: 
+    attempts: 0
+    guided_time_milli_sec: 0
+    unguided_time_milli_sec: 0
+    events: []
+  NameID: Grid Squares
+  showContents: 1
+  prefab: {fileID: 1999691665798362, guid: 90a4f8a50af54f643a7c0aed997ef461, type: 3}
+  ID: -1
+  isLocked: 1

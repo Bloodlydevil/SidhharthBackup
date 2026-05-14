@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: Slanting Line
+  m_EditorClassIdentifier: 
+  LessonName: Slanting Line
+  OnAllLessonFinisedScene: 7
+  LessonItems:
+  - {fileID: 11400000, guid: 7c429a63e6553ec4cb2eba06a4ff0d03, type: 2}
+  - {fileID: 11400000, guid: 2b5ea048adc13384baadf5cffb7d39c1, type: 2}
+  - {fileID: 11400000, guid: f297206fe95e15944b80694193cfdfd3, type: 2}
+  - {fileID: 11400000, guid: f2b58b4a57f866a47a8fc140dd972887, type: 2}

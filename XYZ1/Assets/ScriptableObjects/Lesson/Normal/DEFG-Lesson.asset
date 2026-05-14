@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dd366139c6360e54697898eaf3ec7d79, type: 3}
+  m_Name: DEFG-Lesson
+  m_EditorClassIdentifier: 
+  LessonName: DEFG
+  OnAllLessonFinisedScene: 3
+  LessonItems:
+  - {fileID: 11400000, guid: dc6b8136806293c4ba90e6911a0aafa2, type: 2}
+  - {fileID: 11400000, guid: a0a779ae6b1fabe4b83caec59a03ac97, type: 2}
+  - {fileID: 11400000, guid: e4af14346a2db9349aa117480bad3676, type: 2}
+  - {fileID: 11400000, guid: e0c0ac2754f4bb741b99c3c8acac0418, type: 2}
+  - {fileID: 11400000, guid: 66ae90ee0c5094d4cbe2127b07b6ab73, type: 2}
+  - {fileID: 11400000, guid: a1cd5ccb8c6cc2a4fbe787f647d697d5, type: 2}
+  - {fileID: 11400000, guid: fe1d142f03942a5499dadf05e605c6ff, type: 2}
+  - {fileID: 11400000, guid: 2267d26c8eacad7479dfb7ed7ac96b9c, type: 2}
+  - {fileID: 11400000, guid: 5674edb79ac20cc419f2ef700af1143f, type: 2}

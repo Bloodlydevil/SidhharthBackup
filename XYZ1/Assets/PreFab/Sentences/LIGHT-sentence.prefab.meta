@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 56b69ab4b5b5c5840a90cac7ae36aefc
+timeCreated: 1549553133
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Sentences/LIGHT-sentence.prefab
+  uploadId: 757176

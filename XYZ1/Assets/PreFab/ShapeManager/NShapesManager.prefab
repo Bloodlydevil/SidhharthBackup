@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &185084
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 442900}
+  - component: {fileID: 11492436}
+  m_Layer: 5
+  m_Name: NShapesManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 4294967295
+  m_IsActive: 1
+--- !u!4 &442900
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 185084}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &11492436
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 185084}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42a276494aba161438d5def8e1b5ecbf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  shapes:
+  - {fileID: 11400000, guid: b7f57e9aace1ef64b87d651bf95eb238, type: 2}
+  - {fileID: 11400000, guid: 9c04f1fc89f1c0b4c81937a496cf7907, type: 2}
+  - {fileID: 11400000, guid: 805eeac4931dd874a85d7150437222b5, type: 2}
+  - {fileID: 11400000, guid: 9e4661aaf8904434f8cc2d405e04e591, type: 2}
+  - {fileID: 11400000, guid: a45c548d9df38914d8d0e17784d6489c, type: 2}
+  - {fileID: 11400000, guid: 1bcba8e904d4e0d4c9994ea87c76b699, type: 2}
+  - {fileID: 11400000, guid: 48f42683a9472884a80c8cb5c6d6db26, type: 2}
+  - {fileID: 11400000, guid: 1c31168598431c143940a0dc07789e2b, type: 2}
+  - {fileID: 11400000, guid: f135593db75ffcd44b411724d3a24ad9, type: 2}
+  - {fileID: 11400000, guid: b66afccc16b459b4d85ac109089b9996, type: 2}
+  shapeLabel: Number
+  shapePrefix: Number
+  sceneName: Album
+  albumTitle: {fileID: 21300000, guid: a3d6b0332012e8d4489c07d020b6dd47, type: 3}
+  albumShapeScaleFactor: 0.7
+  AlbumShapeLineWidth: 1.03
+  GameShapeLineWidth: 1.31
+  AlbumCompoundShapeLineWidth: 0.28
+  GameCompoundShapeLineWidth: 0.28
+  lastSelectedGroup: 0
+  tracingMode: 1
+  testMode: 0
+  enableTracingLimit: 1

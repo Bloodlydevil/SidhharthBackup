@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ca3f67bd8dce9664d92ac17e4f273e01
+timeCreated: 1549553115
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Sentences/KING-sentence.prefab
+  uploadId: 757176

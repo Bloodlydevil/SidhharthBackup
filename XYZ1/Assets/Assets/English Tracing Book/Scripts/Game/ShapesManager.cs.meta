@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 42a276494aba161438d5def8e1b5ecbf
+timeCreated: 1481882910
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 100
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Scripts/Game/ShapesManager.cs
+  uploadId: 757176

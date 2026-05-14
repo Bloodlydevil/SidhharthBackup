@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0ff07e28b0de1664ea49faf5d1777e71
+timeCreated: 1546940692
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Uppercase/E-letter-shape.prefab
+  uploadId: 757176

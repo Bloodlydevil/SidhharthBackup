@@ -1,0 +1,2145 @@
+fileFormatVersion: 2
+guid: cef8279eabf416544b056c871bd8a2a1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2616250947978620348
+    second: Bangle_0
+  - first:
+      213: -1730101453290576875
+    second: Bangle_1
+  - first:
+      213: -5052416742004263439
+    second: Bangle_2
+  - first:
+      213: -491751436065173593
+    second: Bangle_3
+  - first:
+      213: 5286063716511037921
+    second: Bangle_4
+  - first:
+      213: -7234381221904293331
+    second: Bangle_5
+  - first:
+      213: 8741983640250355600
+    second: Bangle_6
+  - first:
+      213: 3751798222056103937
+    second: Bangle_7
+  - first:
+      213: -4121787643805201660
+    second: Bangle_8
+  - first:
+      213: -3041440149424478766
+    second: Bangle_9
+  - first:
+      213: -6889564016131330750
+    second: Bangle_10
+  - first:
+      213: 8550026765534378985
+    second: Bangle_11
+  - first:
+      213: -7036808943273839219
+    second: Bangle_12
+  - first:
+      213: -4359664317040494302
+    second: Bangle_13
+  - first:
+      213: -1837232646567030595
+    second: Bangle_14
+  - first:
+      213: -7725568438904408235
+    second: Bangle_15
+  - first:
+      213: 2943996099638867513
+    second: Bangle_16
+  - first:
+      213: -3249229682105449549
+    second: Bangle_17
+  - first:
+      213: -8930115557606193508
+    second: Bangle_18
+  - first:
+      213: -877691916665431624
+    second: Bangle_19
+  - first:
+      213: -3238530718210130907
+    second: Bangle_20
+  - first:
+      213: 6429865547157091860
+    second: Bangle_21
+  - first:
+      213: 7740952095054807242
+    second: Bangle_22
+  - first:
+      213: 6705906888746082194
+    second: Bangle_23
+  - first:
+      213: 3175413926167484228
+    second: Bangle_24
+  - first:
+      213: 3267933534222779343
+    second: Bangle_25
+  - first:
+      213: -3697646239457144944
+    second: Bangle_26
+  - first:
+      213: 2203596817994527143
+    second: Bangle_27
+  - first:
+      213: 8942669961498551323
+    second: Bangle_28
+  - first:
+      213: -8029041205787325865
+    second: Bangle_29
+  - first:
+      213: -6100688176282865019
+    second: Bangle_30
+  - first:
+      213: 7802985479275293226
+    second: Bangle_31
+  - first:
+      213: -6239030482079037380
+    second: Bangle_32
+  - first:
+      213: 5061797932939823926
+    second: Bangle_33
+  - first:
+      213: 222707139718856646
+    second: Bangle_34
+  - first:
+      213: 647081912558779746
+    second: Bangle_35
+  - first:
+      213: 259546560479707924
+    second: Bangle_36
+  - first:
+      213: -7093593767387797953
+    second: Bangle_37
+  - first:
+      213: -2052686940960256773
+    second: Bangle_38
+  - first:
+      213: 8665610113059027661
+    second: Bangle_39
+  - first:
+      213: 6600821303213774045
+    second: Bangle_40
+  - first:
+      213: -3070948109814798146
+    second: Bangle_41
+  - first:
+      213: 5079563937636413517
+    second: Bangle_42
+  - first:
+      213: 8092208603279561784
+    second: Bangle_43
+  - first:
+      213: -2263281573415123451
+    second: Bangle_44
+  - first:
+      213: -6065600208434030028
+    second: Bangle_45
+  - first:
+      213: -6474664153809495406
+    second: Bangle_46
+  - first:
+      213: 2573827423833159955
+    second: Bangle_47
+  - first:
+      213: 2513995345473121851
+    second: Bangle_48
+  - first:
+      213: 7027149770754672122
+    second: Bangle_49
+  - first:
+      213: -1333208218589021359
+    second: Bangle_50
+  - first:
+      213: -8540124265909147316
+    second: Bangle_51
+  - first:
+      213: 7576574946753428571
+    second: Bangle_52
+  - first:
+      213: 3588647159641950159
+    second: Bangle_53
+  - first:
+      213: -4937342591578797576
+    second: Bangle_54
+  - first:
+      213: 2084279709602973348
+    second: Bangle_55
+  - first:
+      213: 1833432513521713404
+    second: Bangle_56
+  - first:
+      213: -4411842469688434633
+    second: Bangle_57
+  - first:
+      213: -6875103135889868527
+    second: Bangle_58
+  - first:
+      213: 9167719979280367208
+    second: Bangle_59
+  - first:
+      213: -1721546293199382829
+    second: Bangle_60
+  - first:
+      213: -885060709162925561
+    second: Bangle_61
+  - first:
+      213: 6892970949024093438
+    second: Bangle_62
+  - first:
+      213: -5717463048345995566
+    second: Bangle_63
+  - first:
+      213: -3861233923062385228
+    second: Bangle_64
+  - first:
+      213: -5274142618187644709
+    second: Bangle_65
+  - first:
+      213: 8979014238283400543
+    second: Bangle_66
+  - first:
+      213: -8321529268307829207
+    second: Bangle_67
+  - first:
+      213: 1289041142244179993
+    second: Bangle_68
+  - first:
+      213: 2824336091768999073
+    second: Bangle_69
+  - first:
+      213: -6717617417113839439
+    second: Bangle_70
+  - first:
+      213: -2487378644480468786
+    second: Bangle_71
+  - first:
+      213: 2306501184083691339
+    second: Bangle_72
+  - first:
+      213: 1435704474249998599
+    second: Bangle_73
+  - first:
+      213: 8365492147158790027
+    second: Bangle_74
+  - first:
+      213: 1050676163650960522
+    second: Bangle_75
+  - first:
+      213: 9190247306749875527
+    second: Bangle_76
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 1
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bangle_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 456
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4429472df9531bbd0800000000000000
+      internalID: -2616250947978620348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_1
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 460
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5146a3b05e17df7e0800000000000000
+      internalID: -1730101453290576875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_2
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 421
+        width: 13
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f57993fdb532e9b0800000000000000
+      internalID: -5052416742004263439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_3
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 446
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af0c8f9ca2fc29f0800000000000000
+      internalID: -491751436065173593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_4
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 456
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9b8b281fedb5940800000000000000
+      internalID: 5286063716511037921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_5
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 2
+        width: 585
+        height: 471
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2263aaab905a9b90800000000000000
+      internalID: -7234381221904293331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_6
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 442
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f0665cdc3c15970800000000000000
+      internalID: 8741983640250355600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_7
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 429
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 100a896ea90111430800000000000000
+      internalID: 3751798222056103937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_8
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 441
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b8563e9f77cc6c0800000000000000
+      internalID: -4121787643805201660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_9
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 431
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d561ff5c42aac5d0800000000000000
+      internalID: -3041440149424478766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_10
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 411
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24dad21a70a5360a0800000000000000
+      internalID: -6889564016131330750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_11
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 399
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb32c31b0cc7a670800000000000000
+      internalID: 8550026765534378985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_12
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 410
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85fed77c8b385e90800000000000000
+      internalID: -7036808943273839219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_13
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 393
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 229fad2f66c5f73c0800000000000000
+      internalID: -4359664317040494302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_14
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 388
+        width: 14
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db01f9b54a6d086e0800000000000000
+      internalID: -1837232646567030595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_15
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 349
+        width: 10
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5573227cf6449c490800000000000000
+      internalID: -7725568438904408235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_16
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 389
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9363c1bcadc2bd820800000000000000
+      internalID: 2943996099638867513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_17
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 394
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3037cb1da68e2d0800000000000000
+      internalID: -3249229682105449549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_18
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 371
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9681b1d63bd11480800000000000000
+      internalID: -8930115557606193508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_19
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 369
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b9dcec1adfc1d3f0800000000000000
+      internalID: -877691916665431624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_20
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 322
+        width: 8
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52cf4e2687d6e03d0800000000000000
+      internalID: -3238530718210130907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_21
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 282
+        width: 18
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41632d3f5a87b3950800000000000000
+      internalID: 6429865547157091860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_22
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 337
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac0ce09cae26d6b60800000000000000
+      internalID: 7740952095054807242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_23
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 335
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f1e8039ca201d50800000000000000
+      internalID: 6705906888746082194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_24
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 351
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4479a0c4426511c20800000000000000
+      internalID: 3175413926167484228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_25
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 351
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc38fe03c380a5d20800000000000000
+      internalID: 3267933534222779343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_26
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 336
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f091016525facc0800000000000000
+      internalID: -3697646239457144944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_27
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 322
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1bebc71afb49e10800000000000000
+      internalID: 2203596817994527143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_28
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 296
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b146dae13feba1c70800000000000000
+      internalID: 8942669961498551323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_29
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 309
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a8212209d139090800000000000000
+      internalID: -8029041205787325865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_30
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 268
+        width: 28
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582fb3f2d60065ba0800000000000000
+      internalID: -6100688176282865019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_31
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 300
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a2cbf83f5c94c60800000000000000
+      internalID: 7802985479275293226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_32
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 296
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3848d415d28a69a0800000000000000
+      internalID: -6239030482079037380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_33
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 286
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b4fa5c66e1f3640800000000000000
+      internalID: 5061797932939823926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_34
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 258
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cfb2efa6f6371300800000000000000
+      internalID: 222707139718856646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_35
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 246
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d75a23295eaf800800000000000000
+      internalID: 647081912558779746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_36
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 180
+        width: 15
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413411cb8381a9300800000000000000
+      internalID: 259546560479707924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_37
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 247
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36ece15d0e7e8d90800000000000000
+      internalID: -7093593767387797953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_38
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 242
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc0bf05a146383e0800000000000000
+      internalID: -2052686940960256773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_39
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 222
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca7ae64c7e624870800000000000000
+      internalID: 8665610113059027661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_40
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 239
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd453eba004da9b50800000000000000
+      internalID: 6600821303213774045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_41
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 221
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8e4d6f6fcc165d0800000000000000
+      internalID: -3070948109814798146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_42
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 227
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40f3b41d7c3e7640800000000000000
+      internalID: 5079563937636413517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_43
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 219
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83496dea9dc4d4070800000000000000
+      internalID: 8092208603279561784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_44
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 200
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50687ed76653790e0800000000000000
+      internalID: -2263281573415123451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_45
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 163
+        width: 17
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a11c25fb8a2dba0800000000000000
+      internalID: -6065600208434030028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_46
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 205
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ada30a14f5526a0800000000000000
+      internalID: -6474664153809495406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_47
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 184
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 319fbbeb76218b320800000000000000
+      internalID: 2573827423833159955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_48
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 181
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e29ed627183e220800000000000000
+      internalID: 2513995345473121851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_49
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 177
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5cc4d2c73758160800000000000000
+      internalID: 7027149770754672122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_50
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 162
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15bbe57503e7f7de0800000000000000
+      internalID: -1333208218589021359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_51
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 148
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49aac84a326b7980800000000000000
+      internalID: -8540124265909147316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_52
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 116
+        width: 15
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5cbc5b85c6652960800000000000000
+      internalID: 7576574946753428571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_53
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 120
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc74ca6049f6dc130800000000000000
+      internalID: 3588647159641950159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_54
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 140
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f90a8672190b7bb0800000000000000
+      internalID: -4937342591578797576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_55
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 130
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a680775a59dcec10800000000000000
+      internalID: 2084279709602973348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_56
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 140
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf00d183829a17910800000000000000
+      internalID: 1833432513521713404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_57
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 112
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7302d3516acf5c2c0800000000000000
+      internalID: -4411842469688434633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_58
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 102
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1193c1faf1ab690a0800000000000000
+      internalID: -6875103135889868527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_59
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 117
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ef14d9fb84a3f70800000000000000
+      internalID: 9167719979280367208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_60
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 83
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d6d57974c6db18e0800000000000000
+      internalID: -1721546293199382829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_61
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 104
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70240b969f1a7b3f0800000000000000
+      internalID: -885060709162925561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_62
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 84
+        width: 10
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef41bafbe80c8af50800000000000000
+      internalID: 6892970949024093438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_63
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 90
+        width: 6
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d63ae266ad77a0b0800000000000000
+      internalID: -5717463048345995566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_64
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 64
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5bd2564342a6ac0800000000000000
+      internalID: -3861233923062385228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_65
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 46
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd04d2c7b3b7ec6b0800000000000000
+      internalID: -5274142618187644709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_66
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 69
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f558e0a70eddb9c70800000000000000
+      internalID: 8979014238283400543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_67
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 59
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ede76483df38c80800000000000000
+      internalID: -8321529268307829207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_68
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 66
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9100458d61893e110800000000000000
+      internalID: 1289041142244179993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_69
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 42
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1acc43426be023720800000000000000
+      internalID: 2824336091768999073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_70
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 40
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8d3f3fc8a36c2a0800000000000000
+      internalID: -6717617417113839439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_71
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 42
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec859d13d4e0b7dd0800000000000000
+      internalID: -2487378644480468786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_72
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 6
+        width: 8
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4783574b96520020800000000000000
+      internalID: 2306501184083691339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_73
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 21
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7013c16dc95ace310800000000000000
+      internalID: 1435704474249998599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_74
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 30
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f28ba19c2381470800000000000000
+      internalID: 8365492147158790027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_75
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 9
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cb2647760c49e00800000000000000
+      internalID: 1050676163650960522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bangle_76
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 2
+        width: 27
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74511d4cb315a8f70800000000000000
+      internalID: 9190247306749875527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bangle_0: -2616250947978620348
+      Bangle_1: -1730101453290576875
+      Bangle_10: -6889564016131330750
+      Bangle_11: 8550026765534378985
+      Bangle_12: -7036808943273839219
+      Bangle_13: -4359664317040494302
+      Bangle_14: -1837232646567030595
+      Bangle_15: -7725568438904408235
+      Bangle_16: 2943996099638867513
+      Bangle_17: -3249229682105449549
+      Bangle_18: -8930115557606193508
+      Bangle_19: -877691916665431624
+      Bangle_2: -5052416742004263439
+      Bangle_20: -3238530718210130907
+      Bangle_21: 6429865547157091860
+      Bangle_22: 7740952095054807242
+      Bangle_23: 6705906888746082194
+      Bangle_24: 3175413926167484228
+      Bangle_25: 3267933534222779343
+      Bangle_26: -3697646239457144944
+      Bangle_27: 2203596817994527143
+      Bangle_28: 8942669961498551323
+      Bangle_29: -8029041205787325865
+      Bangle_3: -491751436065173593
+      Bangle_30: -6100688176282865019
+      Bangle_31: 7802985479275293226
+      Bangle_32: -6239030482079037380
+      Bangle_33: 5061797932939823926
+      Bangle_34: 222707139718856646
+      Bangle_35: 647081912558779746
+      Bangle_36: 259546560479707924
+      Bangle_37: -7093593767387797953
+      Bangle_38: -2052686940960256773
+      Bangle_39: 8665610113059027661
+      Bangle_4: 5286063716511037921
+      Bangle_40: 6600821303213774045
+      Bangle_41: -3070948109814798146
+      Bangle_42: 5079563937636413517
+      Bangle_43: 8092208603279561784
+      Bangle_44: -2263281573415123451
+      Bangle_45: -6065600208434030028
+      Bangle_46: -6474664153809495406
+      Bangle_47: 2573827423833159955
+      Bangle_48: 2513995345473121851
+      Bangle_49: 7027149770754672122
+      Bangle_5: -7234381221904293331
+      Bangle_50: -1333208218589021359
+      Bangle_51: -8540124265909147316
+      Bangle_52: 7576574946753428571
+      Bangle_53: 3588647159641950159
+      Bangle_54: -4937342591578797576
+      Bangle_55: 2084279709602973348
+      Bangle_56: 1833432513521713404
+      Bangle_57: -4411842469688434633
+      Bangle_58: -6875103135889868527
+      Bangle_59: 9167719979280367208
+      Bangle_6: 8741983640250355600
+      Bangle_60: -1721546293199382829
+      Bangle_61: -885060709162925561
+      Bangle_62: 6892970949024093438
+      Bangle_63: -5717463048345995566
+      Bangle_64: -3861233923062385228
+      Bangle_65: -5274142618187644709
+      Bangle_66: 8979014238283400543
+      Bangle_67: -8321529268307829207
+      Bangle_68: 1289041142244179993
+      Bangle_69: 2824336091768999073
+      Bangle_7: 3751798222056103937
+      Bangle_70: -6717617417113839439
+      Bangle_71: -2487378644480468786
+      Bangle_72: 2306501184083691339
+      Bangle_73: 1435704474249998599
+      Bangle_74: 8365492147158790027
+      Bangle_75: 1050676163650960522
+      Bangle_76: 9190247306749875527
+      Bangle_8: -4121787643805201660
+      Bangle_9: -3041440149424478766
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

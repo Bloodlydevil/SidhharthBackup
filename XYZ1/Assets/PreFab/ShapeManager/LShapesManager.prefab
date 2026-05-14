@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1000013510568448
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4000012670491078}
+  - component: {fileID: 114000010255979466}
+  m_Layer: 5
+  m_Name: LShapesManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 4294967295
+  m_IsActive: 1
+--- !u!4 &4000012670491078
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000013510568448}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114000010255979466
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1000013510568448}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42a276494aba161438d5def8e1b5ecbf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  shapes:
+  - {fileID: 11400000, guid: a677869dcf0897a48b138d38fa40ab69, type: 2}
+  - {fileID: 11400000, guid: bfce236f44ac8de45b4e93328ae484d5, type: 2}
+  - {fileID: 11400000, guid: f17b4effd986e05499c5a21a1f7d4b4d, type: 2}
+  - {fileID: 11400000, guid: 63da86af49b9e2444bdf46c4e790414a, type: 2}
+  - {fileID: 11400000, guid: ba98abb46f8e1d245af6fe37650a0666, type: 2}
+  - {fileID: 11400000, guid: 964e0a2b0e498d64b8ea31d40dd1155b, type: 2}
+  - {fileID: 11400000, guid: fc0fb830653bfe04eb2be21481556994, type: 2}
+  - {fileID: 11400000, guid: 10267e5b33c68b84fb74fd47211ee008, type: 2}
+  - {fileID: 11400000, guid: 6a8cdd8a7d4dbb641a1aeea0df06e475, type: 2}
+  - {fileID: 11400000, guid: 68943b7d60b5f8b4ab8244101b649a99, type: 2}
+  - {fileID: 11400000, guid: 4c911dd692682e148abcc4bbae201ce5, type: 2}
+  - {fileID: 11400000, guid: c642ac0fd9c2f9a4c807a00c88ee1419, type: 2}
+  - {fileID: 11400000, guid: c9e38800de2bbe745bdff8d5e76d0636, type: 2}
+  - {fileID: 11400000, guid: ffbb6d9b3c006de43bcf292dcdcd342f, type: 2}
+  - {fileID: 11400000, guid: 1703443e6dfd5fe48a96ef2e6cbf1c99, type: 2}
+  - {fileID: 11400000, guid: 7a136cafbb0ddf2458c18a8a82a890ff, type: 2}
+  - {fileID: 11400000, guid: 5284f707d0455a741adfa2034944937e, type: 2}
+  - {fileID: 11400000, guid: 69f3a7f094bbd3d4d8bf5bf006578262, type: 2}
+  - {fileID: 11400000, guid: f10ae59f8c41cee4687daaa09f02b58e, type: 2}
+  - {fileID: 11400000, guid: a637dc84fe9744e4e8c04f9a701746fd, type: 2}
+  - {fileID: 11400000, guid: 596e69b26a4e2954780b5c6f8cac850e, type: 2}
+  - {fileID: 11400000, guid: 48c2e74b15fff884bb44403aadc69f93, type: 2}
+  - {fileID: 11400000, guid: 7d6d04e43094e0e4e83100f8b212245b, type: 2}
+  - {fileID: 11400000, guid: d68f4efd61fcf3a4e921bda3c7022e96, type: 2}
+  - {fileID: 11400000, guid: 1552b0b28a50e754c9b62af48a738952, type: 2}
+  - {fileID: 11400000, guid: 9ffba3a85109a8a4889414eeadcc0561, type: 2}
+  shapeLabel: Letter
+  shapePrefix: Lowercase
+  sceneName: Album
+  albumTitle: {fileID: 21300000, guid: 303aac757e24e764a9fbdb975de8afad, type: 3}
+  albumShapeScaleFactor: 0.7
+  AlbumShapeLineWidth: 1.03
+  GameShapeLineWidth: 1.31
+  AlbumCompoundShapeLineWidth: 0.28
+  GameCompoundShapeLineWidth: 0.28
+  lastSelectedGroup: 0
+  tracingMode: 1
+  testMode: 0
+  enableTracingLimit: 1

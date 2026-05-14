@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e2fa5ea125657c4fbc61c1843d50c14, type: 3}
+  m_Name: D
+  m_EditorClassIdentifier: 
+  TracingData:
+    letter: 0
+    attempts: 0
+    guided_time_milli_sec: 0
+    unguided_time_milli_sec: 0
+    events: []
+  NameID: D
+  Question:
+  - Text: D is for ?
+    Audio: {fileID: 8300000, guid: 19238866f3f115a458f3b655a52d3f02, type: 3}
+  - Text: Can you find the word that starts with D ?
+    Audio: {fileID: 8300000, guid: 26946ab0ce8a4874abecfb181e62ea3f, type: 3}
+  - Text: Tap the one that starts with letter D .
+    Audio: {fileID: 8300000, guid: 2d2a92dc12b00eb4aa7cd83804b3bb3b, type: 3}
+  Answer: Diya
+  Description: Lighting a diya brings light, hope, and happiness.
+  PronounceSentence: D for Diya
+  showContents: 1
+  prefab: {fileID: 1981400918241360, guid: 3f7a535f8e2c14a4a80325947b1e885f, type: 3}
+  picture: {fileID: 21300000, guid: 0f4c78a4a45c41d4180156b4f1f1993a, type: 3}
+  clip: {fileID: 8300000, guid: d5b2799862476404c94e5073c2dcc486, type: 3}
+  starsTimePeriod: 15
+  starsNumber: 3
+  ID: 3
+  isLocked: 0
+  sound: {fileID: 11400000, guid: 7a55d1484e025c84fb8bdfa796d1a185, type: 2}

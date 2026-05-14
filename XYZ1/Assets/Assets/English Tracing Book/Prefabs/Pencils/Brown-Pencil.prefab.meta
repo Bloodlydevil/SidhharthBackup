@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a8a8b706e91243646810036357159b11
+timeCreated: 1437371711
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Pencils/Brown-Pencil.prefab
+  uploadId: 757176

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2fc48559648e55b47947854f0413e969, type: 3}
+  m_Name: OmCorrectOrderLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaCorrectOrderLessonItemSO
+  transiton: 1
+  word:
+  - wordSprite: {fileID: 21300000, guid: b19f4348ba0b0ed4d9e0cfda9809714f, type: 3}
+    wordAudio: {fileID: 8300000, guid: c7414f7d330b9534ebf65037d6e9e260, type: 3}
+  - wordSprite: {fileID: 21300000, guid: 93629180521dae84d8f8b49704d5b57d, type: 3}
+    wordAudio: {fileID: 8300000, guid: 2f15c0f756598234bb168871c4b8b64f, type: 3}
+  - wordSprite: {fileID: 21300000, guid: 4db6a85b8fbc3ea4cba76cd84187cea2, type: 3}
+    wordAudio: {fileID: 8300000, guid: 171f0811dc75e7540b030cb449fbf61f, type: 3}
+  background: {fileID: 21300000, guid: 683a947d39487014f9ad3cb7a9811612, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: ec9a143f65a301641905cae4b6fdbcf6, type: 3}
+  mascotQuestion: {fileID: 21300000, guid: a1d3f32d813bd8f4eb1f932eedbace4d, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 39c3eccf893c596468b6c0fb71fe9000, type: 3}
+  dragContainerBackground: {fileID: 21300000, guid: 289b69a0553abc448909efab583434ef, type: 3}
+  headingText: Om Island
+  questionDialogue: Put the shlokas in correct order!
+  correctDialogue: Yess thats correct!
+  wrongDialogue: No, Not quite
+  dialogueQuestionAudio: {fileID: 8300000, guid: 56775b98ebe46c84ebcbb0ad21f76486, type: 3}
+  correctAudio: {fileID: 8300000, guid: e7c3bb1ef5564e541a7989578bf7ef23, type: 3}
+  wrongAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  BackGroundAudio: {fileID: 0}
+  headingFont: {fileID: 11400000, guid: 361f3c47092107343b6f8fd644387dba, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 888b25f3fef373b4a90eb2695f88bbdf, type: 2}
+  backwardSkip: 1
+  isPlatformer: 1

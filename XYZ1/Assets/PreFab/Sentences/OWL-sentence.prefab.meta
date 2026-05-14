@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 589ae0e8ffc473644afc7645c08c0614
+timeCreated: 1549553395
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 75049
+  packageName: English Tracing Book
+  packageVersion: 1.1.7
+  assetPath: Assets/English Tracing Book/Prefabs/Sentences/OWL-sentence.prefab
+  uploadId: 757176

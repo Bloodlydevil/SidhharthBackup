@@ -1,0 +1,1235 @@
+fileFormatVersion: 2
+guid: da560b16eb8ddf641a14efa2c95782c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4370560495467401104
+    second: Semi-Circle-Dot_0
+  - first:
+      213: -178808880374428795
+    second: Semi-Circle-Dot_1
+  - first:
+      213: 7322388798237098236
+    second: Semi-Circle-Dot_2
+  - first:
+      213: 5291465506212244659
+    second: Semi-Circle-Dot_3
+  - first:
+      213: -4681929507596444812
+    second: Semi-Circle-Dot_4
+  - first:
+      213: 2965980446155529011
+    second: Semi-Circle-Dot_5
+  - first:
+      213: 4499041024236654465
+    second: Semi-Circle-Dot_6
+  - first:
+      213: 7393935081701523738
+    second: Semi-Circle-Dot_7
+  - first:
+      213: -8413079393858924594
+    second: Semi-Circle-Dot_8
+  - first:
+      213: 4393678009540996688
+    second: Semi-Circle-Dot_9
+  - first:
+      213: 3619522848205142236
+    second: Semi-Circle-Dot_10
+  - first:
+      213: -5107361139735131848
+    second: Semi-Circle-Dot_11
+  - first:
+      213: 1394195621825467366
+    second: Semi-Circle-Dot_12
+  - first:
+      213: -865607589595551701
+    second: Semi-Circle-Dot_13
+  - first:
+      213: -6881375209115261585
+    second: Semi-Circle-Dot_14
+  - first:
+      213: 4578639000065091730
+    second: Semi-Circle-Dot_15
+  - first:
+      213: 6542823574326815792
+    second: Semi-Circle-Dot_16
+  - first:
+      213: -9041095164657536913
+    second: Semi-Circle-Dot_17
+  - first:
+      213: -8867216160476281128
+    second: Semi-Circle-Dot_18
+  - first:
+      213: -8584510063680968932
+    second: Semi-Circle-Dot_19
+  - first:
+      213: -8384108891114792559
+    second: Semi-Circle-Dot_20
+  - first:
+      213: 4005419486234152289
+    second: Semi-Circle-Dot_21
+  - first:
+      213: -5090679794243359427
+    second: Semi-Circle-Dot_22
+  - first:
+      213: -7416339652037710222
+    second: Semi-Circle-Dot_23
+  - first:
+      213: -4544867017191637806
+    second: Semi-Circle-Dot_24
+  - first:
+      213: -684071877262655626
+    second: Semi-Circle-Dot_25
+  - first:
+      213: 8352994275821649164
+    second: Semi-Circle-Dot_26
+  - first:
+      213: -3615339986414788873
+    second: Semi-Circle-Dot_27
+  - first:
+      213: 3828099105721878009
+    second: Semi-Circle-Dot_28
+  - first:
+      213: 1301004087998985585
+    second: Semi-Circle-Dot_29
+  - first:
+      213: 8063661672433272747
+    second: Semi-Circle-Dot_30
+  - first:
+      213: 8461192286062654071
+    second: Semi-Circle-Dot_31
+  - first:
+      213: 1191999234218309134
+    second: Semi-Circle-Dot_32
+  - first:
+      213: 322978178907386106
+    second: Semi-Circle-Dot_33
+  - first:
+      213: -3651169638372322670
+    second: Semi-Circle-Dot_34
+  - first:
+      213: 6656093834541431004
+    second: Semi-Circle-Dot_35
+  - first:
+      213: -4702688510081460617
+    second: Semi-Circle-Dot_36
+  - first:
+      213: -5655206394043043931
+    second: Semi-Circle-Dot_37
+  - first:
+      213: 7582703229498353937
+    second: Semi-Circle-Dot_38
+  - first:
+      213: -9099429153536594681
+    second: Semi-Circle-Dot_39
+  - first:
+      213: 1116999658187906899
+    second: Semi-Circle-Dot_40
+  - first:
+      213: 5023520188536511457
+    second: Semi-Circle-Dot_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 1
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_0
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 390
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f80b94d9957ac30800000000000000
+      internalID: 4370560495467401104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_1
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 395
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58bc89a454eb48df0800000000000000
+      internalID: -178808880374428795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_2
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 395
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0c83af0d95e9560800000000000000
+      internalID: 7322388798237098236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_3
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 395
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc630fa7df0f6940800000000000000
+      internalID: 5291465506212244659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_4
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 395
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b5b443be1760fb0800000000000000
+      internalID: -4681929507596444812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_5
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 395
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33bdad75087492920800000000000000
+      internalID: 2965980446155529011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_6
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 395
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f098f79fdcf6e30800000000000000
+      internalID: 4499041024236654465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_7
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 395
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a114e1538c88c9660800000000000000
+      internalID: 7393935081701523738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_8
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 395
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf41ed9ddcbe3b80800000000000000
+      internalID: -8413079393858924594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_9
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 395
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ee228feda79fc30800000000000000
+      internalID: 4393678009540996688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_10
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 395
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd87da77ad02b3230800000000000000
+      internalID: 3619522848205142236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_11
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 395
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83904767a120f19b0800000000000000
+      internalID: -5107361139735131848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_12
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 395
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e3df42088d295310800000000000000
+      internalID: 1394195621825467366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_13
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 395
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b286643cb7ebcf3f0800000000000000
+      internalID: -865607589595551701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_14
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 395
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f656186d4b17080a0800000000000000
+      internalID: -6881375209115261585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_15
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 395
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29821a179e79a8f30800000000000000
+      internalID: 4578639000065091730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_16
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 390
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c2dcf1067ccca50800000000000000
+      internalID: 6542823574326815792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_17
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 351
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60f51a79d3978280800000000000000
+      internalID: -9041095164657536913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_18
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 351
+        width: 8
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d64530f1e151f480800000000000000
+      internalID: -8867216160476281128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_19
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 312
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17a78b6491bdd880800000000000000
+      internalID: -8584510063680968932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_20
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 313
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19998ea6269a5ab80800000000000000
+      internalID: -8384108891114792559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_21
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 275
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d0a651dcb169730800000000000000
+      internalID: 4005419486234152289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_22
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 276
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3dadded2b54a59b0800000000000000
+      internalID: -5090679794243359427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_23
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 241
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ee5a2416ed31990800000000000000
+      internalID: -7416339652037710222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_24
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 242
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc37e017836de0c0800000000000000
+      internalID: -4544867017191637806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_25
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 210
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67fbce28040b186f0800000000000000
+      internalID: -684071877262655626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_26
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 211
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d783da90ccbe370800000000000000
+      internalID: 8352994275821649164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_27
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 181
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe1b7fef6bb3ddc0800000000000000
+      internalID: -3615339986414788873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_28
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 182
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f50b81cad3202530800000000000000
+      internalID: 3828099105721878009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_29
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 156
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175b28433581e0210800000000000000
+      internalID: 1301004087998985585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_30
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 156
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba741566191e7ef60800000000000000
+      internalID: 8063661672433272747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_31
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 133
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7723a0b0e813c6570800000000000000
+      internalID: 8461192286062654071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_32
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 133
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06be10fcf4da8010800000000000000
+      internalID: 1191999234218309134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_33
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 114
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af03af741f27b7400800000000000000
+      internalID: 322978178907386106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_34
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 113
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29250220f80745dc0800000000000000
+      internalID: -3651169638372322670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_35
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 98
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd87287b3123f5c50800000000000000
+      internalID: 6656093834541431004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_36
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 86
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776984b47b1bcbeb0800000000000000
+      internalID: -4702688510081460617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_37
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 96
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afeb874fbba481b0800000000000000
+      internalID: -5655206394043043931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_38
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 80
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 119e47f896c2b3960800000000000000
+      internalID: 7582703229498353937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_39
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 78
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d2e9c456558b180800000000000000
+      internalID: -9099429153536594681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_40
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 77
+        width: 23
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35fd5806541608f00800000000000000
+      internalID: 1116999658187906899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Semi-Circle-Dot_41
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 83
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ebd8b7eef027b540800000000000000
+      internalID: 5023520188536511457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Semi-Circle-Dot_0: 4370560495467401104
+      Semi-Circle-Dot_1: -178808880374428795
+      Semi-Circle-Dot_10: 3619522848205142236
+      Semi-Circle-Dot_11: -5107361139735131848
+      Semi-Circle-Dot_12: 1394195621825467366
+      Semi-Circle-Dot_13: -865607589595551701
+      Semi-Circle-Dot_14: -6881375209115261585
+      Semi-Circle-Dot_15: 4578639000065091730
+      Semi-Circle-Dot_16: 6542823574326815792
+      Semi-Circle-Dot_17: -9041095164657536913
+      Semi-Circle-Dot_18: -8867216160476281128
+      Semi-Circle-Dot_19: -8584510063680968932
+      Semi-Circle-Dot_2: 7322388798237098236
+      Semi-Circle-Dot_20: -8384108891114792559
+      Semi-Circle-Dot_21: 4005419486234152289
+      Semi-Circle-Dot_22: -5090679794243359427
+      Semi-Circle-Dot_23: -7416339652037710222
+      Semi-Circle-Dot_24: -4544867017191637806
+      Semi-Circle-Dot_25: -684071877262655626
+      Semi-Circle-Dot_26: 8352994275821649164
+      Semi-Circle-Dot_27: -3615339986414788873
+      Semi-Circle-Dot_28: 3828099105721878009
+      Semi-Circle-Dot_29: 1301004087998985585
+      Semi-Circle-Dot_3: 5291465506212244659
+      Semi-Circle-Dot_30: 8063661672433272747
+      Semi-Circle-Dot_31: 8461192286062654071
+      Semi-Circle-Dot_32: 1191999234218309134
+      Semi-Circle-Dot_33: 322978178907386106
+      Semi-Circle-Dot_34: -3651169638372322670
+      Semi-Circle-Dot_35: 6656093834541431004
+      Semi-Circle-Dot_36: -4702688510081460617
+      Semi-Circle-Dot_37: -5655206394043043931
+      Semi-Circle-Dot_38: 7582703229498353937
+      Semi-Circle-Dot_39: -9099429153536594681
+      Semi-Circle-Dot_4: -4681929507596444812
+      Semi-Circle-Dot_40: 1116999658187906899
+      Semi-Circle-Dot_41: 5023520188536511457
+      Semi-Circle-Dot_5: 2965980446155529011
+      Semi-Circle-Dot_6: 4499041024236654465
+      Semi-Circle-Dot_7: 7393935081701523738
+      Semi-Circle-Dot_8: -8413079393858924594
+      Semi-Circle-Dot_9: 4393678009540996688
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

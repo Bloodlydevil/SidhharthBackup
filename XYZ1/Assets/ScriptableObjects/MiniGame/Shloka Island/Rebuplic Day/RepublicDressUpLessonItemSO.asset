@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e30e65757ab91346b599a241f1dd9d0, type: 3}
+  m_Name: RepublicDressUpLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::DressUpLessonItemSO
+  transiton: 0
+  background: {fileID: 21300000, guid: b990acd4c200d9d4188fcf81accfd616, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotQuestion: {fileID: 21300000, guid: 313a285ed3fc31c448d26c89d0356591, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 7264a5e42700e1e4187271ac98513171, type: 3}
+  headingText: Dress the boy up!
+  instructionText: Dress up the boy for Republic Day!!
+  correctText: Keep Going!
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  instructionAudio: {fileID: 8300000, guid: 99b6c4f2b24d43a498bccfbd0f848652, type: 3}
+  correctAudio: {fileID: 8300000, guid: 56f7cb161a7b64646a21358633476d41, type: 3}
+  wrongAudio: {fileID: 0}
+  backgroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 1
+  dressItems:
+  - itemType: 0
+    rightGridSprite: {fileID: 21300000, guid: 15b4ef7190da0bc438bd4c9df647b646, type: 3}
+    characterSprite: {fileID: 21300000, guid: b1cdeb49aea55b14c9d54c3ce0e374f3, type: 3}
+  - itemType: 1
+    rightGridSprite: {fileID: 21300000, guid: 591b9a45de5767f479839693982cbf10, type: 3}
+    characterSprite: {fileID: 21300000, guid: 0a01cc9aadff33747bcadd8aabdadde5, type: 3}
+  - itemType: 2
+    rightGridSprite: {fileID: 21300000, guid: b4e42a4273fbf6549aacb22e658a93c7, type: 3}
+    characterSprite: {fileID: 21300000, guid: 4b501c61017591b4a9c9782db3bb0280, type: 3}
+  - itemType: 3
+    rightGridSprite: {fileID: 21300000, guid: e2667165a6643f54ab75377e63e0304d, type: 3}
+    characterSprite: {fileID: 21300000, guid: 8487cbff36140e4489bd2fbe82a0b044, type: 3}
+  - itemType: 4
+    rightGridSprite: {fileID: 21300000, guid: 612bc26dcb7d17d44a72d0ae5d7ba252, type: 3}
+    characterSprite: {fileID: 21300000, guid: 9975ba58639907f4ea3f8cf1fd8ec5c0, type: 3}
+  characterSprite: {fileID: 21300000, guid: 121380629c2cb184e8547f36d22eb1a5, type: 3}

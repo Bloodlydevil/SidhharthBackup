@@ -1,0 +1,20 @@
+fileFormatVersion: 2
+guid: 601d36fe04998d74e92e3353646aea72
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - Base: {fileID: 21300000, guid: e38d48fb10b1ead459902b9d56c59d11, type: 3}
+  - Smile: {fileID: 21300000, guid: db1b5f490cd532946aa838e5275c6503, type: 3}
+  - Smile2: {fileID: 21300000, guid: ee4a4120d303c774fa57fce03fce3674, type: 3}
+  - Wink: {fileID: 21300000, guid: b92ea67a263f6064ab31c030ee8907d6, type: 3}
+  - Wink2: {fileID: 21300000, guid: daa7ac93f50d83247924282e8ab0aef7, type: 3}
+  - Wink3: {fileID: 21300000, guid: c6f4ae05bb83a4e4996243df9d5528fc, type: 3}
+  - SuperHappy: {fileID: 21300000, guid: 83c49629480b7b14086a74258b232520, type: 3}
+  - Sad: {fileID: 21300000, guid: 269c5e618c994274a8d84305650fdcec, type: 3}
+  - O: {fileID: 21300000, guid: f2fa0c9631ad41b4480f304dcc214c6c, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

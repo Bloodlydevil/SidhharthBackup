@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5844f822438ad5e4ca11f1d34a9354cc, type: 3}
+  m_Name: BasantPanchmiWhatComesNextLessonItemSO
+  m_EditorClassIdentifier: Assembly-CSharp::ShlokaWhatComesNextLessonItemSO
+  transiton: 0
+  background: {fileID: 21300000, guid: 9631cb4e2c3949e41ae129675627cbe0, type: 3}
+  dialogueBoxBackground: {fileID: 21300000, guid: 5fb11184ea31db6469db4e48e16cb0ad, type: 3}
+  mascotQuestion: {fileID: 21300000, guid: a2a460468526c36439fc3159001ec77f, type: 3}
+  mascotCorrect: {fileID: 21300000, guid: 282c68b81a5b9224eb0005280dde336b, type: 3}
+  questionCardSprite: {fileID: 21300000, guid: ff035af8211d8af42abefc96469c320a, type: 3}
+  questionCardText: ???
+  headingText: What comes next?
+  headingFont: {fileID: 11400000, guid: aa1ac664d44eea84896a1c14db6689f0, type: 2}
+  dialogueFont: {fileID: 11400000, guid: 7c72ed7708a03a34aa72a24f30df56ef, type: 2}
+  questionDialogue: What comes next?
+  correctDialogue: Good Job!
+  wrongDialogue: Try Again!
+  questionAudio: {fileID: 8300000, guid: eac88dad7ed850844b5221005d49f326, type: 3}
+  correctAnswerAudio: {fileID: 8300000, guid: e7c3bb1ef5564e541a7989578bf7ef23, type: 3}
+  wrongAnswerAudio: {fileID: 8300000, guid: 49efcaeb823b9e94581e06c6c25ea2eb, type: 3}
+  BackGroundAudio: {fileID: 8300000, guid: dbaa7cf9776dd5b40a388c7587e65a3a, type: 3}
+  backwardSkip: 1
+  questions:
+  - sequence:
+    - cardSprite: {fileID: 21300000, guid: d0ef534c47695dc4f816c11930c59b6f, type: 3}
+      cardName: Spring Begins
+    - cardSprite: {fileID: 21300000, guid: 5f957e869d427c943a58f471e04e2046, type: 3}
+      cardName: Preparation Time
+    - cardSprite: {fileID: 21300000, guid: b8c71f09bd0740d42bc8ae4426cdd5d3, type: 3}
+      cardName: Holi
+    missingIndex: 2
+    wrongOptions:
+    - cardSprite: {fileID: 21300000, guid: 364c05351d65c5143933ba9c9a6ccefa, type: 3}
+      cardName: Winter
+    - cardSprite: {fileID: 21300000, guid: f7f2e2b1611acf04691000aa708cf801, type: 3}
+      cardName: Room
+    headingText: What comes after preparation time?
